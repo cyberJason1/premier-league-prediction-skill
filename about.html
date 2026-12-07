@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
     <meta name="theme-color" content="#08090d">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23ff9f43'/><text y='.9em' x='50%25' text-anchor='middle' font-size='60' fill='%23000'>⚽</text></svg>">
-    <title>关于 · 英超预测引擎 v17.1 Pro</title>
+    <title>关于 · 英超预测引擎 v17.2</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,400&family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -95,49 +95,59 @@
 <div class="wrap">
 
     <section class="hero">
-        <div class="kick">About · v17.1 Pro</div>
-        <h1>关于 · 英超预测引擎 <em>v17.1 Pro</em></h1>
-        <p class="lead">v17.1 完成了底层架构的质变：摒弃了仅依赖大模型的脆弱预测，转为<b>真实量化数据驱动</b>。由 Bzzorio 提供包含实时 xG 与 ELO 的 Dixon-Coles 深度预测模型，Football-Data 提供最权威的赛程底座。大模型在此仅作为“外脑”，基于这些真实数据进行解读与叙事。</p>
+        <div class="kick">About · v17.2</div>
+        <h1>关于 · 英超预测引擎 <em>v17.2</em></h1>
+        <p class="lead">v17.2 把数据底座彻底收紧：Football-Data.org 提供权威赛程与<b>实时积分榜</b>，Bzzorio（可选）提供 xG / ELO 驱动的 Dixon-Coles 量化概率，Groq 大模型仅作为"外脑"，基于这些真实数据生成叙事解读。</p>
         <div class="badges">
-            <span class="badge a">Bzzorio 量化模型</span>
-            <span class="badge c">Football-Data</span>
-            <span class="badge e">Dixon-Coles 引擎</span>
-            <span class="badge">xG / ELO</span>
+            <span class="badge a">Football-Data 权威底座</span>
+            <span class="badge c">实时积分榜</span>
+            <span class="badge e">Bzzorio 可选增强</span>
+            <span class="badge">Dixon-Coles 引擎</span>
             <span class="badge">防幻觉架构</span>
         </div>
     </section>
 
     <h2>这是什么</h2>
-    <p>一个将顶级体育数据与 AI 深度融合的预测工具。它不再让 AI 去“猜”比分，而是让 AI 去“读”数据。</p>
-    <p>后台的 `update.js` 会定时从 Football-Data 拉取赛程与积分榜，并调用 Bzzorio 的 API，利用其底层训练的 <b>Dixon-Coles 双变量泊松模型</b>计算出每场比赛的真实概率矩阵、xG（预期进球）和 ELO 修正。生成的数据被写入 `data.json`。前端页面则直接读取这些权威结论。如果你选择调用大模型，我们也会把这份数据喂给模型，确保它基于事实输出分析。</p>
+    <p>一个把权威体育数据与 AI 叙事结合起来的预测工具。核心原则只有一句话：<b>让 AI 去"读"数据，而不是去"猜"比分</b>。</p>
+    <p>后台的 <code>update.js</code> 会从 Football-Data.org 拉取英超完整赛程与实时积分榜，写入 <code>data.json</code>。如果配置了 Bzzorio Key，还会进一步调用 Bzzorio 的 xG 数据，通过 Dixon-Coles 双泊松模型重构比分概率矩阵。前端页面直接读取这些结构化数据：积分榜是权威的，量化概率是数学的，AI 只是最后负责把它翻译成人话。</p>
 
     <div class="card">
         <div class="card-ttl">为什么这是更高级的做法</div>
         <ul class="list">
-            <li><strong>去幻觉</strong> 纯大模型预测（如早期的 Groq 方案）很容易凭空捏造不存在的数据。现在有 Bzzorio 的底层概率作为“锚点”，AI 就无法信口开河。</li>
-            <li><strong>顶级统计基石</strong> Bzzorio 采用经典的 Dixon-Coles 模型处理低比分依赖，这是学术界和职业机构验证过的最稳健的足球预测方法。</li>
-            <li><strong>速度极快</strong> 当后台跑完 `update.bat` 后，前端只需毫秒级读取 `data.json` 即可展示结果。如果你不想花时间等 AI 生成，可以直接点击绿色按钮查看量化模型结论。</li>
+            <li><strong>去幻觉</strong> 纯大模型预测（无锚点）容易凭空捏造数据。这里用 Football-Data 的真实赛程与积分榜作为骨架，用 Bzzorio 的概率矩阵作为数学锚点，AI 只能在事实范围内叙事。</li>
+            <li><strong>统计基石稳健</strong> Dixon-Coles 模型能修正低比分（0-0、1-0、1-1）的真实依赖关系，这是学术界与职业机构长期验证的方法，比"纯拍脑袋"稳得多。</li>
+            <li><strong>极快且可离线</strong> 后台跑完一次 <code>update.js</code>，前端就是毫秒级读取 <code>data.json</code>。不想等 AI 生成？直接点绿色按钮看量化结论。</li>
+            <li><strong>可选增强</strong> 没配 Bzzorio 也能用；没填 Groq Key 也能看积分榜与赛程。核心功能不依赖任何单点。</li>
         </ul>
     </div>
 
     <h2>数据从哪来</h2>
     <table>
         <tr><th>类型</th><th>来源</th><th>用途</th><th>是否必需</th></tr>
-        <tr><td>赛程与比分</td><td>Football-Data.org</td><td>英超38轮完整对阵、完赛比分、开赛时间</td><td>是 · 需 FD_TOKEN</td></tr>
-        <tr><td>预测概率 / xG</td><td>Bzzorio Sports Data</td><td>胜平负概率、最可能比分、双方预期进球</td><td>是 · 需 BZZOIRO_KEY</td></tr>
-        <tr><td>阵容与伤停</td><td>FPL API</td><td>球员头像、伤停状态、最佳阵容推荐</td><td>否 · 失败自动隐藏</td></tr>
-        <tr><td>AI 叙事解读</td><td>Groq API</td><td>结合底层数据与用户情报，生成文字分析</td><td>否 · 属于可选的增强功能</td></tr>
+        <tr><td>赛程与比分</td><td>Football-Data.org</td><td>英超完整对阵、完赛比分、开赛时间</td><td>是 · 需 FD_TOKEN</td></tr>
+        <tr><td>实时积分榜</td><td>Football-Data.org</td><td>20 队排名、胜平负、进失球、积分</td><td>是 · 同上</td></tr>
+        <tr><td>量化概率 / xG</td><td>Bzzorio（可选）</td><td>胜平负概率、最可能比分、双方预期进球</td><td>否 · 缺 Key 自动跳过</td></tr>
+        <tr><td>AI 叙事解读</td><td>Groq API</td><td>结合底层数据与用户情报生成文字分析</td><td>否 · 用户自备 Key</td></tr>
     </table>
     <div class="note">
-        <b>降级策略</b>：如果 Football-Data 或 Bzzorio 抓取失败，`update.js` 会保留上一次成功抓取的缓存；如果完全没有 `data.json`，前端会生成模拟循环赛以保证页面可展示。如果缺失 Groq API Key，AI 功能会被禁用，但你依然可以点击绿色按钮，查看底层的量化模型结果。
+        <b>降级策略</b>：未配置 Bzzorio 时，仅输出 Football-Data 赛程与实时积分榜，AI 预测仍可用；未配置 Groq Key 时，AI 按钮会提示，但积分榜与赛程不受影响。若 Football-Data 请求失败，<code>update.js</code> 会保留上一次成功生成的 <code>data.json</code>，页面不会崩。
     </div>
+
+    <h2>Dixon-Coles 模型做什么</h2>
+    <p>标准泊松模型假设主客队进球彼此独立，但真实足球里低比分（尤其 0-0、1-0、1-1）出现的频率明显偏离这个假设。Dixon-Coles 用一个修正因子 τ(x,y) 对低比分区域进行校正，从而让比分概率网格更贴近真实分布。</p>
+    <div class="formula">
+        P(X=x, Y=y) = <b>τ(x,y)</b> · Pois(x; λ<sub>home</sub>) · Pois(y; λ<sub>away</sub>)<br>
+        其中 λ<sub>home</sub>、λ<sub>away</sub> 来自 <span class="c">Bzzorio 实时 xG</span><br>
+        <span class="e">τ(0,0) = 1 − λ<sub>h</sub>λ<sub>a</sub>ρ　τ(0,1) = 1 + λ<sub>h</sub>ρ　τ(1,0) = 1 + λ<sub>a</sub>ρ　τ(1,1) = 1 − ρ</span>
+    </div>
+    <p>本项目默认 ρ = −0.06（典型英超取值），网格覆盖 0–10 球 × 0–10 球，归一化后提取胜平负、最可能比分、BTTS、大 2.5 球等市场概率。</p>
 
     <h2>技术栈</h2>
     <ul class="list">
-        <li><span class="tag">后端抓取</span><strong>Node.js (update.js)</strong> 定时聚合 Football-Data 与 Bzzorio 接口</li>
-        <li><span class="tag">量化模型</span><strong>Bzzorio Dixon-Coles</strong> 包含预期进球（xG）驱动的双泊松概率矩阵</li>
-        <li><span class="tag">前端</span><strong>单文件 HTML</strong> 原生 JS，保留所有粒子动效与高级 UI</li>
-        <li><span class="tag cy">存储</span><strong>localStorage</strong> 保存历史战绩、API Key 和用户偏好</li>
+        <li><span class="tag">数据抓取</span><strong>Node.js 18+ (update.js)</strong> 内置 fetch + 429 重试 + .env 自动加载</li>
+        <li><span class="tag">量化模型</span><strong>Dixon-Coles 双泊松</strong> xG 驱动，低比分修正 ρ = −0.06</li>
+        <li><span class="tag">前端</span><strong>单文件 HTML</strong> 原生 JS，零依赖，支持离线静态托管</li>
+        <li><span class="tag cy">存储</span><strong>localStorage</strong> 保存 Groq Key、历史战绩、主题偏好</li>
         <li><span class="tag em">部署</span><strong>GitHub Pages</strong> 静态托管，零服务器成本</li>
     </ul>
 
@@ -147,11 +157,12 @@
         <li class="done">11–20　历史记录、真实队徽、深度分析、球员照片双源合并</li>
         <li class="done">21–30　无障碍、AI 推理可视化、视觉体验与 FPL 融合</li>
         <li class="done">31　v16.0　防作弊锁 + 实时数据注入 + 赛前定案</li>
-        <li class="done">32　v16.1　官方伤停同步 + 数据时效硬约束 + 防截断重试 + 缓存穿透</li>
-        <li class="done">33　v16.2　焦点战 2.0（8 维评分 + 主焦点卡 + 侧轨）+ 球队主题色渗透</li>
+        <li class="done">32　v16.1　官方伤停同步 + 数据时效硬约束 + 防截断重试</li>
+        <li class="done">33　v16.2　焦点战 2.0（8 维评分 + 主焦点卡）</li>
         <li class="done">34　v16.3　完整终极版 · 单文件单 script · 全功能保留</li>
-        <li class="done">35　v17　Dixon-Coles 统计引擎重写 · 比分矩阵 · What-If · 因素分解</li>
-        <li class="new">36　v17.1 Pro　接入 Bzzorio 真实量化模型 · Football-Data 权威底座 · 双源防幻觉架构</li>
+        <li class="done">35　v17　Dixon-Coles 统计引擎重写 · 比分矩阵 · 因素分解</li>
+        <li class="done">36　v17.1　接入 Bzzorio 真实量化模型 · 双源防幻觉架构</li>
+        <li class="new">37　v17.2　Football-Data 实时积分榜 · Bzzorio 可选化 · 马来西亚时区 · 战绩中心命中率闭环</li>
     </ul>
 
     <div class="note" style="background:linear-gradient(135deg,rgba(239,68,68,.1),rgba(239,68,68,.03));border-color:rgba(239,68,68,.3);color:#ff9f9f">
@@ -159,8 +170,8 @@
     </div>
 
     <footer>
-        Premier League Prediction Engine · v17.1 Pro<br>
-        <span class="ver">Bzzorio + Football-Data · 双源融合 · 单文件构建</span>
+        Premier League Prediction Engine · v17.2<br>
+        <span class="ver">Football-Data + Bzzorio(可选) + Groq · 单文件构建 · 零依赖</span>
         <div style="margin-top:10px">
             <a href="index.html">返回预测</a>·<a href="javascript:void(0)" onclick="history.back()">上一页</a>
         </div>
