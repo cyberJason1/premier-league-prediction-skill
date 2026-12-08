@@ -98,6 +98,8 @@
         .fmatch .tag-sm{font-size:9px;font-weight:700;letter-spacing:.06em;padding:2px 7px;border-radius:var(--r-full);text-transform:uppercase}
         .tag-sm.top{background:var(--violet-soft);color:var(--violet);border:1px solid rgba(167,139,250,.4)}
         .fmatch .frow{display:flex;align-items:center;gap:var(--sp-2);margin-bottom:8px}
+        .fmatch .fbadge{width:28px;height:28px;object-fit:contain;flex-shrink:0;filter:drop-shadow(0 2px 6px rgba(0,0,0,.5))}
+        .fmatch .fbadge-fb{width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.05);display:flex;align-items:center;justify-content:center;font-size:9px;color:var(--text-3);font-weight:700;flex-shrink:0}
         .fmatch .fname{flex:1;min-width:0;font-size:13px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
         .fmatch .fmeta{display:flex;justify-content:space-between;align-items:center;margin-top:var(--sp-3);padding-top:var(--sp-3);border-top:1px solid var(--border);font-size:10px;color:var(--text-3)}
         .fmatch .fmeta .ftime{color:var(--amber);font-weight:700;font-variant-numeric:tabular-nums}
@@ -137,6 +139,9 @@
         .teams{display:flex;align-items:center;justify-content:center;gap:var(--sp-6);flex-wrap:nowrap;position:relative}
         .team{flex:1;display:flex;flex-direction:column;align-items:center;gap:var(--sp-3);min-width:0}
         .badge-wrap{position:relative;width:96px;height:96px;display:flex;align-items:center;justify-content:center}
+        .badge-wrap .badge{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .4s var(--ease),transform .5s var(--ease-spring);filter:drop-shadow(0 8px 24px rgba(0,0,0,.6))}
+        .badge-wrap .badge.loaded{opacity:1}
+        .badge-wrap:hover .badge{transform:scale(1.08) rotate(-3deg)}
         .badge-wrap .fallback{width:96px;height:96px;border-radius:50%;background:linear-gradient(135deg,#1a2233,#0d1420);border:1px solid var(--border-hi);display:flex;align-items:center;justify-content:center;font-family:var(--font-serif);font-size:26px;color:var(--text-2);font-weight:500}
         .team .nm{font-size:16px;font-weight:600;text-align:center;overflow:hidden;text-overflow:ellipsis;max-width:100%}
         .score{font-family:var(--font-serif);font-weight:500;font-size:clamp(56px,9vw,88px);line-height:1;letter-spacing:-.04em;color:var(--emerald);text-shadow:0 0 40px rgba(52,211,153,.5),0 0 80px rgba(52,211,153,.25);white-space:nowrap;font-variant-numeric:tabular-nums}
@@ -168,6 +173,11 @@
         .standings td:first-child{font-family:var(--font-serif);font-weight:500;color:var(--text-2);width:32px}
         .standings tr.ucl td:first-child{color:var(--emerald);text-shadow:0 0 12px rgba(52,211,153,.5)}
         .standings tr.rel td:first-child{color:var(--rose);text-shadow:0 0 12px rgba(239,68,68,.5)}
+        .mini-badge-wrap{position:relative;display:inline-flex;width:24px;height:24px;vertical-align:middle;margin-right:var(--sp-3)}
+        .mini-badge{width:24px;height:24px;object-fit:contain;opacity:0;transition:opacity .3s var(--ease)}
+        .mini-badge.loaded{opacity:1}
+        .mini-fallback{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:8px;font-weight:700;color:var(--text-3);background:rgba(255,255,255,.05);border-radius:5px}
+        .mini-badge.loaded ~ .mini-fallback{display:none}
         .standings .team-name{vertical-align:middle;font-weight:500}
         .fab-hub{position:fixed;right:32px;bottom:calc(32px + env(safe-area-inset-bottom,0px));z-index:60;width:64px;height:64px}
         @media (max-width:480px){.fab-hub{right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));width:56px;height:56px}}
@@ -204,8 +214,6 @@
         .reasoning-bar-fill{height:100%;width:0;background:linear-gradient(90deg,var(--amber),#ffb968,var(--cyan));background-size:300% 100%;transition:width .5s var(--ease);box-shadow:0 0 12px var(--amber-glow);animation:loadingShimmer 1.5s linear infinite}
         .bzzorio-btn{background:linear-gradient(135deg,var(--emerald),#6ee7b7);color:#001a0f;display:none;margin-top:12px;box-shadow:0 4px 12px rgba(52,211,153,.3)}
         .bzzorio-btn:hover{box-shadow:0 8px 24px rgba(52,211,153,.5)}
-
-        /* === 新增样式 === */
         .warn-banner{display:none;margin:0 0 var(--sp-6);padding:12px 16px;border-radius:var(--r-md);background:linear-gradient(135deg,rgba(251,191,36,.12),rgba(251,191,36,.03));border:1px solid rgba(251,191,36,.35);color:var(--gold);font-size:13px;line-height:1.6}
         .warn-banner.show{display:block}
         .warn-banner code{font-family:var(--font-mono);font-size:12px;background:rgba(0,0,0,.3);padding:1px 6px;border-radius:5px;color:#ffc48a}
@@ -481,7 +489,7 @@
         document.getElementById('dashRecord').textContent = state.fixtures.filter(f => !f.finished && !f.predictions).length;
     }
 
-    /* ---------- 焦点卡 ---------- */
+    /* ---------- 焦点卡 (带队徽) ---------- */
     function renderFocusMatches() {
         const scroll = document.getElementById('focusScroll');
         const fx = state.fixtures.filter(f => f.round === state.currentRound).slice(0, 8);
@@ -489,12 +497,17 @@
         scroll.innerHTML = fx.map((f,i) => `
         <div class="fmatch" data-i="${i}">
             <div class="tagline"><span class="tag-sm top">${f.predictions?'已建模':'待预测'}</span></div>
-            <div class="frow"><span class="fname">${escapeHtml(f.home)}</span></div>
-            <div class="frow"><span class="fname">${escapeHtml(f.away)}</span></div>
+            <div class="frow">
+                ${f.homeCrest ? `<img class="fbadge" src="${f.homeCrest}" onerror="this.style.display='none'">` : `<div class="fbadge-fb">${f.home.slice(0,2)}</div>`}
+                <span class="fname">${escapeHtml(f.home)}</span>
+            </div>
+            <div class="frow">
+                ${f.awayCrest ? `<img class="fbadge" src="${f.awayCrest}" onerror="this.style.display='none'">` : `<div class="fbadge-fb">${f.away.slice(0,2)}</div>`}
+                <span class="fname">${escapeHtml(f.away)}</span>
+            </div>
             <div class="fmeta"><span>第 ${f.round} 轮</span><span class="ftime">${formatMYT(f.kickoff,{month:'short',day:'numeric'})}</span></div>
         </div>
     `).join('');
-        // 点击卡片选中对应比赛
         scroll.querySelectorAll('.fmatch').forEach(el => {
             el.onclick = () => {
                 const i = +el.dataset.i;
@@ -504,7 +517,7 @@
         });
     }
 
-    /* ---------- 积分榜 ---------- */
+    /* ---------- 积分榜 (带队徽) ---------- */
     function renderStandings(list) {
         const el = document.getElementById('standings');
         if (!list || !list.length) {
@@ -515,7 +528,13 @@
             const cls = i < 4 ? 'ucl' : i >= list.length - 3 ? 'rel' : '';
             return `<tr class="${cls}">
             <td>${s.position ?? (i+1)}</td>
-            <td><span class="team-name">${escapeHtml(s.team)}</span></td>
+            <td>
+                <span class="mini-badge-wrap">
+                    ${s.crest ? `<img class="mini-badge loaded" src="${s.crest}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">` : ''}
+                    <span class="mini-fallback" ${s.crest ? 'style="display:none"' : ''}>${(s.team||'').slice(0,3).toUpperCase()}</span>
+                </span>
+                <span class="team-name">${escapeHtml(s.team)}</span>
+            </td>
             <td>${s.played ?? 0}</td><td>${s.won ?? 0}</td><td>${s.drawn ?? 0}</td><td>${s.lost ?? 0}</td>
             <td>${s.gf ?? 0}:${s.ga ?? 0}</td>
             <td style="color:#fbbf24;font-weight:700">${s.points ?? 0}</td>
@@ -619,6 +638,7 @@ ${ctx}
         });
     }
 
+    /* ---------- 详情页 (带队徽) ---------- */
     function renderResultUI(fx, data) {
         const hw = +data.homeWin || 33, dr = +data.draw || 33, aw = +data.awayWin || 34;
         const C = 2 * Math.PI * 42;
@@ -626,12 +646,18 @@ ${ctx}
         <div class="scoreboard">
             <div class="teams">
                 <div class="team left">
-                    <div class="badge-wrap"><div class="fallback">${escapeHtml(fx.home.slice(0,3).toUpperCase())}</div></div>
+                    <div class="badge-wrap">
+                        ${fx.homeCrest ? `<img class="badge loaded" src="${fx.homeCrest}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">` : ''}
+                        <div class="fallback" ${fx.homeCrest ? 'style="display:none"' : ''}>${fx.home.slice(0,3).toUpperCase()}</div>
+                    </div>
                     <div class="nm">${escapeHtml(fx.home)}</div>
                 </div>
                 <div class="score">${escapeHtml(data.score || '1-0')}</div>
                 <div class="team right">
-                    <div class="badge-wrap"><div class="fallback">${escapeHtml(fx.away.slice(0,3).toUpperCase())}</div></div>
+                    <div class="badge-wrap">
+                        ${fx.awayCrest ? `<img class="badge loaded" src="${fx.awayCrest}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">` : ''}
+                        <div class="fallback" ${fx.awayCrest ? 'style="display:none"' : ''}>${fx.away.slice(0,3).toUpperCase()}</div>
+                    </div>
                     <div class="nm">${escapeHtml(fx.away)}</div>
                 </div>
             </div>
@@ -728,7 +754,6 @@ ${ctx}
             document.getElementById('fplLoading').style.display = 'none';
             document.getElementById('fplContent').style.display = 'block';
         } catch (e) {
-            // 没有 fpl.json 时静默隐藏整个区块
             document.getElementById('fplSection').style.display = 'none';
         }
     }
