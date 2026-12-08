@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
     <meta name="theme-color" content="#08090d">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23ff9f43'/><text y='.9em' x='50%25' text-anchor='middle' font-size='60' fill='%23000'>⚽</text></svg>">
-    <title>英超预测引擎 v17.2</title>
+    <title>英超预测引擎 v17.3</title>
     <meta property="og:type" content="website">
     <meta property="og:title" content="英超预测引擎 · 2026/27">
     <meta property="og:description" content="Football-Data 权威底座 + Groq 叙事 · 免费开源的 AI 英超比分预测">
@@ -345,7 +345,7 @@
 
 <script>
     /* ============================================================
-     *  英超预测引擎 v17.2 · 前端
+     *  英超预测引擎 v17.3 · 前端
      * ============================================================ */
     const state = { fixtures: [], standings: [], currentRound: 1 };
     const HIST_KEY = 'pl_history_v2';
@@ -464,24 +464,97 @@
         rs.innerHTML = rounds.map(r => `<option value="${r}" ${r===state.currentRound?'selected':''}>第 ${r} 轮</option>`).join('');
         updateMatchList();
         rs.onchange = () => { state.currentRound = +rs.value; updateMatchList(); };
-        document.getElementById('matchSel').onchange = checkBzzorio;
+        document.getElementById('matchSel').onchange = updateMatchState;
     }
     function updateMatchList() {
         const fx = state.fixtures.filter(f => f.round === state.currentRound);
         document.getElementById('matchSel').innerHTML = fx.length
-            ? fx.map((f,i) => `<option value="${i}">${escapeHtml(f.home)} vs ${escapeHtml(f.away)}</option>`).join('')
+            ? fx.map((f,i) => `<option value="${i}">${f.finished || new Date(f.kickoff) < new Date() ? '🏁 ' : ''}${escapeHtml(f.home)} vs ${escapeHtml(f.away)}</option>`).join('')
             : '<option value="">本轮无比赛</option>';
-        checkBzzorio();
+        updateMatchState();
     }
     function currentMatch() {
         const idx = +document.getElementById('matchSel').value;
         if (!Number.isInteger(idx)) return null;
         return state.fixtures.filter(f => f.round === state.currentRound)[idx] || null;
     }
-    function checkBzzorio() {
+
+    /* ---------- 比赛状态控制 ---------- */
+    function updateMatchState() {
         const fx = currentMatch();
-        document.getElementById('bzzorioBtn').style.display = (fx && fx.predictions) ? 'block' : 'none';
+        const btnPredict = document.getElementById('predictBtn');
+        const btnBzz = document.getElementById('bzzorioBtn');
+        const intel = document.getElementById('intel');
+        const resCard = document.getElementById('resultCard');
+
+        if (!fx) return;
+
+        const isPast = fx.finished || new Date(fx.kickoff) < new Date();
+
+        if (isPast) {
+            btnPredict.disabled = true;
+            btnPredict.textContent = '⏱ 比赛已结束';
+            btnPredict.style.opacity = '0.5';
+            btnPredict.style.background = 'var(--text-4)';
+            btnBzz.style.display = 'none';
+            intel.disabled = true;
+            intel.placeholder = '比赛已结束，无法填写情报';
+            renderMatchResult(fx);
+        } else {
+            btnPredict.disabled = false;
+            btnPredict.textContent = '⚡ 生成 AI 深度预测';
+            btnPredict.style.opacity = '1';
+            btnPredict.style.background = 'linear-gradient(135deg,var(--amber) 0%,#ffb968 100%)';
+            btnBzz.style.display = (fx.predictions) ? 'block' : 'none';
+            intel.disabled = false;
+            intel.placeholder = '例：萨利巴背伤缺席；利物浦无锋阵...';
+            resCard.innerHTML = `
+            <div class="empty">
+                <div class="empty-ball"></div>
+                <div>选择比赛 → 填写情报 → 开始预测</div>
+            </div>`;
+        }
     }
+
+    /* ---------- 渲染赛果 ---------- */
+    function renderMatchResult(fx) {
+        const resCard = document.getElementById('resultCard');
+        let scoreText = '待定';
+        if (fx.homeGoals !== null && fx.awayGoals !== null) {
+            scoreText = `${fx.homeGoals} - ${fx.awayGoals}`;
+        } else if (new Date(fx.kickoff) < new Date()) {
+            scoreText = '完赛中';
+        }
+
+        resCard.innerHTML = `
+        <div class="scoreboard" style="background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent 60%);">
+            <div style="color:var(--text-3);font-size:12px;margin-bottom:16px;letter-spacing:0.1em;">
+                ${fx.finished ? '🏁 全场结束' : '⏱ 比赛进行中'}
+            </div>
+            <div class="teams">
+                <div class="team left">
+                    <div class="badge-wrap">
+                        ${fx.homeCrest ? `<img class="badge loaded" src="${fx.homeCrest}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">` : ''}
+                        <div class="fallback" ${fx.homeCrest ? 'style="display:none"' : ''}>${fx.home.slice(0,3).toUpperCase()}</div>
+                    </div>
+                    <div class="nm">${escapeHtml(fx.home)}</div>
+                </div>
+                <div class="score" style="color:var(--text);">${scoreText}</div>
+                <div class="team right">
+                    <div class="badge-wrap">
+                        ${fx.awayCrest ? `<img class="badge loaded" src="${fx.awayCrest}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">` : ''}
+                        <div class="fallback" ${fx.awayCrest ? 'style="display:none"' : ''}>${fx.away.slice(0,3).toUpperCase()}</div>
+                    </div>
+                    <div class="nm">${escapeHtml(fx.away)}</div>
+                </div>
+            </div>
+            <div style="margin-top:24px;color:var(--text-4);font-size:12px;">
+                开赛时间：${formatMYT(fx.kickoff)} (马来西亚时间)
+            </div>
+        </div>
+    `;
+    }
+
     function refreshDashboard() {
         document.getElementById('dashRound').textContent = '第 ' + state.currentRound + ' 轮';
         document.getElementById('dashPlayed').textContent = state.fixtures.filter(f => f.finished).length;
@@ -489,14 +562,14 @@
         document.getElementById('dashRecord').textContent = state.fixtures.filter(f => !f.finished && !f.predictions).length;
     }
 
-    /* ---------- 焦点卡 (带队徽) ---------- */
+    /* ---------- 焦点卡 ---------- */
     function renderFocusMatches() {
         const scroll = document.getElementById('focusScroll');
         const fx = state.fixtures.filter(f => f.round === state.currentRound).slice(0, 8);
         if (!fx.length) { scroll.innerHTML = '<div class="focus-empty">本轮无赛程</div>'; return; }
         scroll.innerHTML = fx.map((f,i) => `
         <div class="fmatch" data-i="${i}">
-            <div class="tagline"><span class="tag-sm top">${f.predictions?'已建模':'待预测'}</span></div>
+            <div class="tagline"><span class="tag-sm top">${f.finished ? '已完赛' : (f.predictions?'已建模':'待预测')}</span></div>
             <div class="frow">
                 ${f.homeCrest ? `<img class="fbadge" src="${f.homeCrest}" onerror="this.style.display='none'">` : `<div class="fbadge-fb">${f.home.slice(0,2)}</div>`}
                 <span class="fname">${escapeHtml(f.home)}</span>
@@ -505,23 +578,23 @@
                 ${f.awayCrest ? `<img class="fbadge" src="${f.awayCrest}" onerror="this.style.display='none'">` : `<div class="fbadge-fb">${f.away.slice(0,2)}</div>`}
                 <span class="fname">${escapeHtml(f.away)}</span>
             </div>
-            <div class="fmeta"><span>第 ${f.round} 轮</span><span class="ftime">${formatMYT(f.kickoff,{month:'short',day:'numeric'})}</span></div>
+            <div class="fmeta"><span>第 ${f.round} 轮</span><span class="ftime">${f.finished ? `${f.homeGoals}-${f.awayGoals}` : formatMYT(f.kickoff,{month:'short',day:'numeric'})}</span></div>
         </div>
     `).join('');
         scroll.querySelectorAll('.fmatch').forEach(el => {
             el.onclick = () => {
                 const i = +el.dataset.i;
                 const sel = document.getElementById('matchSel');
-                if (sel.options[i]) { sel.value = String(i); checkBzzorio(); sel.scrollIntoView({block:'nearest'}); }
+                if (sel.options[i]) { sel.value = String(i); updateMatchState(); sel.scrollIntoView({block:'nearest'}); }
             };
         });
     }
 
-    /* ---------- 积分榜 (带队徽) ---------- */
+    /* ---------- 积分榜 ---------- */
     function renderStandings(list) {
         const el = document.getElementById('standings');
         if (!list || !list.length) {
-            el.innerHTML = '<div class="empty">暂无积分榜数据 · 请先运行 update.bat</div>';
+            el.innerHTML = '<div class="empty">暂无积分榜数据</div>';
             return;
         }
         const rows = list.map((s, i) => {
@@ -562,7 +635,7 @@
         if (!key) return toast('请先填入 Groq API Key，或点击绿色按钮查看数据模型', 'warn');
         const fx = currentMatch();
         if (!fx) return toast('比赛不存在', 'warn');
-        if (fx.finished) return toast('该比赛已结束', 'warn');
+        if (fx.finished || new Date(fx.kickoff) < new Date()) return toast('该比赛已结束，无法预测', 'warn');
 
         const intel = document.getElementById('intel').value.trim();
         btn.disabled = true;
@@ -638,7 +711,6 @@ ${ctx}
         });
     }
 
-    /* ---------- 详情页 (带队徽) ---------- */
     function renderResultUI(fx, data) {
         const hw = +data.homeWin || 33, dr = +data.draw || 33, aw = +data.awayWin || 34;
         const C = 2 * Math.PI * 42;
