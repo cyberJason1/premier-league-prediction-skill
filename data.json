@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:39:53.843Z",
+  "updatedAt": "2026-12-08T16:42:09.772Z",
   "season": "current",
   "fixtures": [
     {
@@ -15,14 +15,13 @@
       "finished": true,
       "homeGoals": 3,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560543,
       "round": 1,
       "home": "Hull City AFC",
-      "away": "Manchester United FC",
+      "away": "曼联",
       "homeEn": "Hull City AFC",
       "awayEn": "Manchester United FC",
       "homeCrest": "https://crests.football-data.org/322.png",
@@ -31,8 +30,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560544,
@@ -47,8 +45,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560545,
@@ -63,8 +60,7 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560546,
@@ -79,8 +75,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560547,
@@ -95,13 +90,12 @@
       "finished": true,
       "homeGoals": 3,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560548,
       "round": 1,
-      "home": "Manchester City FC",
+      "home": "曼城",
       "away": "伯恩茅斯",
       "homeEn": "Manchester City FC",
       "awayEn": "AFC Bournemouth",
@@ -111,8 +105,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560549,
@@ -127,8 +120,7 @@
       "finished": true,
       "homeGoals": 4,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560550,
@@ -143,8 +135,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 2,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560551,
@@ -159,14 +150,13 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 3,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560555,
       "round": 2,
       "home": "水晶宫",
-      "away": "Manchester City FC",
+      "away": "曼城",
       "homeEn": "Crystal Palace FC",
       "awayEn": "Manchester City FC",
       "homeCrest": "https://crests.football-data.org/354.png",
@@ -175,8 +165,7 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 4,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560552,
@@ -191,8 +180,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 2,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560560,
@@ -207,8 +195,7 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560561,
@@ -223,8 +210,7 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560558,
@@ -239,8 +225,7 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 2,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560554,
@@ -255,8 +240,7 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560556,
@@ -271,8 +255,7 @@
       "finished": true,
       "homeGoals": 4,
       "awayGoals": 3,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560559,
@@ -287,13 +270,12 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560553,
       "round": 2,
-      "home": "Manchester United FC",
+      "home": "曼联",
       "away": "Ipswich Town FC",
       "homeEn": "Manchester United FC",
       "awayEn": "Ipswich Town FC",
@@ -303,8 +285,7 @@
       "finished": true,
       "homeGoals": 5,
       "awayGoals": 2,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560557,
@@ -319,8 +300,7 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560566,
@@ -335,8 +315,7 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 2,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560571,
@@ -351,8 +330,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 2,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560562,
@@ -367,13 +345,12 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560563,
       "round": 3,
-      "home": "Manchester City FC",
+      "home": "曼城",
       "away": "Coventry City FC",
       "homeEn": "Manchester City FC",
       "awayEn": "Coventry City FC",
@@ -383,8 +360,7 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560564,
@@ -399,8 +375,7 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560565,
@@ -415,8 +390,7 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560568,
@@ -431,8 +405,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 3,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560569,
@@ -447,14 +420,13 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560567,
       "round": 3,
       "home": "埃弗顿",
-      "away": "Manchester United FC",
+      "away": "曼联",
       "homeEn": "Everton FC",
       "awayEn": "Manchester United FC",
       "homeCrest": "https://crests.football-data.org/62.png",
@@ -463,8 +435,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 2,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560570,
@@ -479,8 +450,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560572,
@@ -495,8 +465,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 3,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560573,
@@ -511,8 +480,7 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560574,
@@ -527,8 +495,7 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 2,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560576,
@@ -543,8 +510,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 2,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560581,
@@ -559,8 +525,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 2,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560575,
@@ -575,8 +540,7 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560577,
@@ -591,8 +555,7 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 2,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560578,
@@ -607,14 +570,13 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 5,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560580,
       "round": 4,
-      "home": "Manchester United FC",
-      "away": "Manchester City FC",
+      "home": "曼联",
+      "away": "曼城",
       "homeEn": "Manchester United FC",
       "awayEn": "Manchester City FC",
       "homeCrest": "https://crests.football-data.org/66.png",
@@ -623,8 +585,7 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560579,
@@ -639,8 +600,7 @@
       "finished": true,
       "homeGoals": 4,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560591,
@@ -655,8 +615,7 @@
       "finished": true,
       "homeGoals": 3,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560587,
@@ -671,8 +630,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 3,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560584,
@@ -687,8 +645,7 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560586,
@@ -703,8 +660,7 @@
       "finished": true,
       "homeGoals": 3,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560588,
@@ -719,8 +675,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560589,
@@ -735,8 +690,7 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560582,
@@ -751,8 +705,7 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560585,
@@ -767,13 +720,12 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560590,
       "round": 5,
-      "home": "Manchester City FC",
+      "home": "曼城",
       "away": "桑德兰",
       "homeEn": "Manchester City FC",
       "awayEn": "Sunderland AFC",
@@ -783,14 +735,13 @@
       "finished": true,
       "homeGoals": 5,
       "awayGoals": 3,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560583,
       "round": 5,
       "home": "富勒姆",
-      "away": "Manchester United FC",
+      "away": "曼联",
       "homeEn": "Fulham FC",
       "awayEn": "Manchester United FC",
       "homeCrest": "https://crests.football-data.org/63.png",
@@ -799,8 +750,7 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560593,
@@ -815,8 +765,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560592,
@@ -831,8 +780,7 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 2,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560595,
@@ -847,8 +795,7 @@
       "finished": true,
       "homeGoals": 5,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560599,
@@ -863,8 +810,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560601,
@@ -879,13 +825,12 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 2,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560600,
       "round": 6,
-      "home": "Manchester United FC",
+      "home": "曼联",
       "away": "热刺",
       "homeEn": "Manchester United FC",
       "awayEn": "Tottenham Hotspur FC",
@@ -895,8 +840,7 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560594,
@@ -911,8 +855,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 2,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560596,
@@ -927,14 +870,13 @@
       "finished": true,
       "homeGoals": 3,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560598,
       "round": 6,
       "home": "利物浦",
-      "away": "Manchester City FC",
+      "away": "曼城",
       "homeEn": "Liverpool FC",
       "awayEn": "Manchester City FC",
       "homeCrest": "https://crests.football-data.org/64.png",
@@ -943,8 +885,7 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 3,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560597,
@@ -959,8 +900,7 @@
       "finished": true,
       "homeGoals": 4,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560603,
@@ -975,8 +915,7 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 2,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560602,
@@ -991,13 +930,12 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560610,
       "round": 7,
-      "home": "Manchester City FC",
+      "home": "曼城",
       "away": "Ipswich Town FC",
       "homeEn": "Manchester City FC",
       "awayEn": "Ipswich Town FC",
@@ -1007,8 +945,7 @@
       "finished": true,
       "homeGoals": 3,
       "awayGoals": 2,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560611,
@@ -1023,8 +960,7 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 2,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560607,
@@ -1039,8 +975,7 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560604,
@@ -1055,14 +990,13 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560605,
       "round": 7,
       "home": "利兹联",
-      "away": "Manchester United FC",
+      "away": "曼联",
       "homeEn": "Leeds United FC",
       "awayEn": "Manchester United FC",
       "homeCrest": "https://crests.football-data.org/341.png",
@@ -1071,8 +1005,7 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560609,
@@ -1087,8 +1020,7 @@
       "finished": true,
       "homeGoals": 5,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560608,
@@ -1103,8 +1035,7 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560606,
@@ -1119,8 +1050,7 @@
       "finished": true,
       "homeGoals": 3,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560620,
@@ -1135,14 +1065,13 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560614,
       "round": 8,
       "home": "阿斯顿维拉",
-      "away": "Manchester City FC",
+      "away": "曼城",
       "homeEn": "Aston Villa FC",
       "awayEn": "Manchester City FC",
       "homeCrest": "https://crests.football-data.org/58.png",
@@ -1151,8 +1080,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560616,
@@ -1167,8 +1095,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560618,
@@ -1183,8 +1110,7 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560617,
@@ -1199,8 +1125,7 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 2,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560612,
@@ -1215,8 +1140,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560613,
@@ -1231,13 +1155,12 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 2,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560615,
       "round": 8,
-      "home": "Manchester United FC",
+      "home": "曼联",
       "away": "伯恩茅斯",
       "homeEn": "Manchester United FC",
       "awayEn": "AFC Bournemouth",
@@ -1247,8 +1170,7 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 3,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560619,
@@ -1263,8 +1185,7 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560621,
@@ -1279,14 +1200,13 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560626,
       "round": 9,
       "home": "切尔西",
-      "away": "Manchester United FC",
+      "away": "曼联",
       "homeEn": "Chelsea FC",
       "awayEn": "Manchester United FC",
       "homeCrest": "https://crests.football-data.org/61.png",
@@ -1295,13 +1215,12 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560623,
       "round": 9,
-      "home": "Manchester City FC",
+      "home": "曼城",
       "away": "布莱顿",
       "homeEn": "Manchester City FC",
       "awayEn": "Brighton & Hove Albion FC",
@@ -1311,8 +1230,7 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560624,
@@ -1327,8 +1245,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560625,
@@ -1343,8 +1260,7 @@
       "finished": true,
       "homeGoals": 3,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560629,
@@ -1359,8 +1275,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 2,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560630,
@@ -1375,8 +1290,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560627,
@@ -1391,8 +1305,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560628,
@@ -1407,8 +1320,7 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560631,
@@ -1423,8 +1335,7 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560622,
@@ -1439,8 +1350,7 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560634,
@@ -1455,8 +1365,7 @@
       "finished": true,
       "homeGoals": 3,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560632,
@@ -1471,8 +1380,7 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560640,
@@ -1487,8 +1395,7 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560633,
@@ -1503,14 +1410,13 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560641,
       "round": 10,
       "home": "诺丁汉森林",
-      "away": "Manchester City FC",
+      "away": "曼城",
       "homeEn": "Nottingham Forest FC",
       "awayEn": "Manchester City FC",
       "homeCrest": "https://crests.football-data.org/351.png",
@@ -1519,8 +1425,7 @@
       "finished": true,
       "homeGoals": 3,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560635,
@@ -1535,8 +1440,7 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 3,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560636,
@@ -1551,8 +1455,7 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560637,
@@ -1567,8 +1470,7 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 2,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560638,
@@ -1583,13 +1485,12 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560639,
       "round": 10,
-      "home": "Manchester United FC",
+      "home": "曼联",
       "away": "阿斯顿维拉",
       "homeEn": "Manchester United FC",
       "awayEn": "Aston Villa FC",
@@ -1599,13 +1500,12 @@
       "finished": true,
       "homeGoals": 4,
       "awayGoals": 4,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560643,
       "round": 11,
-      "home": "Manchester City FC",
+      "home": "曼城",
       "away": "富勒姆",
       "homeEn": "Manchester City FC",
       "awayEn": "Fulham FC",
@@ -1615,8 +1515,7 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560642,
@@ -1631,8 +1530,7 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 4,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560644,
@@ -1647,8 +1545,7 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560647,
@@ -1663,8 +1560,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560648,
@@ -1679,8 +1575,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560650,
@@ -1695,8 +1590,7 @@
       "finished": true,
       "homeGoals": 3,
       "awayGoals": 2,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560651,
@@ -1711,8 +1605,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 2,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560646,
@@ -1727,14 +1620,13 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560645,
       "round": 11,
       "home": "利物浦",
-      "away": "Manchester United FC",
+      "away": "曼联",
       "homeEn": "Liverpool FC",
       "awayEn": "Manchester United FC",
       "homeCrest": "https://crests.football-data.org/64.png",
@@ -1743,8 +1635,7 @@
       "finished": true,
       "homeGoals": 4,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560649,
@@ -1759,8 +1650,7 @@
       "finished": true,
       "homeGoals": 4,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560658,
@@ -1775,8 +1665,7 @@
       "finished": true,
       "homeGoals": 3,
       "awayGoals": 2,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560652,
@@ -1791,13 +1680,12 @@
       "finished": true,
       "homeGoals": 3,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560655,
       "round": 12,
-      "home": "Manchester United FC",
+      "home": "曼联",
       "away": "布伦特福德",
       "homeEn": "Manchester United FC",
       "awayEn": "Brentford FC",
@@ -1807,8 +1695,7 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 4,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560653,
@@ -1823,8 +1710,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 2,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560656,
@@ -1839,8 +1725,7 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560657,
@@ -1855,8 +1740,7 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 2,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560659,
@@ -1871,8 +1755,7 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560660,
@@ -1887,8 +1770,7 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 2,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560661,
@@ -1903,14 +1785,13 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 3,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560654,
       "round": 12,
       "home": "阿森纳",
-      "away": "Manchester City FC",
+      "away": "曼城",
       "homeEn": "Arsenal FC",
       "awayEn": "Manchester City FC",
       "homeCrest": "https://crests.football-data.org/57.png",
@@ -1919,8 +1800,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 2,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560668,
@@ -1935,8 +1815,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560663,
@@ -1951,8 +1830,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560664,
@@ -1967,8 +1845,7 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560665,
@@ -1983,13 +1860,12 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560669,
       "round": 13,
-      "home": "Manchester City FC",
+      "home": "曼城",
       "away": "利兹联",
       "homeEn": "Manchester City FC",
       "awayEn": "Leeds United FC",
@@ -1999,8 +1875,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560666,
@@ -2015,8 +1890,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560667,
@@ -2031,14 +1905,13 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560670,
       "round": 13,
       "home": "纽卡斯尔联",
-      "away": "Manchester United FC",
+      "away": "曼联",
       "homeEn": "Newcastle United FC",
       "awayEn": "Manchester United FC",
       "homeCrest": "https://crests.football-data.org/67.png",
@@ -2047,8 +1920,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560671,
@@ -2063,8 +1935,7 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560662,
@@ -2079,8 +1950,7 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560676,
@@ -2095,8 +1965,7 @@
       "finished": true,
       "homeGoals": 3,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560674,
@@ -2111,8 +1980,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560678,
@@ -2127,8 +1995,7 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 2,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560679,
@@ -2143,13 +2010,12 @@
       "finished": true,
       "homeGoals": 3,
       "awayGoals": 3,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560673,
       "round": 14,
-      "home": "Manchester United FC",
+      "home": "曼联",
       "away": "Coventry City FC",
       "homeEn": "Manchester United FC",
       "awayEn": "Coventry City FC",
@@ -2159,8 +2025,7 @@
       "finished": true,
       "homeGoals": 3,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560680,
@@ -2175,14 +2040,13 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 0,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560677,
       "round": 14,
       "home": "布伦特福德",
-      "away": "Manchester City FC",
+      "away": "曼城",
       "homeEn": "Brentford FC",
       "awayEn": "Manchester City FC",
       "homeCrest": "https://crests.football-data.org/402.png",
@@ -2191,8 +2055,7 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560675,
@@ -2207,8 +2070,7 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560681,
@@ -2223,8 +2085,7 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 2,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560672,
@@ -2239,8 +2100,7 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED",
-      "predictions": null
+      "status": "FINISHED"
     },
     {
       "id": 560686,
@@ -2255,8 +2115,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560690,
@@ -2271,8 +2130,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560691,
@@ -2287,13 +2145,12 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560689,
       "round": 15,
-      "home": "Manchester City FC",
+      "home": "曼城",
       "away": "切尔西",
       "homeEn": "Manchester City FC",
       "awayEn": "Chelsea FC",
@@ -2303,8 +2160,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560682,
@@ -2319,8 +2175,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560685,
@@ -2335,8 +2190,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560688,
@@ -2351,8 +2205,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560687,
@@ -2367,14 +2220,13 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560683,
       "round": 15,
       "home": "水晶宫",
-      "away": "Manchester United FC",
+      "away": "曼联",
       "homeEn": "Crystal Palace FC",
       "awayEn": "Manchester United FC",
       "homeCrest": "https://crests.football-data.org/354.png",
@@ -2383,8 +2235,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560684,
@@ -2399,8 +2250,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560695,
@@ -2415,8 +2265,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560692,
@@ -2431,13 +2280,12 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560696,
       "round": 16,
-      "home": "Manchester City FC",
+      "home": "曼城",
       "away": "Hull City AFC",
       "homeEn": "Manchester City FC",
       "awayEn": "Hull City AFC",
@@ -2447,8 +2295,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560698,
@@ -2463,8 +2310,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560700,
@@ -2479,8 +2325,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560693,
@@ -2495,8 +2340,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560694,
@@ -2511,8 +2355,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560697,
@@ -2527,14 +2370,13 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560699,
       "round": 16,
       "home": "阿森纳",
-      "away": "Manchester United FC",
+      "away": "曼联",
       "homeEn": "Arsenal FC",
       "awayEn": "Manchester United FC",
       "homeCrest": "https://crests.football-data.org/57.png",
@@ -2543,8 +2385,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560701,
@@ -2559,8 +2400,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560702,
@@ -2575,8 +2415,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560705,
@@ -2591,8 +2430,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560708,
@@ -2607,8 +2445,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560709,
@@ -2623,8 +2460,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560711,
@@ -2639,8 +2475,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560710,
@@ -2655,14 +2490,13 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560707,
       "round": 17,
       "home": "纽卡斯尔联",
-      "away": "Manchester City FC",
+      "away": "曼城",
       "homeEn": "Newcastle United FC",
       "awayEn": "Manchester City FC",
       "homeCrest": "https://crests.football-data.org/67.png",
@@ -2671,8 +2505,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560706,
@@ -2687,13 +2520,12 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560703,
       "round": 17,
-      "home": "Manchester United FC",
+      "home": "曼联",
       "away": "诺丁汉森林",
       "homeEn": "Manchester United FC",
       "awayEn": "Nottingham Forest FC",
@@ -2703,8 +2535,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560704,
@@ -2719,8 +2550,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560716,
@@ -2735,8 +2565,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560719,
@@ -2751,14 +2580,13 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560720,
       "round": 18,
       "home": "埃弗顿",
-      "away": "Manchester City FC",
+      "away": "曼城",
       "homeEn": "Everton FC",
       "awayEn": "Manchester City FC",
       "homeCrest": "https://crests.football-data.org/62.png",
@@ -2767,8 +2595,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560712,
@@ -2783,8 +2610,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560713,
@@ -2799,8 +2625,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560715,
@@ -2815,13 +2640,12 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560717,
       "round": 18,
-      "home": "Manchester United FC",
+      "home": "曼联",
       "away": "桑德兰",
       "homeEn": "Manchester United FC",
       "awayEn": "Sunderland AFC",
@@ -2831,8 +2655,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560721,
@@ -2847,8 +2670,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560714,
@@ -2863,8 +2685,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560718,
@@ -2879,8 +2700,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560724,
@@ -2895,14 +2715,13 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560730,
       "round": 19,
       "home": "布莱顿",
-      "away": "Manchester United FC",
+      "away": "曼联",
       "homeEn": "Brighton & Hove Albion FC",
       "awayEn": "Manchester United FC",
       "homeCrest": "https://crests.football-data.org/397.png",
@@ -2911,8 +2730,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560723,
@@ -2927,8 +2745,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560725,
@@ -2943,8 +2760,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560726,
@@ -2959,8 +2775,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560727,
@@ -2975,8 +2790,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560729,
@@ -2991,8 +2805,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560722,
@@ -3007,8 +2820,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560728,
@@ -3023,13 +2835,12 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560731,
       "round": 19,
-      "home": "Manchester City FC",
+      "home": "曼城",
       "away": "热刺",
       "homeEn": "Manchester City FC",
       "awayEn": "Tottenham Hotspur FC",
@@ -3039,8 +2850,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560732,
@@ -3055,8 +2865,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560735,
@@ -3071,8 +2880,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560736,
@@ -3087,8 +2895,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560738,
@@ -3103,8 +2910,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560739,
@@ -3119,8 +2925,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560737,
@@ -3135,8 +2940,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560740,
@@ -3151,8 +2955,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560741,
@@ -3167,14 +2970,13 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560733,
       "round": 20,
       "home": "利兹联",
-      "away": "Manchester City FC",
+      "away": "曼城",
       "homeEn": "Leeds United FC",
       "awayEn": "Manchester City FC",
       "homeCrest": "https://crests.football-data.org/341.png",
@@ -3183,13 +2985,12 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560734,
       "round": 20,
-      "home": "Manchester United FC",
+      "home": "曼联",
       "away": "纽卡斯尔联",
       "homeEn": "Manchester United FC",
       "awayEn": "Newcastle United FC",
@@ -3199,8 +3000,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560748,
@@ -3215,13 +3015,12 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560743,
       "round": 21,
-      "home": "Manchester City FC",
+      "home": "曼城",
       "away": "诺丁汉森林",
       "homeEn": "Manchester City FC",
       "awayEn": "Nottingham Forest FC",
@@ -3231,8 +3030,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560744,
@@ -3247,8 +3045,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560749,
@@ -3263,8 +3060,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560750,
@@ -3279,8 +3075,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560751,
@@ -3295,14 +3090,13 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560746,
       "round": 21,
       "home": "阿斯顿维拉",
-      "away": "Manchester United FC",
+      "away": "曼联",
       "homeEn": "Aston Villa FC",
       "awayEn": "Manchester United FC",
       "homeCrest": "https://crests.football-data.org/58.png",
@@ -3311,8 +3105,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560742,
@@ -3327,8 +3120,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560747,
@@ -3343,8 +3135,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560745,
@@ -3359,8 +3150,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560752,
@@ -3375,8 +3165,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560758,
@@ -3391,8 +3180,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560756,
@@ -3407,14 +3195,13 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560760,
       "round": 22,
       "home": "布莱顿",
-      "away": "Manchester City FC",
+      "away": "曼城",
       "homeEn": "Brighton & Hove Albion FC",
       "awayEn": "Manchester City FC",
       "homeCrest": "https://crests.football-data.org/397.png",
@@ -3423,8 +3210,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560753,
@@ -3439,8 +3225,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560754,
@@ -3455,8 +3240,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560755,
@@ -3471,8 +3255,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560761,
@@ -3487,13 +3270,12 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560759,
       "round": 22,
-      "home": "Manchester United FC",
+      "home": "曼联",
       "away": "利物浦",
       "homeEn": "Manchester United FC",
       "awayEn": "Liverpool FC",
@@ -3503,8 +3285,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560757,
@@ -3519,8 +3300,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560769,
@@ -3535,8 +3315,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560764,
@@ -3551,8 +3330,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560771,
@@ -3567,8 +3345,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560768,
@@ -3583,8 +3360,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560762,
@@ -3599,8 +3375,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560765,
@@ -3615,8 +3390,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560766,
@@ -3631,8 +3405,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560767,
@@ -3647,13 +3420,12 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560770,
       "round": 23,
-      "home": "Manchester City FC",
+      "home": "曼城",
       "away": "阿森纳",
       "homeEn": "Manchester City FC",
       "awayEn": "Arsenal FC",
@@ -3663,14 +3435,13 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560763,
       "round": 23,
       "home": "布伦特福德",
-      "away": "Manchester United FC",
+      "away": "曼联",
       "homeEn": "Brentford FC",
       "awayEn": "Manchester United FC",
       "homeCrest": "https://crests.football-data.org/402.png",
@@ -3679,8 +3450,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560772,
@@ -3695,8 +3465,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560773,
@@ -3711,8 +3480,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560774,
@@ -3727,8 +3495,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560775,
@@ -3743,8 +3510,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560776,
@@ -3759,8 +3525,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560777,
@@ -3775,14 +3540,13 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560778,
       "round": 24,
       "home": "富勒姆",
-      "away": "Manchester City FC",
+      "away": "曼城",
       "homeEn": "Fulham FC",
       "awayEn": "Manchester City FC",
       "homeCrest": "https://crests.football-data.org/63.png",
@@ -3791,8 +3555,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560779,
@@ -3807,13 +3570,12 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560780,
       "round": 24,
-      "home": "Manchester United FC",
+      "home": "曼联",
       "away": "切尔西",
       "homeEn": "Manchester United FC",
       "awayEn": "Chelsea FC",
@@ -3823,8 +3585,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560781,
@@ -3839,8 +3600,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560782,
@@ -3855,8 +3615,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560783,
@@ -3871,8 +3630,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560784,
@@ -3887,8 +3645,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560785,
@@ -3903,8 +3660,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560786,
@@ -3919,8 +3675,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560787,
@@ -3935,8 +3690,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560788,
@@ -3951,14 +3705,13 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560789,
       "round": 25,
       "home": "热刺",
-      "away": "Manchester City FC",
+      "away": "曼城",
       "homeEn": "Tottenham Hotspur FC",
       "awayEn": "Manchester City FC",
       "homeCrest": "https://crests.football-data.org/73.png",
@@ -3967,13 +3720,12 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560790,
       "round": 25,
-      "home": "Manchester United FC",
+      "home": "曼联",
       "away": "布莱顿",
       "homeEn": "Manchester United FC",
       "awayEn": "Brighton & Hove Albion FC",
@@ -3983,8 +3735,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560791,
@@ -3999,13 +3750,12 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560792,
       "round": 26,
-      "home": "Manchester City FC",
+      "home": "曼城",
       "away": "纽卡斯尔联",
       "homeEn": "Manchester City FC",
       "awayEn": "Newcastle United FC",
@@ -4015,8 +3765,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560793,
@@ -4031,8 +3780,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560794,
@@ -4047,8 +3795,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560795,
@@ -4063,8 +3810,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560796,
@@ -4079,8 +3825,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560797,
@@ -4095,14 +3840,13 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560798,
       "round": 26,
       "home": "诺丁汉森林",
-      "away": "Manchester United FC",
+      "away": "曼联",
       "homeEn": "Nottingham Forest FC",
       "awayEn": "Manchester United FC",
       "homeCrest": "https://crests.football-data.org/351.png",
@@ -4111,8 +3855,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560799,
@@ -4127,8 +3870,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560800,
@@ -4143,8 +3885,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560801,
@@ -4159,8 +3900,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560802,
@@ -4175,13 +3915,12 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560803,
       "round": 27,
-      "home": "Manchester United FC",
+      "home": "曼联",
       "away": "阿森纳",
       "homeEn": "Manchester United FC",
       "awayEn": "Arsenal FC",
@@ -4191,8 +3930,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560804,
@@ -4207,8 +3945,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560805,
@@ -4223,8 +3960,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560806,
@@ -4239,8 +3975,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560807,
@@ -4255,8 +3990,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560808,
@@ -4271,8 +4005,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560809,
@@ -4287,8 +4020,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560810,
@@ -4303,14 +4035,13 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560811,
       "round": 27,
       "home": "Hull City AFC",
-      "away": "Manchester City FC",
+      "away": "曼城",
       "homeEn": "Hull City AFC",
       "awayEn": "Manchester City FC",
       "homeCrest": "https://crests.football-data.org/322.png",
@@ -4319,8 +4050,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560812,
@@ -4335,8 +4065,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560813,
@@ -4351,13 +4080,12 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560814,
       "round": 28,
-      "home": "Manchester City FC",
+      "home": "曼城",
       "away": "埃弗顿",
       "homeEn": "Manchester City FC",
       "awayEn": "Everton FC",
@@ -4367,8 +4095,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560815,
@@ -4383,8 +4110,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560816,
@@ -4399,14 +4125,13 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560817,
       "round": 28,
       "home": "桑德兰",
-      "away": "Manchester United FC",
+      "away": "曼联",
       "homeEn": "Sunderland AFC",
       "awayEn": "Manchester United FC",
       "homeCrest": "https://crests.football-data.org/71.png",
@@ -4415,8 +4140,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560818,
@@ -4431,8 +4155,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560819,
@@ -4447,8 +4170,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560820,
@@ -4463,8 +4185,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560821,
@@ -4479,8 +4200,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560822,
@@ -4495,8 +4215,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560823,
@@ -4511,8 +4230,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560824,
@@ -4527,8 +4245,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560825,
@@ -4543,14 +4260,13 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560826,
       "round": 29,
       "home": "Coventry City FC",
-      "away": "Manchester City FC",
+      "away": "曼城",
       "homeEn": "Coventry City FC",
       "awayEn": "Manchester City FC",
       "homeCrest": "https://crests.football-data.org/1076.png",
@@ -4559,8 +4275,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560827,
@@ -4575,8 +4290,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560828,
@@ -4591,8 +4305,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560829,
@@ -4607,13 +4320,12 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560830,
       "round": 29,
-      "home": "Manchester United FC",
+      "home": "曼联",
       "away": "埃弗顿",
       "homeEn": "Manchester United FC",
       "awayEn": "Everton FC",
@@ -4623,8 +4335,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560831,
@@ -4639,8 +4350,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560832,
@@ -4655,8 +4365,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560833,
@@ -4671,14 +4380,13 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560834,
       "round": 30,
-      "home": "Manchester City FC",
-      "away": "Manchester United FC",
+      "home": "曼城",
+      "away": "曼联",
       "homeEn": "Manchester City FC",
       "awayEn": "Manchester United FC",
       "homeCrest": "https://crests.football-data.org/65.png",
@@ -4687,8 +4395,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560835,
@@ -4703,8 +4410,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560836,
@@ -4719,8 +4425,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560837,
@@ -4735,8 +4440,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560838,
@@ -4751,8 +4455,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560839,
@@ -4767,8 +4470,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560840,
@@ -4783,8 +4485,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560841,
@@ -4799,8 +4500,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560842,
@@ -4815,8 +4515,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560843,
@@ -4831,13 +4530,12 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560844,
       "round": 31,
-      "home": "Manchester United FC",
+      "home": "曼联",
       "away": "Hull City AFC",
       "homeEn": "Manchester United FC",
       "awayEn": "Hull City AFC",
@@ -4847,8 +4545,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560845,
@@ -4863,8 +4560,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560846,
@@ -4879,8 +4575,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560847,
@@ -4895,14 +4590,13 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560848,
       "round": 31,
       "home": "伯恩茅斯",
-      "away": "Manchester City FC",
+      "away": "曼城",
       "homeEn": "AFC Bournemouth",
       "awayEn": "Manchester City FC",
       "homeCrest": "https://crests.football-data.org/bournemouth.png",
@@ -4911,8 +4605,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560849,
@@ -4927,8 +4620,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560850,
@@ -4943,8 +4635,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560851,
@@ -4959,8 +4650,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560852,
@@ -4975,8 +4665,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560853,
@@ -4991,8 +4680,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560854,
@@ -5007,8 +4695,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560855,
@@ -5023,8 +4710,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560856,
@@ -5039,8 +4725,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560857,
@@ -5055,14 +4740,13 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560858,
       "round": 32,
       "home": "Ipswich Town FC",
-      "away": "Manchester United FC",
+      "away": "曼联",
       "homeEn": "Ipswich Town FC",
       "awayEn": "Manchester United FC",
       "homeCrest": "https://crests.football-data.org/349.png",
@@ -5071,13 +4755,12 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560859,
       "round": 32,
-      "home": "Manchester City FC",
+      "home": "曼城",
       "away": "水晶宫",
       "homeEn": "Manchester City FC",
       "awayEn": "Crystal Palace FC",
@@ -5087,8 +4770,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560860,
@@ -5103,8 +4785,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560861,
@@ -5119,14 +4800,13 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560862,
       "round": 33,
       "home": "切尔西",
-      "away": "Manchester City FC",
+      "away": "曼城",
       "homeEn": "Chelsea FC",
       "awayEn": "Manchester City FC",
       "homeCrest": "https://crests.football-data.org/61.png",
@@ -5135,8 +4815,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560863,
@@ -5151,8 +4830,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560864,
@@ -5167,13 +4845,12 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560865,
       "round": 33,
-      "home": "Manchester United FC",
+      "home": "曼联",
       "away": "水晶宫",
       "homeEn": "Manchester United FC",
       "awayEn": "Crystal Palace FC",
@@ -5183,8 +4860,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560866,
@@ -5199,8 +4875,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560867,
@@ -5215,8 +4890,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560868,
@@ -5231,8 +4905,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560869,
@@ -5247,8 +4920,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560870,
@@ -5263,8 +4935,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560871,
@@ -5279,8 +4950,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560872,
@@ -5295,8 +4965,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560873,
@@ -5311,14 +4980,13 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560874,
       "round": 34,
       "home": "Coventry City FC",
-      "away": "Manchester United FC",
+      "away": "曼联",
       "homeEn": "Coventry City FC",
       "awayEn": "Manchester United FC",
       "homeCrest": "https://crests.football-data.org/1076.png",
@@ -5327,8 +4995,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560875,
@@ -5343,13 +5010,12 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560876,
       "round": 34,
-      "home": "Manchester City FC",
+      "home": "曼城",
       "away": "布伦特福德",
       "homeEn": "Manchester City FC",
       "awayEn": "Brentford FC",
@@ -5359,8 +5025,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560877,
@@ -5375,8 +5040,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560878,
@@ -5391,8 +5055,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560879,
@@ -5407,8 +5070,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560880,
@@ -5423,8 +5085,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560881,
@@ -5439,13 +5100,12 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560882,
       "round": 35,
-      "home": "Manchester City FC",
+      "home": "曼城",
       "away": "利物浦",
       "homeEn": "Manchester City FC",
       "awayEn": "Liverpool FC",
@@ -5455,8 +5115,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560883,
@@ -5471,8 +5130,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560884,
@@ -5487,8 +5145,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560885,
@@ -5503,8 +5160,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560886,
@@ -5519,8 +5175,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560887,
@@ -5535,8 +5190,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560888,
@@ -5551,8 +5205,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560889,
@@ -5567,8 +5220,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560890,
@@ -5583,14 +5235,13 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560891,
       "round": 35,
       "home": "伯恩茅斯",
-      "away": "Manchester United FC",
+      "away": "曼联",
       "homeEn": "AFC Bournemouth",
       "awayEn": "Manchester United FC",
       "homeCrest": "https://crests.football-data.org/bournemouth.png",
@@ -5599,8 +5250,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560896,
@@ -5615,13 +5265,12 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560897,
       "round": 36,
-      "home": "Manchester United FC",
+      "home": "曼联",
       "away": "利兹联",
       "homeEn": "Manchester United FC",
       "awayEn": "Leeds United FC",
@@ -5631,8 +5280,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560898,
@@ -5647,8 +5295,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560899,
@@ -5663,8 +5310,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560900,
@@ -5679,8 +5325,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560901,
@@ -5695,8 +5340,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560892,
@@ -5711,8 +5355,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560893,
@@ -5727,14 +5370,13 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560894,
       "round": 36,
       "home": "Ipswich Town FC",
-      "away": "Manchester City FC",
+      "away": "曼城",
       "homeEn": "Ipswich Town FC",
       "awayEn": "Manchester City FC",
       "homeCrest": "https://crests.football-data.org/349.png",
@@ -5743,8 +5385,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560895,
@@ -5759,8 +5400,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560902,
@@ -5775,8 +5415,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560903,
@@ -5791,14 +5430,13 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560904,
       "round": 37,
       "home": "热刺",
-      "away": "Manchester United FC",
+      "away": "曼联",
       "homeEn": "Tottenham Hotspur FC",
       "awayEn": "Manchester United FC",
       "homeCrest": "https://crests.football-data.org/73.png",
@@ -5807,8 +5445,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560905,
@@ -5823,8 +5460,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560906,
@@ -5839,8 +5475,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560907,
@@ -5855,8 +5490,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560908,
@@ -5871,8 +5505,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560909,
@@ -5887,8 +5520,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560910,
@@ -5903,13 +5535,12 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560911,
       "round": 37,
-      "home": "Manchester City FC",
+      "home": "曼城",
       "away": "阿斯顿维拉",
       "homeEn": "Manchester City FC",
       "awayEn": "Aston Villa FC",
@@ -5919,8 +5550,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560912,
@@ -5935,8 +5565,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560913,
@@ -5951,8 +5580,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560914,
@@ -5967,8 +5595,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560915,
@@ -5983,8 +5610,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560916,
@@ -5999,8 +5625,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560917,
@@ -6015,13 +5640,12 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560918,
       "round": 38,
-      "home": "Manchester United FC",
+      "home": "曼联",
       "away": "富勒姆",
       "homeEn": "Manchester United FC",
       "awayEn": "Fulham FC",
@@ -6031,14 +5655,13 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560919,
       "round": 38,
       "home": "桑德兰",
-      "away": "Manchester City FC",
+      "away": "曼城",
       "homeEn": "Sunderland AFC",
       "awayEn": "Manchester City FC",
       "homeCrest": "https://crests.football-data.org/71.png",
@@ -6047,8 +5670,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560920,
@@ -6063,8 +5685,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     },
     {
       "id": 560921,
@@ -6079,8 +5700,7 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED",
-      "predictions": null
+      "status": "TIMED"
     }
   ],
   "standings": [
@@ -6099,7 +5719,7 @@
     },
     {
       "position": 2,
-      "team": "Manchester City FC",
+      "team": "曼城",
       "teamEn": "Manchester City FC",
       "crest": "https://crests.football-data.org/65.png",
       "played": 14,
@@ -6320,7 +5940,7 @@
     },
     {
       "position": 19,
-      "team": "Manchester United FC",
+      "team": "曼联",
       "teamEn": "Manchester United FC",
       "crest": "https://crests.football-data.org/66.png",
       "played": 14,
