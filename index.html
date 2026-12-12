@@ -5,39 +5,30 @@
     <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
     <meta name="theme-color" content="#08090d">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23ff9f43'/><text y='.9em' x='50%25' text-anchor='middle' font-size='60' fill='%23000'>⚽</text></svg>">
-    <title>英超预测引擎 v17.6 Pro</title>
+    <title>英超天工预测引擎 v18.0</title>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,400&family=Inter:wght@400;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;600&display=swap" rel="stylesheet">
     <style>
-        @property --angle{syntax:'<angle>';initial-value:0deg;inherits:false}
         @property --breath-speed{syntax:'<time>';initial-value:14s;inherits:true}
-        :root{--bg:#06080c;--bg-2:#0a0e15;--surface:rgba(18,22,32,.72);--surface-2:rgba(12,15,22,.85);--surface-hi:rgba(24,30,44,.8);--border:rgba(255,255,255,.06);--border-hi:rgba(255,255,255,.12);--border-focus:rgba(255,159,67,.5);--amber:#ff9f43;--amber-soft:rgba(255,159,67,.14);--amber-glow:rgba(255,159,67,.35);--cyan:#22d3ee;--cyan-soft:rgba(34,211,238,.14);--emerald:#34d399;--emerald-soft:rgba(52,211,153,.14);--rose:#ef4444;--rose-soft:rgba(239,68,68,.14);--violet:#a78bfa;--violet-soft:rgba(167,139,250,.14);--gold:#fbbf24;--text:#f1f5f9;--text-2:#b0bccd;--text-3:#8a97a8;--text-4:#616d7c;--r-sm:8px;--r-md:12px;--r-lg:16px;--r-xl:20px;--r-2xl:28px;--r-full:999px;--sp-1:4px;--sp-2:8px;--sp-3:12px;--sp-4:16px;--sp-5:20px;--sp-6:24px;--sp-8:32px;--sp-10:40px;--sp-12:48px;--font-sans:"Inter","Noto Sans SC",-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif;--font-serif:"Playfair Display","Noto Serif SC",Georgia,"Times New Roman","Songti SC","STSong","SimSun",serif;--font-mono:"SF Mono","JetBrains Mono",Consolas,monospace;--ease:cubic-bezier(.16,1,.3,1);--ease-spring:cubic-bezier(.2,1.6,.4,1);--mx:-50%;--my:-50%;--dock-h:76px}
-
+        :root{--bg:#06080c;--bg-2:#0a0e15;--surface:rgba(18,22,32,.72);--surface-2:rgba(12,15,22,.85);--surface-hi:rgba(24,30,44,.8);--border:rgba(255,255,255,.06);--border-hi:rgba(255,255,255,.12);--border-focus:rgba(255,159,67,.5);--amber:#ff9f43;--amber-soft:rgba(255,159,67,.14);--amber-glow:rgba(255,159,67,.35);--cyan:#22d3ee;--cyan-soft:rgba(34,211,238,.14);--emerald:#34d399;--emerald-soft:rgba(52,211,153,.14);--rose:#ef4444;--rose-soft:rgba(239,68,68,.14);--violet:#a78bfa;--violet-soft:rgba(167,139,250,.14);--gold:#fbbf24;--text:#f1f5f9;--text-2:#b0bccd;--text-3:#8a97a8;--text-4:#616d7c;--r-sm:8px;--r-md:12px;--r-lg:16px;--r-xl:20px;--r-2xl:28px;--r-full:999px;--sp-1:4px;--sp-2:8px;--sp-3:12px;--sp-4:16px;--sp-5:20px;--sp-6:24px;--sp-8:32px;--sp-10:40px;--font-sans:"Inter","Noto Sans SC",-apple-system,BlinkMacSystemFont,system-ui,sans-serif;--font-serif:"Playfair Display","Noto Serif SC",serif;--font-mono:"SF Mono",Consolas,monospace;--ease:cubic-bezier(.16,1,.3,1);--ease-spring:cubic-bezier(.2,1.6,.4,1)}
         *{box-sizing:border-box;margin:0;padding:0}
-        html{background:var(--bg);-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-        body{background:var(--bg);color:var(--text);font-family:var(--font-sans);font-size:15px;line-height:1.5;min-height:100vh;overflow-x:hidden;-webkit-font-smoothing:antialiased;transition:background .5s var(--ease)}
-        button,a,[onclick],.match-card,.focus-card{touch-action:manipulation}
-
-        /* 动态呼吸背景 */
-        body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(1400px 800px at 50% -20%,rgba(255,159,67,.14),transparent 55%),radial-gradient(1000px 600px at 50% 120%,rgba(34,211,238,.08),transparent 55%);animation:breathe var(--breath-speed,14s) ease-in-out infinite;transition:--breath-speed 1.2s ease}
+        html{background:var(--bg);scroll-behavior:smooth}
+        body{background:var(--bg);color:var(--text);font-family:var(--font-sans);font-size:15px;line-height:1.5;min-height:100vh;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+        body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(1400px 800px at 50% -20%,rgba(255,159,67,.14),transparent 55%),radial-gradient(1000px 600px at 50% 120%,rgba(34,211,238,.08),transparent 55%);animation:breathe var(--breath-speed) ease-in-out infinite}
         @keyframes breathe{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.15);opacity:.65}}
-        @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
         .wrap{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:88px var(--sp-6) 140px}
-        @media (max-width:640px){.wrap{padding:76px var(--sp-4) 120px}input,select,textarea{font-size:16px!important}}
-
         .topbar{position:fixed;top:0;left:0;right:0;z-index:50;height:64px;background:linear-gradient(180deg,rgba(8,9,13,.95),rgba(8,9,13,.75));backdrop-filter:blur(24px);border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:0 var(--sp-6)}
         .topbar-left{display:flex;align-items:center;gap:var(--sp-3);font-size:13px;font-weight:600;letter-spacing:.02em}
-        .topbar-left .logo{width:32px;height:32px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0 12%,transparent 13%),conic-gradient(from 0deg,#fff 0 25%,#1a2233 25% 50%,#fff 50% 75%,#1a2233 75% 100%);box-shadow:0 0 0 2px rgba(255,255,255,.06);animation:spinSlow 20s linear infinite;flex-shrink:0}
+        .topbar-left .logo{width:32px;height:32px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0 12%,transparent 13%),conic-gradient(from 0deg,#fff 0 25%,#1a2233 25% 50%,#fff 50% 75%,#1a2233 75% 100%);animation:spinSlow 20s linear infinite;flex-shrink:0}
         @keyframes spinSlow{to{transform:rotate(360deg)}}
         .topbar-left .title{font-family:var(--font-serif);font-weight:500;font-size:16px}
         .topbar-left .title em{font-style:italic;background:linear-gradient(135deg,var(--amber),var(--cyan));-webkit-background-clip:text;color:transparent}
         .topbar-center{display:flex;align-items:center;gap:var(--sp-2);font-family:var(--font-mono);font-size:11px;color:var(--text-3)}
         .topbar-center .live-dot{width:6px;height:6px;border-radius:50%;background:var(--emerald);box-shadow:0 0 8px var(--emerald);animation:pulse 2s infinite}
-        @keyframes pulse{0%,100%{opacity:1}50%{opacity:.5}}
         .topbar-right{display:flex;align-items:center;gap:var(--sp-2)}
         .topbar .clock{font-family:var(--font-mono);font-size:12px;font-weight:600;color:var(--text-2);padding:6px 10px;border-radius:var(--r-sm);background:rgba(255,255,255,.03);border:1px solid var(--border)}
-        .topbar .nav-link{color:var(--text-3);text-decoration:none;font-size:12px;font-weight:500;padding:8px 12px;border-radius:var(--r-sm);transition:all .2s var(--ease)}
-        .topbar .nav-link:hover{color:var(--amber);background:var(--amber-soft)}
+        .topbar .nav-link{color:var(--text-3);text-decoration:none;font-size:12px;font-weight:500;padding:8px 12px;transition:all .2s}
+        .topbar .nav-link:hover{color:var(--amber)}
 
         .hero{position:relative;padding:var(--sp-10) 0 var(--sp-8);text-align:center}
         .hero h1{font-family:var(--font-serif);font-size:clamp(48px,9vw,96px);font-weight:500;line-height:1;margin-bottom:var(--sp-5)}
@@ -45,59 +36,49 @@
         .hero .lead{color:var(--text-2);font-size:clamp(14px,1.6vw,17px);max-width:560px;margin:0 auto var(--sp-6)}
 
         .dash{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:var(--sp-3);margin-bottom:var(--sp-6)}
-        @media (max-width:900px){.dash{grid-template-columns:repeat(2,1fr)}}
-        @media (max-width:560px){.dash{grid-template-columns:1fr;gap:var(--sp-2)}}
-        .cell{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-2xl);padding:var(--sp-5) var(--sp-6);backdrop-filter:blur(24px);transition:all .3s var(--ease);overflow:hidden;min-height:110px;position:relative}
-        .cell::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 20px rgba(255,255,255,0.02);pointer-events:none}
-        .cell:hover{border-color:var(--border-hi);transform:translateY(-3px);box-shadow:0 16px 40px -10px rgba(0,0,0,.6)}
-        .cell .lbl{font-size:10px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--text-3);display:flex;align-items:center;gap:var(--sp-2)}
-        .cell .val{font-family:var(--font-serif);font-weight:500;font-size:clamp(32px,5vw,48px);line-height:1;margin-top:var(--sp-3);color:var(--text)}
-        .cell .val.orange{color:var(--amber);text-shadow:0 0 40px var(--amber-glow)}
-        .cell .val.blue{color:var(--cyan);text-shadow:0 0 40px rgba(34,211,238,.35)}
+        .cell{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-2xl);padding:var(--sp-5) var(--sp-6);backdrop-filter:blur(24px);transition:all .3s}
+        .cell:hover{transform:translateY(-3px);box-shadow:0 16px 40px -10px rgba(0,0,0,.6);border-color:var(--border-hi)}
+        .cell .lbl{font-size:10px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--text-3)}
+        .cell .val{font-family:var(--font-serif);font-weight:500;font-size:clamp(32px,5vw,48px);margin-top:var(--sp-3)}
+        .cell .val.orange{color:var(--amber);text-shadow:0 0 40px var(--amber-glow)} .cell .val.blue{color:var(--cyan)}
 
-        /* ★ 焦点推荐互动卡片 */
-        .focus-section{margin-bottom:var(--sp-6); animation: fadeIn .6s var(--ease)}
-        @keyframes fadeIn{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
-        .focus-title{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--amber);margin-bottom:var(--sp-3);display:flex;align-items:center;gap:8px}
+        .focus-section{margin-bottom:var(--sp-6); animation: fadeIn .6s}
+        .focus-title{font-size:12px;font-weight:600;letter-spacing:.1em;color:var(--amber);margin-bottom:var(--sp-3);display:flex;align-items:center;gap:8px}
         .focus-title::before{content:"";width:4px;height:14px;background:var(--amber);border-radius:2px}
         .focus-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:var(--sp-3)}
-        .focus-card{background:linear-gradient(135deg, rgba(255,159,67,.06), rgba(0,0,0,0));border:1px solid rgba(255,159,67,.15);border-radius:var(--r-xl);padding:var(--sp-4);display:flex;flex-direction:column;justify-content:space-between;cursor:pointer;transition:all .4s cubic-bezier(0.175, 0.885, 0.32, 1.275);position:relative;overflow:hidden}
+        .focus-card{background:linear-gradient(135deg, rgba(255,159,67,.06), rgba(0,0,0,0));border:1px solid rgba(255,159,67,.15);border-radius:var(--r-xl);padding:var(--sp-4);cursor:pointer;transition:all .4s var(--ease-spring);position:relative;overflow:hidden}
         .focus-card:hover{border-color:var(--amber);transform:translateY(-5px) scale(1.02);box-shadow:0 15px 35px -10px var(--amber-glow);background:linear-gradient(135deg, rgba(255,159,67,.1), rgba(0,0,0,0.2))}
-        .focus-card::after{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--amber),transparent);opacity:0;transition:opacity .3s}
-        .focus-card:hover::after{opacity:1}
-        .focus-tag{position:absolute;top:0;right:0;background:var(--amber);color:#000;font-size:9px;font-weight:800;padding:3px 8px;border-bottom-left-radius:8px;box-shadow:-2px 2px 10px rgba(0,0,0,0.5)}
+        .focus-tag{position:absolute;top:0;right:0;background:var(--amber);color:#000;font-size:9px;font-weight:800;padding:3px 8px;border-bottom-left-radius:8px}
         .focus-teams{display:flex;align-items:center;justify-content:space-between;margin:var(--sp-2) 0}
         .focus-team{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;flex:1}
         .focus-team.right{justify-content:flex-end;text-align:right}
-        .focus-crest{width:28px;height:28px;object-fit:contain;filter:drop-shadow(0 4px 8px rgba(0,0,0,0.5));transition:transform .3s}
-        .focus-card:hover .focus-crest{transform:scale(1.15) rotate(5deg)}
+        .focus-crest{width:28px;height:28px;object-fit:contain;transition:transform .3s}
+        .focus-card:hover .focus-crest{transform:scale(1.15)}
         .focus-time{font-family:var(--font-mono);font-size:11px;color:var(--amber);text-align:center;font-weight:600}
         .focus-desc{font-size:11px;color:var(--text-3);text-align:center;margin-top:4px}
 
         .grid{display:grid;grid-template-columns:minmax(340px,420px) 1fr;gap:var(--sp-5);align-items:start}
-        @media (max-width:1020px){.grid{grid-template-columns:1fr}}
-        .card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-2xl);padding:var(--sp-6);backdrop-filter:blur(24px);box-shadow:inset 0 1px 0 rgba(255,255,255,.04),0 16px 40px -16px rgba(0,0,0,.5);position:relative}
+        .card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-2xl);padding:var(--sp-6);backdrop-filter:blur(24px);box-shadow:0 16px 40px -16px rgba(0,0,0,.5)}
         .card h3{font-size:10px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--text-3);margin-bottom:var(--sp-4);display:flex;align-items:center;gap:var(--sp-2)}
         .card h3::before{content:"";width:3px;height:12px;background:linear-gradient(180deg,var(--amber),var(--cyan));border-radius:2px}
 
         .field{margin-bottom:var(--sp-4)}
-        select,input,textarea{width:100%;background:var(--surface-2);border:1px solid var(--border-hi);color:var(--text);border-radius:var(--r-md);padding:12px 14px;font-size:14px;font-family:inherit;font-weight:500;outline:none;transition:all .3s var(--ease)}
-        select:focus,input:focus,textarea:focus{border-color:var(--border-focus);background:var(--surface-hi);box-shadow:0 0 0 3px var(--amber-soft)}
+        select,input,textarea{width:100%;background:var(--surface-2);border:1px solid var(--border-hi);color:var(--text);border-radius:var(--r-md);padding:12px 14px;font-size:14px;font-family:inherit;outline:none;transition:all .3s}
+        select:focus,input:focus,textarea:focus{border-color:var(--border-focus);box-shadow:0 0 0 3px var(--amber-soft)}
         textarea{resize:vertical;min-height:88px;line-height:1.6}
 
         .match-list{display:flex;flex-direction:column;gap:6px;max-height:240px;overflow-y:auto;padding:6px;border:1px solid var(--border);border-radius:var(--r-md);background:var(--surface-2)}
-        .match-list::-webkit-scrollbar{width:4px}
-        .match-list::-webkit-scrollbar-thumb{background:var(--border-hi);border-radius:4px}
-        .match-card{display:flex;align-items:center;justify-content:space-between;padding:8px 12px;border-radius:var(--r-sm);background:rgba(255,255,255,0.02);border:1px solid transparent;cursor:pointer;transition:all .3s var(--ease)}
+        .match-list::-webkit-scrollbar{width:4px} .match-list::-webkit-scrollbar-thumb{background:var(--border-hi);border-radius:4px}
+        .match-card{display:flex;align-items:center;justify-content:space-between;padding:8px 12px;border-radius:var(--r-sm);background:rgba(255,255,255,0.02);border:1px solid transparent;cursor:pointer;transition:all .3s}
         .match-card:hover{background:rgba(255,255,255,0.06);transform:translateX(4px)}
         .match-card.active{background:var(--amber-soft);border-color:var(--border-focus);box-shadow:0 0 15px -3px var(--amber-glow)}
-        .match-card .mc-team{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:500;flex:1;overflow:hidden}
+        .match-card .mc-team{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:500;flex:1}
         .match-card .mc-team.right{justify-content:flex-end;text-align:right}
-        .match-card .mc-crest{width:20px;height:20px;object-fit:contain;flex-shrink:0}
-        .match-card .mc-center{font-family:var(--font-mono);font-size:11px;color:var(--text-3);padding:0 10px;font-weight:600;flex-shrink:0}
+        .match-card .mc-crest{width:20px;height:20px;object-fit:contain}
+        .match-card .mc-center{font-family:var(--font-mono);font-size:11px;color:var(--text-3);padding:0 10px;font-weight:600}
         .match-card.active .mc-center{color:var(--amber)}
 
-        .btn{width:100%;padding:14px;border:0;border-radius:var(--r-md);background:linear-gradient(135deg,var(--amber) 0%,#ffb968 100%);color:#1a0d02;font-family:inherit;font-weight:700;font-size:14px;cursor:pointer;transition:all .3s var(--ease);box-shadow:0 4px 12px -2px var(--amber-glow)}
+        .btn{width:100%;padding:14px;border:0;border-radius:var(--r-md);background:linear-gradient(135deg,var(--amber) 0%,#ffb968 100%);color:#1a0d02;font-family:inherit;font-weight:700;font-size:14px;cursor:pointer;transition:all .25s;box-shadow:0 4px 12px -2px var(--amber-glow)}
         .btn:hover{transform:translateY(-2px);filter:brightness(1.08);box-shadow:0 8px 24px -4px var(--amber-glow)}
         .btn:disabled{opacity:.5;cursor:not-allowed;transform:none}
         .btn.ghost{background:transparent;color:var(--text-2);border:1px solid var(--border-hi);box-shadow:none}
@@ -106,40 +87,69 @@
         .empty{color:var(--text-3);text-align:center;padding:60px var(--sp-4);font-size:14px;line-height:1.7}
         .empty .empty-ball{width:64px;height:64px;margin:0 auto var(--sp-5);border-radius:50%;background:conic-gradient(from 0deg,#fff 0 25%,#1a2233 25% 50%,#fff 50% 75%,#1a2233 75% 100%);animation:spinSlow 10s linear infinite}
 
-        /* ★ 顶级视觉：计分板与对战动画 */
-        .scoreboard{text-align:center;padding:var(--sp-8) 0;border-bottom:1px solid var(--border);margin-bottom:var(--sp-6);background:radial-gradient(ellipse at top, rgba(255,159,67,.08), transparent 70%);border-radius:var(--r-lg) var(--r-lg) 0 0;position:relative;overflow:hidden}
-        .teams{display:flex;align-items:center;justify-content:center;gap:var(--sp-6);position:relative}
-        .team{flex:1;display:flex;flex-direction:column;align-items:center;gap:var(--sp-4);min-width:0}
+        /* ★ 顶级天工视觉系统 */
+        .scoreboard{text-align:center;padding:var(--sp-8) 0;border-bottom:1px solid var(--border);margin-bottom:var(--sp-6);background:radial-gradient(ellipse at top, rgba(255,159,67,.08), transparent 70%);border-radius:var(--r-lg) var(--r-lg) 0 0}
+        .teams{display:flex;align-items:center;justify-content:center;gap:var(--sp-6)}
+        .team{flex:1;display:flex;flex-direction:column;align-items:center;gap:var(--sp-4)}
         .team .nm{font-size:18px;font-weight:600;text-align:center;letter-spacing:0.05em}
-
-        /* 队徽呼吸光效 */
         .badge{width:100px;height:100px;object-fit:contain;filter:drop-shadow(0 10px 25px rgba(0,0,0,0.8)) drop-shadow(0 0 20px rgba(255,159,67,0.2));transition:transform .4s var(--ease-spring)}
         .badge:hover{transform:scale(1.15)}
+        .score{font-family:var(--font-serif);font-weight:600;font-size:clamp(64px,10vw,100px);line-height:1;color:var(--emerald);text-shadow:0 0 30px rgba(52,211,153,0.6)}
 
-        /* 比分展示（带辉光） */
-        .score{font-family:var(--font-serif);font-weight:600;font-size:clamp(64px,10vw,100px);line-height:1;color:var(--emerald);text-shadow:0 0 30px rgba(52,211,153,0.6), 0 0 80px rgba(52,211,153,0.2)}
-
-        /* 替代方案：缺失比分时的 VS 显示 */
         .vs-placeholder{display:flex;flex-direction:column;align-items:center;gap:8px;}
-        .vs-text{font-family:var(--font-serif);font-style:italic;font-weight:600;font-size:clamp(48px,8vw,72px);line-height:1;background:linear-gradient(135deg,var(--amber),var(--cyan));-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 0 20px var(--amber-glow));position:relative;}
-        .vs-text::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.4),transparent);animation:shine 2s infinite linear;-webkit-background-clip:text;color:transparent;}
-        @keyframes shine{0%{background-position:-200% center}100%{background-position:200% center}}
-        .sync-text{font-size:11px;color:var(--text-3);font-weight:600;letter-spacing:0.2em;text-transform:uppercase;animation:pulse 2s infinite}
+        .vs-text{font-family:var(--font-serif);font-style:italic;font-weight:600;font-size:clamp(48px,8vw,72px);line-height:1;background:linear-gradient(135deg,var(--amber),var(--cyan));-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 0 20px var(--amber-glow));}
+        .sync-text{font-size:11px;color:var(--text-3);font-weight:600;letter-spacing:0.2em;animation:pulse 2s infinite}
 
         .rings{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-3);margin-bottom:var(--sp-4)}
         .ring{background:var(--surface-2);border:1px solid var(--border);border-radius:var(--r-lg);padding:var(--sp-5) var(--sp-3);text-align:center;position:relative;overflow:hidden}
         .ring::before{content:"";position:absolute;top:0;left:0;width:100%;height:3px;background:linear-gradient(90deg,transparent,var(--amber),transparent);opacity:0.5}
-        .ring .lbl2{font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--text-3);margin-top:var(--sp-3)}
+        .ring .lbl2{font-size:10px;font-weight:600;letter-spacing:.16em;color:var(--text-3);margin-top:var(--sp-3)}
         .ring .num{font-family:var(--font-serif);font-weight:500;font-size:clamp(24px,3.5vw,32px);line-height:1;margin-top:6px}
         .ring.h .num{color:var(--amber)} .ring.d .num{color:var(--text-2)} .ring.a .num{color:var(--cyan)}
 
         .sect{margin-top:var(--sp-6);padding-top:var(--sp-5);border-top:1px solid var(--border)}
-        .sect .ttl{font-size:10px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--text-3);margin-bottom:var(--sp-4);display:flex;align-items:center;gap:var(--sp-2)}
+        .sect .ttl{font-size:10px;font-weight:600;letter-spacing:.2em;color:var(--text-3);margin-bottom:var(--sp-4);display:flex;align-items:center;gap:var(--sp-2)}
         .sect .ttl::before{content:"";width:3px;height:12px;background:linear-gradient(180deg,var(--amber),var(--cyan));border-radius:2px}
-        .kv{color:var(--text);font-size:14px;line-height:1.8;word-break:break-word}
-        .factors{display:flex;flex-wrap:wrap;gap:var(--sp-2);margin-bottom:var(--sp-4)}
-        .chip{background:var(--amber-soft);border:1px solid rgba(255,159,67,.24);color:#ffc48a;font-size:12px;padding:6px 14px;border-radius:var(--r-full);transition:all .2s}
-        .chip:hover{background:var(--amber);color:#000;transform:translateY(-2px)}
+
+        /* 玄学&数据对比面板 */
+        .stats-compare{display:flex; flex-direction:column; gap:8px; margin-bottom:24px;}
+        .stat-row{display:flex; align-items:center; justify-content:space-between; font-size:13px; font-weight:600;}
+        .stat-bar-wrap{flex:1; height:8px; background:rgba(255,255,255,0.05); border-radius:4px; margin:0 12px; display:flex; overflow:hidden;}
+        .stat-bar-home{background:linear-gradient(90deg, transparent, var(--amber)); height:100%; border-radius:4px 0 0 4px; transition:width 1s var(--ease)}
+        .stat-bar-away{background:linear-gradient(90deg, var(--cyan), transparent); height:100%; border-radius:0 4px 4px 0; transition:width 1s var(--ease)}
+
+        .form-blocks{display:flex; gap:4px;}
+        .form-block{width:20px; height:20px; border-radius:4px; display:flex; align-items:center; justify-content:center; font-size:10px; font-weight:700; color:#000;}
+        .form-W{background:var(--emerald); box-shadow:0 0 8px rgba(52,211,153,0.4)}
+        .form-D{background:var(--gold)}
+        .form-L{background:var(--rose); box-shadow:0 0 8px rgba(239,68,68,0.4); color:#fff}
+
+        .ou-badge{display:inline-block;padding:8px 16px;border-radius:var(--r-md);font-weight:700;font-size:15px;margin-bottom:12px;background:linear-gradient(135deg,var(--rose-soft),transparent);border:1px solid rgba(239,68,68,.3);color:#ff7a7a; box-shadow:0 4px 15px rgba(239,68,68,0.1)}
+
+        .player-chip{display:inline-flex;align-items:center;gap:6px;background:var(--surface-hi);border:1px solid var(--border-hi);padding:6px 12px;border-radius:var(--r-full);font-size:13px;margin:4px;color:var(--text);transition:all .2s}
+        .player-chip:hover{transform:translateY(-2px);border-color:var(--amber)}
+        .player-chip.hot{border-color:var(--rose);color:#ffb0b0;box-shadow:0 0 10px var(--rose-soft)}
+        .player-chip::before{content:"⚽";font-size:12px} .player-chip.hot::before{content:"🔥"}
+
+        .mystic-box { background: linear-gradient(180deg, rgba(167,139,250,.1), rgba(167,139,250,.02)); border: 1px dashed rgba(167,139,250,.4); border-radius: var(--r-lg); padding: 20px; margin-top: 16px; position: relative; }
+        .mystic-box::before { content: "🔮"; position: absolute; top: -12px; left: 20px; background: var(--bg); padding: 0 8px; font-size: 18px; }
+        .mystic-title { font-size: 12px; font-weight: 700; color: var(--violet); margin-bottom: 8px; letter-spacing: 1px;}
+        .mystic-text { font-size: 14px; color: #d8caff; line-height: 1.7; font-style: italic;}
+
+        /* 赛前情报面板 */
+        .info-panel { margin-top: 20px; background: rgba(0,0,0,0.3); border: 1px solid var(--border); border-radius: var(--r-lg); padding: 20px; text-align: left; animation: slideUp 0.5s var(--ease) both; }
+        @keyframes slideUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+        .info-sec { margin-bottom: 18px; } .info-sec:last-child { margin-bottom: 0; }
+        .info-title { font-size: 11px; font-weight: 700; color: var(--amber); margin-bottom: 10px; letter-spacing: 0.1em; display:flex; align-items:center; gap:6px;}
+        .info-title::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--amber)}
+        .info-row { display: flex; justify-content: space-between; font-size: 12px; padding: 6px 0; border-bottom: 1px dashed rgba(255,255,255,0.05); color: var(--text-2); }
+        .info-row:last-child { border: none; }
+        .info-row .score { font-family: var(--font-mono); font-weight: 700; color: var(--text); font-size: 12px; background: rgba(255,255,255,0.1); padding: 2px 6px; border-radius: 4px; }
+        .injury-tag { display: inline-block; font-size: 11px; background: rgba(239,68,68,0.15); color: #ff7a7a; border: 1px solid rgba(239,68,68,0.3); padding: 3px 8px; border-radius: 4px; margin: 3px; }
+        .injury-tag.doubt { background: rgba(251,191,36,0.15); color: #fbbf24; border-color: rgba(251,191,36,0.3); }
+
+        .loader { display: inline-block; width: 20px; height: 20px; border: 3px solid rgba(255,255,255,0.3); border-radius: 50%; border-top-color: #fff; animation: spin 1s ease-in-out infinite; margin-right: 8px; vertical-align: middle; }
+        @keyframes spin { to { transform: rotate(360deg); } }
 
         .standings{font-size:13px;overflow-x:auto;margin:0 calc(-1 * var(--sp-6));padding:0 var(--sp-6)}
         .standings table{width:100%;border-collapse:collapse;min-width:680px}
@@ -151,36 +161,14 @@
         .standings .mini-badge{width:24px;height:24px;object-fit:contain}
         .standings .team-name{vertical-align:middle;font-weight:500}
 
-        /* 赛前情报面板 */
-        .info-panel { margin-top: 20px; background: rgba(0,0,0,0.3); border: 1px solid var(--border); border-radius: var(--r-lg); padding: 20px; text-align: left; animation: slideUp 0.5s var(--ease) both; box-shadow: inset 0 0 20px rgba(0,0,0,0.5); }
-        @keyframes slideUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
-        .info-sec { margin-bottom: 18px; }
-        .info-sec:last-child { margin-bottom: 0; }
-        .info-title { font-size: 11px; font-weight: 700; color: var(--amber); margin-bottom: 10px; letter-spacing: 0.1em; text-transform: uppercase; display:flex; align-items:center; gap:6px;}
-        .info-title::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--amber)}
-        .info-row { display: flex; justify-content: space-between; font-size: 12px; padding: 6px 0; border-bottom: 1px dashed rgba(255,255,255,0.05); color: var(--text-2); }
-        .info-row:last-child { border: none; }
-        .info-row .score { font-family: var(--font-mono); font-weight: 700; color: var(--text); font-size: 12px; text-shadow: none; background: rgba(255,255,255,0.1); padding: 2px 6px; border-radius: 4px; }
-        .injury-tag { display: inline-block; font-size: 11px; background: rgba(239,68,68,0.15); color: #ff7a7a; border: 1px solid rgba(239,68,68,0.3); padding: 3px 8px; border-radius: 4px; margin: 3px; transition:all .2s}
-        .injury-tag:hover{background:rgba(239,68,68,0.3)}
-        .injury-tag.doubt { background: rgba(251,191,36,0.15); color: #fbbf24; border-color: rgba(251,191,36,0.3); }
-
-        .toast-wrap{position:fixed;top:calc(64px + var(--sp-4));left:50%;transform:translateX(-50%);z-index:200;display:flex;flex-direction:column;gap:var(--sp-2);pointer-events:none}
-        .toast{background:#131820;border:1px solid var(--border-hi);color:var(--text);padding:13px 20px;border-radius:var(--r-md);font-size:13px;font-weight:500;box-shadow:0 16px 40px -8px rgba(0,0,0,.6);pointer-events:auto; animation: slideDown 0.3s var(--ease)}
-        @keyframes slideDown{from{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:translateY(0)}}
-        .toast.ok{border-color:rgba(52,211,153,.4)} .toast.ok::before{content:"✅";margin-right:8px}
-        .toast.warn{border-color:rgba(251,191,36,.4)} .toast.warn::before{content:"⚠️";margin-right:8px}
-        .toast.err{border-color:rgba(239,68,68,.4)} .toast.err::before{content:"❌";margin-right:8px}
+        @media (max-width:900px){.dash{grid-template-columns:repeat(2,1fr)} .grid{grid-template-columns:1fr}}
     </style>
 </head>
 <body>
 <header class="topbar">
     <div class="topbar-left"><div class="logo"></div><div class="title">英超 <em>预测</em></div></div>
-    <div class="topbar-center"><span class="live-dot"></span><span id="topbarStatus">数据已连接</span></div>
-    <div class="topbar-right">
-        <span class="clock" id="liveClock">--:--</span>
-        <a href="about.html" class="nav-link">关于</a>
-    </div>
+    <div class="topbar-center"><span class="live-dot"></span><span id="topbarStatus">天工引擎已就绪</span></div>
+    <div class="topbar-right"><span class="clock" id="liveClock">--:--</span><a href="about.html" class="nav-link">关于</a></div>
 </header>
 
 <div class="wrap">
@@ -196,7 +184,6 @@
         <div class="cell"><div class="lbl">🏥 伤病人数</div><div class="val" id="dashInjuries" style="color:var(--rose)">—</div></div>
     </section>
 
-    <!-- ★ 赛事焦点推荐 -->
     <section class="focus-section" id="focusSection" style="display:none;">
         <div class="focus-title">🔥 赛事焦点推荐</div>
         <div class="focus-grid" id="focusGrid"></div>
@@ -221,7 +208,7 @@
             <h3 style="margin-top:var(--sp-6)">今日情报（可选）</h3>
             <div class="field"><textarea id="intel" maxlength="300" placeholder="补充你了解的信息..."></textarea></div>
 
-            <button class="btn" id="predictBtn" onclick="startPredict()">⚡ 生成 AI 深度预测</button>
+            <button class="btn" id="predictBtn" onclick="startPredict()">⚡ 天工级多维推演</button>
         </div>
         <div class="card" id="resultCard">
             <div class="empty"><div class="empty-ball"></div><div>请在左侧选择比赛</div></div>
@@ -241,23 +228,19 @@
     const BIG_6 = ['阿森纳', '切尔西', '利物浦', '曼城', '曼联', '热刺'];
     const FOCUS_TEAMS = ['曼联', '水晶宫', '埃弗顿', '利兹联', '诺丁汉森林', '西汉姆联'];
 
-    function escapeHtml(s) {
-        if (s == null) return '';
-        return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
-    }
-    function toast(msg, type='ok') {
-        const el = document.createElement('div'); el.className = 'toast ' + type; el.textContent = msg;
-        document.getElementById('toastWrap').appendChild(el);
-        setTimeout(() => el.remove(), 3500);
-    }
-    function formatMYT(iso, opts = {}) {
-        if (!iso) return '—';
-        return new Date(iso).toLocaleString('zh-MY', { timeZone: MYT, month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit', ...opts });
-    }
-    function tickClock() {
-        const d = new Date();
-        document.getElementById('liveClock').textContent = String(d.getHours()).padStart(2,'0') + ':' + String(d.getMinutes()).padStart(2,'0');
-    }
+    const FPL_NAME_MAP = {
+        'Arsenal': '阿森纳', 'Aston Villa': '阿斯顿维拉', 'Bournemouth': '伯恩茅斯', 'Brentford': '布伦特福德',
+        'Brighton': '布莱顿', 'Chelsea': '切尔西', 'Crystal Palace': '水晶宫', 'Everton': '埃弗顿',
+        'Fulham': '富勒姆', 'Ipswich': '伊普斯维奇', 'Leicester': '莱斯特城', 'Liverpool': '利物浦',
+        'Man City': '曼城', 'Man Utd': '曼联', 'Newcastle': '纽卡斯尔联', 'Nott\'m Forest': '诺丁汉森林',
+        'Southampton': '南安普顿', 'Spurs': '热刺', 'West Ham': '西汉姆联', 'Wolves': '狼队'
+    };
+
+    function escapeHtml(s) { if (s == null) return ''; return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+    function toast(msg, type='ok') { const el = document.createElement('div'); el.className = 'toast ' + type; el.textContent = msg; document.getElementById('toastWrap').appendChild(el); setTimeout(() => el.remove(), 3500); }
+    function formatMYT(iso, opts = {}) { if (!iso) return '—'; return new Date(iso).toLocaleString('zh-MY', { timeZone: MYT, month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit', ...opts }); }
+
+    function tickClock() { const d = new Date(); document.getElementById('liveClock').textContent = String(d.getHours()).padStart(2,'0') + ':' + String(d.getMinutes()).padStart(2,'0'); }
     setInterval(tickClock, 1000); tickClock();
 
     function saveKey() { localStorage.setItem('groq_key', document.getElementById('apiKey').value.trim()); toast('已保存'); }
@@ -280,9 +263,7 @@
             renderFocusMatches();
 
             document.getElementById('topbarStatus').textContent = '已更新 · ' + formatMYT(data.updatedAt);
-        } catch (e) {
-            toast('数据加载失败', 'err');
-        }
+        } catch (e) { toast('数据加载失败', 'err'); }
     }
 
     function renderFocusMatches() {
@@ -292,37 +273,26 @@
         if (upcoming.length === 0) return;
 
         upcoming.forEach(f => {
-            let score = 0; let tag = '';
+            let score = 0, tag = '';
             const isHomeBig = BIG_6.includes(f.home), isAwayBig = BIG_6.includes(f.away);
             const isHomeFocus = FOCUS_TEAMS.includes(f.home), isAwayFocus = FOCUS_TEAMS.includes(f.away);
-
             if (isHomeBig && isAwayBig) { score += 1000; tag = '🔥 巅峰对决'; }
             else if (isHomeBig || isAwayBig) { score += 500; if (isHomeFocus || isAwayFocus) { score += 200; tag = '⚔️ 焦点之战'; } }
             else if (isHomeFocus && isAwayFocus) { score += 400; tag = '⚔️ 保级大战'; }
-
             const hoursToKickoff = (new Date(f.kickoff) - now) / (1000 * 60 * 60);
             score += Math.max(0, 200 - hoursToKickoff);
-
             f._score = score; f._tag = tag;
         });
 
         upcoming.sort((a, b) => b._score - a._score);
-        const topMatches = upcoming.slice(0, 3);
-
         const grid = document.getElementById('focusGrid');
-        grid.innerHTML = topMatches.map(f => `
+        grid.innerHTML = upcoming.slice(0, 3).map(f => `
             <div class="focus-card" onclick="selectFocusMatch(${f.id})">
                 ${f._tag ? `<div class="focus-tag">${f._tag}</div>` : ''}
                 <div class="focus-time">${formatMYT(f.kickoff, {month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'})}</div>
                 <div class="focus-teams">
-                    <div class="focus-team">
-                        ${f.homeCrest ? `<img class="focus-crest" src="${f.homeCrest}">` : ''}
-                        <span>${escapeHtml(f.home)}</span>
-                    </div>
-                    <div class="focus-team right">
-                        <span>${escapeHtml(f.away)}</span>
-                        ${f.awayCrest ? `<img class="focus-crest" src="${f.awayCrest}">` : ''}
-                    </div>
+                    <div class="focus-team">${f.homeCrest ? `<img class="focus-crest" src="${f.homeCrest}">` : ''}<span>${escapeHtml(f.home)}</span></div>
+                    <div class="focus-team right"><span>${escapeHtml(f.away)}</span>${f.awayCrest ? `<img class="focus-crest" src="${f.awayCrest}">` : ''}</div>
                 </div>
                 <div class="focus-desc">点击直接查看情报与预测</div>
             </div>
@@ -370,10 +340,7 @@
                 (f.homeEn && f.homeEn.toLowerCase().includes(search)) || (f.awayEn && f.awayEn.toLowerCase().includes(search));
         });
 
-        if (!filtered.length) {
-            listEl.innerHTML = '<div class="empty" style="padding:20px;font-size:12px">没有找到匹配的比赛</div>';
-            return;
-        }
+        if (!filtered.length) { listEl.innerHTML = '<div class="empty" style="padding:20px;font-size:12px">没有找到匹配的比赛</div>'; return; }
 
         listEl.innerHTML = filtered.map(f => {
             const isPast = f.finished || new Date(f.kickoff) < new Date();
@@ -381,25 +348,12 @@
             const timeStr = isPast ? (f.homeGoals != null && f.awayGoals != null ? `${f.homeGoals}-${f.awayGoals}` : '完赛') : formatMYT(f.kickoff, {month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'});
             const injCount = (f.homeInjuries?.length || 0) + (f.awayInjuries?.length || 0);
 
-            const homeCrestHtml = f.homeCrest ? `<img class="mc-crest" src="${f.homeCrest}" onerror="this.style.display='none'">` : '';
-            const awayCrestHtml = f.awayCrest ? `<img class="mc-crest" src="${f.awayCrest}" onerror="this.style.display='none'">` : '';
-
             return `
             <div class="match-card ${isActive ? 'active' : ''}" data-id="${f.id}">
-                <div class="mc-team">
-                    ${homeCrestHtml}
-                    <span>${escapeHtml(f.home)}</span>
-                </div>
-                <div class="mc-center">
-                    ${timeStr}
-                    ${injCount > 0 ? `<br><span style="font-size:9px;color:var(--rose);margin-top:2px;display:inline-block">🏥 ${injCount}人伤停</span>` : ''}
-                </div>
-                <div class="mc-team right">
-                    <span>${escapeHtml(f.away)}</span>
-                    ${awayCrestHtml}
-                </div>
-            </div>
-        `;
+                <div class="mc-team">${f.homeCrest ? `<img class="mc-crest" src="${f.homeCrest}">` : ''}<span>${escapeHtml(f.home)}</span></div>
+                <div class="mc-center">${timeStr}${injCount > 0 ? `<br><span style="font-size:9px;color:var(--rose);margin-top:2px;display:inline-block">🏥 ${injCount}人伤停</span>` : ''}</div>
+                <div class="mc-team right"><span>${escapeHtml(f.away)}</span>${f.awayCrest ? `<img class="mc-crest" src="${f.awayCrest}">` : ''}</div>
+            </div>`;
         }).join('');
 
         listEl.querySelectorAll('.match-card').forEach(card => {
@@ -418,63 +372,64 @@
         document.getElementById('dashRound').textContent = '第 ' + state.currentRound + ' 轮';
         document.getElementById('dashPlayed').textContent = state.fixtures.filter(f => f.finished).length;
         document.getElementById('dashPending').textContent = state.fixtures.filter(f => !f.finished && f.round === state.currentRound).length;
-
         const totalInj = state.fixtures.reduce((sum, f) => sum + (f.homeInjuries?.length||0) + (f.awayInjuries?.length||0), 0);
         document.getElementById('dashInjuries').textContent = totalInj;
+    }
+
+    // 获取球队近5场战绩
+    function getRecentForm(teamName, currentMatchId) {
+        const pastMatches = state.fixtures
+            .filter(f => f.finished && f.id !== currentMatchId && (f.home === teamName || f.away === teamName))
+            .sort((a, b) => new Date(b.kickoff) - new Date(a.kickoff))
+            .slice(0, 5);
+
+        return pastMatches.map(f => {
+            const isHome = f.home === teamName;
+            const teamGoals = isHome ? f.homeGoals : f.awayGoals;
+            const oppGoals = isHome ? f.awayGoals : f.homeGoals;
+            const oppName = isHome ? f.away : f.home;
+            let result = 'D';
+            if (teamGoals > oppGoals) result = 'W';
+            if (teamGoals < oppGoals) result = 'L';
+            return { result, score: `${teamGoals}-${oppGoals}`, opp: oppName, isHome };
+        }).reverse(); // 按时间正序
     }
 
     function updateMatchState() {
         const fx = state.selectedFixture;
         const btn = document.getElementById('predictBtn');
         const resCard = document.getElementById('resultCard');
-
         if (!fx) return;
         const isPast = fx.finished || new Date(fx.kickoff) < new Date();
 
         if (isPast) {
             btn.disabled = true; btn.textContent = '⏱ 比赛已结束'; btn.style.background = 'var(--text-4)';
-
-            // ★ 顶级视觉：无比分时的全息 VS 状态
             let middleContent = '';
             if (fx.homeGoals != null && fx.awayGoals != null) {
                 middleContent = `<div class="score">${fx.homeGoals}-${fx.awayGoals}</div>`;
             } else {
-                middleContent = `
-                <div class="vs-placeholder">
-                    <div class="vs-text">VS</div>
-                    <div class="sync-text">数据同步中</div>
-                </div>`;
+                middleContent = `<div class="vs-placeholder"><div class="vs-text">VS</div><div class="sync-text">数据同步中</div></div>`;
             }
-
             resCard.innerHTML = `
             <div class="scoreboard">
                 <div class="teams">
-                    <div class="team">
-                        ${fx.homeCrest ? `<img class="badge" src="${fx.homeCrest}" onerror="this.style.display='none'">` : ''}
-                        <div class="nm">${escapeHtml(fx.home)}</div>
-                    </div>
+                    <div class="team">${fx.homeCrest ? `<img class="badge" src="${fx.homeCrest}">` : ''}<div class="nm">${escapeHtml(fx.home)}</div></div>
                     ${middleContent}
-                    <div class="team">
-                        ${fx.awayCrest ? `<img class="badge" src="${fx.awayCrest}" onerror="this.style.display='none'">` : ''}
-                        <div class="nm">${escapeHtml(fx.away)}</div>
-                    </div>
+                    <div class="team">${fx.awayCrest ? `<img class="badge" src="${fx.awayCrest}">` : ''}<div class="nm">${escapeHtml(fx.away)}</div></div>
                 </div>
                 <div style="color:var(--text-3);font-size:12px;margin-top:24px;letter-spacing:0.1em;font-weight:600">MATCH FINISHED</div>
             </div>`;
         } else {
-            btn.disabled = false; btn.textContent = '⚡ 生成 AI 深度预测'; btn.style.background = 'linear-gradient(135deg,var(--amber) 0%,#ffb968 100%)';
+            btn.disabled = false; btn.textContent = '⚡ 天工级多维推演'; btn.style.background = 'linear-gradient(135deg,var(--amber) 0%,#ffb968 100%)';
+
+            const homeForm = getRecentForm(fx.home, fx.id);
+            const awayForm = getRecentForm(fx.away, fx.id);
+
+            const renderFormBlocks = (form) => form.map(f =>
+                `<div class="form-block form-${f.result}" title="${f.isHome?'主':'客'} ${f.score} ${f.opp}">${f.result}</div>`
+            ).join('');
 
             let h2hHtml = (fx.h2h || []).map(m => `<div class="info-row"><span>${formatMYT(m.date, {month:'numeric',day:'numeric'})}</span><span>${escapeHtml(m.home)} <b class="score">${m.score}</b> ${escapeHtml(m.away)}</span></div>`).join('') || '<div style="font-size:11px;color:var(--text-4)">暂无历史交锋数据</div>';
-
-            let homeInjHtml = (fx.homeInjuries || []).map(i => {
-                const pct = (i.chance !== null && i.chance !== undefined) ? `(${i.chance}%)` : '';
-                return `<span class="injury-tag ${i.status === 'd' ? 'doubt' : ''}">${escapeHtml(i.name)} ${pct}</span>`;
-            }).join('') || '<span style="font-size:11px;color:var(--emerald)">阵容齐整</span>';
-
-            let awayInjHtml = (fx.awayInjuries || []).map(i => {
-                const pct = (i.chance !== null && i.chance !== undefined) ? `(${i.chance}%)` : '';
-                return `<span class="injury-tag ${i.status === 'd' ? 'doubt' : ''}">${escapeHtml(i.name)} ${pct}</span>`;
-            }).join('') || '<span style="font-size:11px;color:var(--emerald)">阵容齐整</span>';
 
             resCard.innerHTML = `
             <div class="empty" style="padding-bottom:20px;">
@@ -482,12 +437,26 @@
                 <div style="font-size:16px;font-weight:600;color:var(--text)">${escapeHtml(fx.home)} <span style="color:var(--amber);font-style:italic;margin:0 8px">VS</span> ${escapeHtml(fx.away)}</div>
                 <div style="font-size:12px;color:var(--text-3);margin-top:8px;">开赛时间: ${formatMYT(fx.kickoff)}</div>
             </div>
-            <div class="info-panel">
-                <div class="info-sec"><div class="info-title">📜 最近交锋</div>${h2hHtml}</div>
-                <div class="info-sec"><div class="info-title">🏥 ${escapeHtml(fx.home)} 伤停</div><div>${homeInjHtml}</div></div>
-                <div class="info-sec"><div class="info-title">🏥 ${escapeHtml(fx.away)} 伤停</div><div>${awayInjHtml}</div></div>
+
+            <div class="sect">
+                <div class="ttl">📊 近 5 场走势</div>
+                <div class="stats-compare">
+                    <div class="stat-row">
+                        <span style="color:var(--amber)">${escapeHtml(fx.home)}</span>
+                        <div class="form-blocks">${renderFormBlocks(homeForm)}</div>
+                    </div>
+                    <div class="stat-row" style="margin-top:8px;">
+                        <span style="color:var(--cyan)">${escapeHtml(fx.away)}</span>
+                        <div class="form-blocks">${renderFormBlocks(awayForm)}</div>
+                    </div>
+                </div>
             </div>
-        `;
+
+            <div class="info-panel" style="margin-top:0">
+                <div class="info-sec"><div class="info-title">📜 最近交锋</div>${h2hHtml}</div>
+                <div class="info-sec"><div class="info-title">🏥 ${escapeHtml(fx.home)} 伤停</div><div>${(fx.homeInjuries || []).map(i => `<span class="injury-tag ${i.status === 'd' ? 'doubt' : ''}">${escapeHtml(i.name)} ${i.chance!=null?`(${i.chance}%)`:''}</span>`).join('') || '<span style="font-size:11px;color:var(--emerald)">阵容齐整</span>'}</div></div>
+                <div class="info-sec"><div class="info-title">🏥 ${escapeHtml(fx.away)} 伤停</div><div>${(fx.awayInjuries || []).map(i => `<span class="injury-tag ${i.status === 'd' ? 'doubt' : ''}">${escapeHtml(i.name)} ${i.chance!=null?`(${i.chance}%)`:''}</span>`).join('') || '<span style="font-size:11px;color:var(--emerald)">阵容齐整</span>'}</div></div>
+            </div>`;
         }
     }
 
@@ -498,19 +467,70 @@
         const fx = state.selectedFixture;
         if (!fx || fx.finished) return;
 
-        btn.disabled = true; btn.textContent = '🧠 AI 深度思考中...';
-        document.getElementById('resultCard').innerHTML = `<div class="empty"><div class="empty-ball"></div><div style="letter-spacing:0.1em;color:var(--amber);animation:pulse 1.5s infinite">AI 正在结合情报深度推演...</div></div>`;
+        btn.disabled = true; btn.innerHTML = '<span class="loader"></span> 正在获取实时攻防数据...';
+        document.getElementById('resultCard').innerHTML = `<div class="empty"><div class="empty-ball"></div><div style="letter-spacing:0.1em;color:var(--amber);animation:pulse 1.5s infinite">全息推演阵启动中...</div></div>`;
 
         try {
+            // 1. 获取 FPL 实时核心球员
+            const fplRes = await fetch('https://fantasy.premierleague.com/api/bootstrap-static/');
+            const fplData = await fplRes.json();
+            const getTeamPlayers = (teamNameZh) => {
+                const fplTeamName = Object.keys(FPL_NAME_MAP).find(k => FPL_NAME_MAP[k] === teamNameZh);
+                if (!fplTeamName) return [];
+                const teamObj = fplData.teams.find(t => t.name === fplTeamName);
+                if (!teamObj) return [];
+                return fplData.elements
+                    .filter(p => p.team === teamObj.id && p.minutes > 0)
+                    .sort((a, b) => (b.goals_scored + b.assists + b.expected_goal_involvements) - (a.goals_scored + a.assists + a.expected_goal_involvements))
+                    .slice(0, 5)
+                    .map(p => `${p.web_name}(进${p.goals_scored}/助${p.assists}/xGI${parseFloat(p.expected_goal_involvements).toFixed(1)})`);
+            };
+            const homeStars = getTeamPlayers(fx.home);
+            const awayStars = getTeamPlayers(fx.away);
+
+            // 2. 计算攻防数据和近况
+            const homeStanding = state.standings.find(s => s.team === fx.home) || { gf: 0, ga: 0 };
+            const awayStanding = state.standings.find(s => s.team === fx.away) || { gf: 0, ga: 0 };
+
+            const homeForm = getRecentForm(fx.home, fx.id).map(f => f.result).join('');
+            const awayForm = getRecentForm(fx.away, fx.id).map(f => f.result).join('');
+
+            btn.innerHTML = '<span class="loader"></span> 天工级 AI 结合玄学推演中...';
+
             let h2hStr = (fx.h2h || []).map(m => `${m.home} ${m.score} ${m.away}`).join('; ');
             let injStr = '';
             if (fx.homeInjuries?.length) injStr += `【${fx.home}伤停】: ${fx.homeInjuries.map(i => `${i.name}(${i.chance !== null ? i.chance+'%' : '未知'})`).join(', ')}。`;
             if (fx.awayInjuries?.length) injStr += `【${fx.away}伤停】: ${fx.awayInjuries.map(i => `${i.name}(${i.chance !== null ? i.chance+'%' : '未知'})`).join(', ')}。`;
 
-            const prompt = `你是英超预测专家。比赛：${fx.home} vs ${fx.away}（第${fx.round}轮）。
-历史交锋：${h2hStr || '无'}
-伤停情报：${injStr || '无'}
-请严格返回 JSON：{"score":"比分","homeWin":主胜%, "draw":平%, "awayWin":客胜%, "confidence":"高/中/低", "keyFactors":["因素1","因素2"], "analysis":"50字分析"}`;
+            const prompt = `你是世界顶级的英超战术大师，同时也精通足球玄学（宿命、主帅克制、魔咒等）。请综合分析以下数据，给出极其专业且有创意的预测。
+比赛：${fx.home} vs ${fx.away}（第${fx.round}轮）
+
+【基础数据】
+- ${fx.home}：近5场走势(从远到近) ${homeForm}，赛季总进球 ${homeStanding.gf}，总失球 ${homeStanding.ga}
+- ${fx.away}：近5场走势(从远到近) ${awayForm}，赛季总进球 ${awayStanding.gf}，总失球 ${awayStanding.ga}
+- 历史交锋：${h2hStr || '无'}
+- 伤停情报：${injStr || '无'}
+
+【核心球员(FPL实时)】
+- ${fx.home}：${homeStars.join('; ') || '无'}
+- ${fx.away}：${awayStars.join('; ') || '无'}
+
+【用户补充】${document.getElementById('intel').value || '无'}
+
+请严格返回 JSON 格式，不要带 Markdown 代码块标记：
+{
+  "score": "推荐比分如2-1",
+  "homeWin": 主胜概率数字,
+  "draw": 平局概率数字,
+  "awayWin": 客胜概率数字,
+  "ouPrediction": "大小球推荐(如: 大2.5球，双方近期火力猛)",
+  "hotPlayers": ["最可能进球的球员名字1", "球员名字2"],
+  "homeRecPlayers": ["主队推荐球员1", "主队推荐球员2"],
+  "awayRecPlayers": ["客队推荐球员1", "客队推荐球员2"],
+  "analysis": "150字左右的战术分析，重点解释为什么是这个比分，结合伤停和近况。",
+  "mysticStory": "100字左右的玄学/宿命分析。比如：主帅交锋魔咒、裁判玄学、历史重演、保级命硬等。请尽情发挥，越有节目效果越好。",
+  "confidence": "高/中/低"
+}`;
 
             const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
                 method: 'POST',
@@ -518,68 +538,100 @@
                 body: JSON.stringify({
                     model: 'openai/gpt-oss-120b',
                     messages: [{ role: 'user', content: prompt }],
-                    temperature: 0.3,
+                    temperature: 0.4, // 稍微调高一点点温度，让玄学更有创意
                     response_format: { type: 'json_object' }
                 })
             });
             const json = await res.json();
             if (json.error) throw new Error(json.error.message);
-
             const data = JSON.parse(json.choices[0].message.content);
+
+            // ★ 终极天工数据可视化渲染
+            const maxGoals = Math.max(homeStanding.gf, awayStanding.gf, 10);
+            const maxGa = Math.max(homeStanding.ga, awayStanding.ga, 10);
 
             document.getElementById('resultCard').innerHTML = `
             <div class="scoreboard" style="animation:fadeIn .5s var(--ease)">
                 <div class="teams">
-                    <div class="team">
-                        ${fx.homeCrest ? `<img class="badge" src="${fx.homeCrest}" onerror="this.style.display='none'">` : ''}
-                        <div class="nm">${escapeHtml(fx.home)}</div>
-                    </div>
+                    <div class="team">${fx.homeCrest ? `<img class="badge" src="${fx.homeCrest}">` : ''}<div class="nm">${escapeHtml(fx.home)}</div></div>
                     <div class="score">${data.score || '1-0'}</div>
-                    <div class="team">
-                        ${fx.awayCrest ? `<img class="badge" src="${fx.awayCrest}" onerror="this.style.display='none'">` : ''}
-                        <div class="nm">${escapeHtml(fx.away)}</div>
-                    </div>
+                    <div class="team">${fx.awayCrest ? `<img class="badge" src="${fx.awayCrest}">` : ''}<div class="nm">${escapeHtml(fx.away)}</div></div>
                 </div>
-                <div style="color:var(--amber);font-size:12px;margin-top:16px;font-weight:700;letter-spacing:0.1em;">置信度: ${data.confidence}</div>
+                <div style="color:var(--amber);font-size:12px;margin-top:16px;font-weight:700;">AI 置信度: ${data.confidence}</div>
             </div>
-            <div class="rings">
+
+            <div style="text-align:center; margin-top:20px;">
+                <div class="ou-badge">🎯 ${escapeHtml(data.ouPrediction)}</div>
+            </div>
+
+            <div class="rings" style="margin-top:20px;">
                 <div class="ring h"><div class="lbl2">主胜</div><div class="num">${data.homeWin}%</div></div>
                 <div class="ring d"><div class="lbl2">平局</div><div class="num">${data.draw}%</div></div>
                 <div class="ring a"><div class="lbl2">客胜</div><div class="num">${data.awayWin}%</div></div>
             </div>
+
+            <!-- 攻防数据对比条 -->
             <div class="sect">
-                <div class="ttl">关键因素</div>
-                <div class="factors">${(data.keyFactors||[]).map(f=>`<span class="chip">${escapeHtml(f)}</span>`).join('')}</div>
-                <div class="kv">${escapeHtml(data.analysis)}</div>
+                <div class="ttl">⚔️ 赛季攻防数据对比</div>
+                <div class="stats-compare">
+                    <div class="stat-row">
+                        <span style="width:30px;color:var(--amber)">${homeStanding.gf}</span>
+                        <div class="stat-bar-wrap"><div class="stat-bar-home" style="width:${(homeStanding.gf/maxGoals)*100}%"></div></div>
+                        <span style="width:30px;text-align:right;color:var(--amber)">${awayStanding.gf}</span>
+                    </div>
+                    <div style="font-size:10px; color:var(--text-3); text-align:center; margin-bottom:8px;">进球数对比</div>
+
+                    <div class="stat-row">
+                        <span style="width:30px;color:var(--cyan)">${homeStanding.ga}</span>
+                        <div class="stat-bar-wrap"><div class="stat-bar-home" style="width:${(homeStanding.ga/maxGa)*100}%; background:linear-gradient(90deg, transparent, var(--cyan))"></div></div>
+                        <span style="width:30px;text-align:right;color:var(--cyan)">${awayStanding.ga}</span>
+                    </div>
+                    <div style="font-size:10px; color:var(--text-3); text-align:center;">失球数对比</div>
+                </div>
+            </div>
+
+            <div class="sect">
+                <div class="ttl">🌟 火热球员 / 推荐球员</div>
+                <div style="margin-bottom:12px">
+                    ${(data.hotPlayers||[]).map(p=>`<span class="player-chip hot">${escapeHtml(p)}</span>`).join('')}
+                </div>
+                <div style="font-size:12px; color:var(--text-3); margin-bottom:8px;">${escapeHtml(fx.home)} 推荐：</div>
+                <div>${(data.homeRecPlayers||[]).map(p=>`<span class="player-chip">${escapeHtml(p)}</span>`).join('')}</div>
+                <div style="font-size:12px; color:var(--text-3); margin-top:12px; margin-bottom:8px;">${escapeHtml(fx.away)} 推荐：</div>
+                <div>${(data.awayRecPlayers||[]).map(p=>`<span class="player-chip">${escapeHtml(p)}</span>`).join('')}</div>
+            </div>
+
+            <div class="sect">
+                <div class="ttl">🧠 战术深度分析</div>
+                <div class="kv" style="color:var(--text-2); font-size:13.5px;">${escapeHtml(data.analysis)}</div>
+
+                <div class="mystic-box">
+                    <div class="mystic-title">天工玄学研判</div>
+                    <div class="mystic-text">${escapeHtml(data.mysticStory)}</div>
+                </div>
             </div>
         `;
-            toast('预测完成', 'ok');
+            toast('天工推演完成', 'ok');
         } catch (e) {
             toast('预测失败: ' + e.message, 'err');
             updateMatchState();
         } finally {
-            btn.disabled = false; btn.textContent = '⚡ 生成 AI 深度预测';
+            btn.disabled = false; btn.textContent = '⚡ 天工级多维推演';
         }
     }
 
     function renderStandings(list) {
         const el = document.getElementById('standings');
         if (!list.length) return;
-        const rows = list.map((s, i) => {
+        const rows = list.map(s => {
             const drawnVal = s.drawn !== undefined ? s.drawn : (s.draw !== undefined ? s.draw : 0);
-            return `
-            <tr>
+            return `<tr>
                 <td>${s.position}</td>
-                <td>
-                    <span class="mini-badge-wrap">
-                        ${s.crest ? `<img class="mini-badge" src="${s.crest}" onerror="this.style.display='none'">` : ''}
-                    </span>
-                    <span class="team-name">${escapeHtml(s.team)}</span>
-                </td>
+                <td><span class="mini-badge-wrap">${s.crest ? `<img class="mini-badge" src="${s.crest}">` : ''}</span><span class="team-name">${escapeHtml(s.team)}</span></td>
                 <td>${s.played}</td><td>${s.won}</td><td>${drawnVal}</td><td>${s.lost}</td>
                 <td>${s.gf}:${s.ga}</td><td style="color:#fbbf24;font-weight:700">${s.points}</td>
-            </tr>
-        `}).join('');
+            </tr>`
+        }).join('');
         el.innerHTML = `<table><thead><tr><th>#</th><th>球队</th><th>赛</th><th>胜</th><th>平</th><th>负</th><th>进:失</th><th>分</th></tr></thead><tbody>${rows}</tbody></table>`;
     }
 
