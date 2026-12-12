@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
     <meta name="theme-color" content="#08090d">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23ff9f43'/><text y='.9em' x='50%25' text-anchor='middle' font-size='60' fill='%23000'>⚽</text></svg>">
-    <title>英超预测引擎 · 天工 v18.6</title>
+    <title>英超预测引擎 · 天工 v18.7</title>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,400&family=Inter:wght@400;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;600&display=swap" rel="stylesheet">
     <style>
         @property --breath-speed{syntax:'<time>';initial-value:14s;inherits:true}
@@ -105,9 +105,19 @@
         .badge{width:100px;height:100px;object-fit:contain;filter:drop-shadow(0 10px 25px rgba(0,0,0,0.8)) drop-shadow(0 0 20px rgba(255,159,67,0.2));transition:transform .5s var(--ease-spring)}
         .badge:hover{transform:scale(1.15) rotate(5deg)}
 
-        /* ★ 强化比分显示 */
-        .score{font-family:var(--font-serif);font-weight:600;font-size:clamp(56px,8vw,90px);line-height:1;color:var(--emerald);text-shadow:0 0 30px rgba(52,211,153,0.6); min-width:130px; flex-shrink:0; text-align:center; animation:zoomIn .8s var(--ease-spring); display:flex; align-items:center; justify-content:center;}
-        .score span { margin: 0 4px; }
+        /* ★ 绝对防止被挤压的比分样式 */
+        .score{
+            font-family:var(--font-serif);font-weight:700;
+            font-size:clamp(50px,8vw,80px);
+            line-height:1;
+            color:var(--amber); /* 改为高对比度的琥珀色，极为醒目 */
+            text-shadow:0 0 30px var(--amber-glow);
+            padding: 0 20px;
+            white-space: nowrap;
+            text-align: center;
+            animation: zoomIn 0.8s var(--ease-spring);
+            display: inline-block;
+        }
         @keyframes zoomIn{0%{transform:scale(0.3);opacity:0}100%{transform:scale(1);opacity:1}}
 
         .rings{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-3);margin-bottom:var(--sp-4); transform: translateZ(20px);}
@@ -161,7 +171,7 @@
         .info-title::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--amber); box-shadow:0 0 8px var(--amber)}
         .info-row { display: flex; justify-content: space-between; font-size: 12px; padding: 6px 0; border-bottom: 1px dashed rgba(255,255,255,0.05); color: var(--text-2); }
         .info-row:last-child { border: none; }
-        .info-row .score { font-family: var(--font-mono); font-weight: 700; color: var(--text); font-size: 12px; background: rgba(255,255,255,0.1); padding: 2px 6px; border-radius: 4px; }
+        .info-row .score { font-family: var(--font-mono); font-weight: 700; color: var(--text); font-size: 12px; background: rgba(255,255,255,0.1); padding: 2px 6px; border-radius: 4px; text-shadow:none; }
         .injury-tag { display: inline-block; font-size: 11px; background: rgba(239,68,68,0.15); color: #ff7a7a; border: 1px solid rgba(239,68,68,0.3); padding: 3px 8px; border-radius: 4px; margin: 3px; }
         .injury-tag.doubt { background: rgba(251,191,36,0.15); color: #fbbf24; border-color: rgba(251,191,36,0.3); }
 
@@ -271,6 +281,11 @@
             state.fixtures = data.fixtures || [];
             state.standings = data.standings || [];
 
+            if (state.fixtures.length === 0) {
+                document.getElementById('topbarStatus').textContent = '警告: 赛程数据为空';
+                return;
+            }
+
             const today = new Date();
             const upcoming = state.fixtures.find(f => new Date(f.kickoff) > today && !f.finished);
             state.currentRound = upcoming ? upcoming.round : 1;
@@ -280,10 +295,15 @@
             renderFocusMatches();
 
             document.getElementById('topbarStatus').textContent = '已更新 · ' + formatMYT(data.updatedAt);
-        } catch (e) { toast('数据加载失败', 'err'); }
+        } catch (e) {
+            console.error(e);
+            toast('数据加载失败', 'err');
+            document.getElementById('topbarStatus').textContent = '网络错误';
+        }
     }
 
     function applyTilt(el) {
+        if(!el) return;
         el.addEventListener('mousemove', e => {
             const rect = el.getBoundingClientRect();
             const x = e.clientX - rect.left;
@@ -346,6 +366,7 @@
     }
 
     function initSelectors() {
+        if (!state.fixtures.length) return;
         const rounds = [...new Set(state.fixtures.map(f => f.round))].sort((a,b)=>a-b);
         const rs = document.getElementById('roundSel');
         rs.innerHTML = rounds.map(r => `<option value="${r}" ${r===state.currentRound?'selected':''}>第 ${r} 轮</option>`).join('');
@@ -365,6 +386,7 @@
     }
 
     function updateMatchList() {
+        if (!state.fixtures.length) return;
         const fx = state.fixtures.filter(f => f.round === state.currentRound);
         const listEl = document.getElementById('matchList');
         const search = (document.getElementById('teamSearch').value || '').toLowerCase().trim();
@@ -412,13 +434,15 @@
     }
 
     function getRecentForm(teamName, currentMatchId) {
+        if (!teamName) return [];
+        const tName = teamName.trim();
         const pastMatches = state.fixtures
-            .filter(f => f.finished && f.id !== currentMatchId && (f.home === teamName || f.away === teamName))
+            .filter(f => f.finished && f.id !== currentMatchId && (f.home === tName || f.away === tName))
             .sort((a, b) => new Date(b.kickoff) - new Date(a.kickoff))
             .slice(0, 5);
 
         return pastMatches.map(f => {
-            const isHome = f.home === teamName;
+            const isHome = f.home === tName;
             const teamGoals = isHome ? f.homeGoals : f.awayGoals;
             const oppGoals = isHome ? f.awayGoals : f.homeGoals;
             const oppName = isHome ? f.away : f.home;
@@ -440,7 +464,7 @@
             btn.disabled = true; btn.textContent = '⏱ 比赛已结束'; btn.style.background = 'var(--text-4)';
             let middleContent = '';
             if (fx.homeGoals != null && fx.awayGoals != null) {
-                middleContent = `<div class="score">${fx.homeGoals}-${fx.awayGoals}</div>`;
+                middleContent = `<div class="score">${fx.homeGoals} - ${fx.awayGoals}</div>`;
             } else {
                 middleContent = `<div class="vs-placeholder"><div class="vs-text">VS</div><div class="sync-text">数据同步中</div></div>`;
             }
@@ -516,9 +540,16 @@
                     if (!teamObj) return [];
                     return fplData.elements
                         .filter(p => p.team === teamObj.id && p.minutes > 0)
-                        .sort((a, b) => (b.goals_scored + b.assists + b.expected_goal_involvements) - (a.goals_scored + a.assists + a.expected_goal_involvements))
+                        .sort((a, b) => {
+                            const xgiA = parseFloat(a.expected_goal_involvements) || 0;
+                            const xgiB = parseFloat(b.expected_goal_involvements) || 0;
+                            return (b.goals_scored + b.assists + xgiB) - (a.goals_scored + a.assists + xgiA);
+                        })
                         .slice(0, 5)
-                        .map(p => `${p.web_name}(进${p.goals_scored}/助${p.assists}/xGI${parseFloat(p.expected_goal_involvements||0).toFixed(1)})`);
+                        .map(p => {
+                            const xgi = parseFloat(p.expected_goal_involvements) || 0;
+                            return `${p.web_name}(进${p.goals_scored}/助${p.assists}/xGI${xgi.toFixed(1)})`;
+                        });
                 };
                 homeStars = getTeamPlayers(fx.home);
                 awayStars = getTeamPlayers(fx.away);
@@ -536,14 +567,13 @@
             if (fx.homeInjuries?.length) injStr += `【${fx.home}伤停】: ${fx.homeInjuries.map(i => `${i.name}(${i.chance !== null ? i.chance+'%' : '未知'})`).join(', ')}。`;
             if (fx.awayInjuries?.length) injStr += `【${fx.away}伤停】: ${fx.awayInjuries.map(i => `${i.name}(${i.chance !== null ? i.chance+'%' : '未知'})`).join(', ')}。`;
 
-            // ★ 强化 Prompt：明确要求必须返回比分字符串
             const prompt = `你是世界顶级的英超战术大师，同时也精通足球玄学。请综合分析以下数据，给出预测。
 比赛：${fx.home} vs ${fx.away}
 【基础数据】${fx.home} 近5场 ${homeForm}，进${homeStanding.gf}失${homeStanding.ga}；${fx.away} 近5场 ${awayForm}，进${awayStanding.gf}失${awayStanding.ga}。交锋：${h2hStr}。伤停：${injStr}。
 【核心】${fx.home}: ${homeStars.join('; ')}。${fx.away}: ${awayStars.join('; ')}。
 【用户补充】${document.getElementById('intel').value || '无'}
 
-请严格返回以下 JSON 格式，绝对不要遗漏任何字段：
+请严格返回以下 JSON 格式，绝对不要遗漏任何字段，特别是 "score" 必须作为纯数字的字符串格式！
 {
   "score": "2-1",
   "homeWin": 45,
@@ -556,8 +586,7 @@
   "analysis": "150字战术分析...",
   "mysticStory": "100字玄学分析...",
   "confidence": "高"
-}
-注意：score 必须是格式为 "数字-数字" 的字符串！`;
+}`;
 
             const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
                 method: 'POST',
@@ -573,35 +602,48 @@
             if (json.error) throw new Error(json.error.message);
             const data = JSON.parse(json.choices[0].message.content);
 
-            // ★ 防弹级比分解析逻辑
-            let finalScore = '1-1'; // 默认兜底
-            let rawScore = data.score || data.predictedScore || data.predicted_score;
+            // ★ 极致的比分提取与净化算法
+            let finalHome = 1, finalAway = 1;
+            let rawScore = data.score || data.predictedScore || data.predicted_score || '';
 
-            if (typeof rawScore === 'string') {
-                // 如果包含数字-数字，直接使用
-                if (/\d+-\d+/.test(rawScore)) finalScore = rawScore.match(/\d+-\d+/)[0];
-            } else if (typeof rawScore === 'object' && rawScore !== null) {
-                // 如果 AI 返回了 { home: 2, away: 1 }
-                const h = rawScore.home ?? rawScore.homeGoals ?? rawScore.home_goals;
-                const a = rawScore.away ?? rawScore.awayGoals ?? rawScore.away_goals;
-                if (h !== undefined && a !== undefined) finalScore = `${h}-${a}`;
+            if (rawScore) {
+                if (typeof rawScore === 'object') {
+                    finalHome = parseInt(rawScore.home ?? rawScore.h ?? 1);
+                    finalAway = parseInt(rawScore.away ?? rawScore.a ?? 1);
+                } else if (typeof rawScore === 'string') {
+                    // 用正则强行提取字符串里的数字
+                    const nums = rawScore.match(/\d+/g);
+                    if (nums && nums.length >= 2) {
+                        finalHome = parseInt(nums[0]);
+                        finalAway = parseInt(nums[1]);
+                    }
+                }
             } else {
-                // 如果连 score 都没有，根据胜平负概率强行计算一个
+                // AI完全没给，根据概率强行算
                 const hw = parseFloat(data.homeWin) || 0;
                 const aw = parseFloat(data.awayWin) || 0;
-                if (hw > aw + 15) finalScore = "2-0";
-                else if (hw > aw) finalScore = "2-1";
-                else if (aw > hw + 15) finalScore = "0-2";
-                else if (aw > hw) finalScore = "1-2";
-                else finalScore = "1-1";
+                if (hw > aw) { finalHome = 2; finalAway = 1; }
+                else if (aw > hw) { finalHome = 1; finalAway = 2; }
             }
 
-            // 渲染最终结果
-            const finalOU = data.ouPrediction || "大2.5球，基于双方近期进攻数据推测";
+            // 终极兜底防 NaN
+            if (isNaN(finalHome)) finalHome = 1;
+            if (isNaN(finalAway)) finalAway = 1;
+            const finalScoreStr = `${finalHome} - ${finalAway}`;
+
+            const formatArray = (arr) => {
+                if (!Array.isArray(arr) || arr.length === 0) return ["暂无"];
+                return arr.map(item => {
+                    if (typeof item === 'object') return item.name || item.player || '未知球员';
+                    return String(item);
+                });
+            };
+
+            const finalOU = data.ouPrediction || "大2.5球";
             const finalMystic = data.mysticStory || "历史底蕴深厚，宿命对决，胜负难以预料。";
-            const finalHot = (data.hotPlayers && data.hotPlayers.length) ? data.hotPlayers : ["无明确热门"];
-            const finalHomeRec = (data.homeRecPlayers && data.homeRecPlayers.length) ? data.homeRecPlayers : ["暂无推荐"];
-            const finalAwayRec = (data.awayRecPlayers && data.awayRecPlayers.length) ? data.awayRecPlayers : ["暂无推荐"];
+            const finalHot = formatArray(data.hotPlayers);
+            const finalHomeRec = formatArray(data.homeRecPlayers);
+            const finalAwayRec = formatArray(data.awayRecPlayers);
             const finalHW = data.homeWin || 33, finalD = data.draw || 33, finalAW = data.awayWin || 34;
             const finalConf = data.confidence || "中";
             const finalAnalysis = data.analysis || "AI 正在重新计算中。";
@@ -610,16 +652,11 @@
             const maxGa = Math.max(homeStanding.ga, awayStanding.ga, 10);
             const circumference = 201;
 
-            // 拆分比分用于排版
-            const scoreParts = finalScore.split('-');
-            const homeScore = scoreParts[0];
-            const awayScore = scoreParts[1] || '0';
-
             resCard.innerHTML = `
             <div class="scoreboard">
                 <div class="teams">
                     <div class="team">${fx.homeCrest ? `<img class="badge" src="${fx.homeCrest}">` : ''}<div class="nm">${escapeHtml(fx.home)}</div></div>
-                    <div class="score"><span>${homeScore}</span> - <span>${awayScore}</span></div>
+                    <div class="score">${finalScoreStr}</div>
                     <div class="team">${fx.awayCrest ? `<img class="badge" src="${fx.awayCrest}">` : ''}<div class="nm">${escapeHtml(fx.away)}</div></div>
                 </div>
                 <div style="color:var(--amber);font-size:12px;margin-top:16px;font-weight:700;">AI 置信度: ${finalConf}</div>
