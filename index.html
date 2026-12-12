@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
     <meta name="theme-color" content="#08090d">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23ff9f43'/><text y='.9em' x='50%25' text-anchor='middle' font-size='60' fill='%23000'>⚽</text></svg>">
-    <title>英超预测引擎 · 天工 v18.7</title>
+    <title>英超预测引擎 · 天工 v18.8</title>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,400&family=Inter:wght@400;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;600&display=swap" rel="stylesheet">
     <style>
         @property --breath-speed{syntax:'<time>';initial-value:14s;inherits:true}
@@ -90,7 +90,7 @@
         .btn::after{content:"";position:absolute;top:0;left:-100%;width:50%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.4),transparent);transform:skewX(-20deg);transition:left .5s;}
         .btn:hover{transform:translateY(-3px) scale(1.02);filter:brightness(1.1);box-shadow:0 10px 25px -4px var(--amber-glow)}
         .btn:hover::after{left:200%;}
-        .btn:disabled{opacity:.6;cursor:not-allowed;transform:none; box-shadow:none;}
+        .btn:disabled{opacity:.8;cursor:wait;transform:none; box-shadow:none;}
         .btn.ghost{background:transparent;color:var(--text-2);border:1px solid var(--border-hi);box-shadow:none}
         .btn.ghost:hover{color:var(--amber);border-color:var(--border-focus);background:var(--amber-soft); transform:none;}
         .btn.ghost::after{display:none;}
@@ -110,7 +110,7 @@
             font-family:var(--font-serif);font-weight:700;
             font-size:clamp(50px,8vw,80px);
             line-height:1;
-            color:var(--amber); /* 改为高对比度的琥珀色，极为醒目 */
+            color:var(--amber);
             text-shadow:0 0 30px var(--amber-glow);
             padding: 0 20px;
             white-space: nowrap;
@@ -526,7 +526,8 @@
         if (!fx || fx.finished) return;
 
         btn.disabled = true; btn.innerHTML = '<span class="loader"></span> 正在获取实时攻防数据...';
-        document.getElementById('resultCard').innerHTML = `<div class="empty"><div class="empty-ball"></div><div style="letter-spacing:0.1em;color:var(--amber);animation:pulse 1.5s infinite">全息推演阵启动中...</div></div>`;
+        const resCard = document.getElementById('resultCard');
+        resCard.innerHTML = `<div class="empty"><div class="empty-ball"></div><div style="letter-spacing:0.1em;color:var(--amber);animation:pulse 1.5s infinite">全息推演阵启动中...</div></div>`;
 
         try {
             let homeStars = [], awayStars = [];
@@ -611,7 +612,6 @@
                     finalHome = parseInt(rawScore.home ?? rawScore.h ?? 1);
                     finalAway = parseInt(rawScore.away ?? rawScore.a ?? 1);
                 } else if (typeof rawScore === 'string') {
-                    // 用正则强行提取字符串里的数字
                     const nums = rawScore.match(/\d+/g);
                     if (nums && nums.length >= 2) {
                         finalHome = parseInt(nums[0]);
@@ -619,14 +619,12 @@
                     }
                 }
             } else {
-                // AI完全没给，根据概率强行算
                 const hw = parseFloat(data.homeWin) || 0;
                 const aw = parseFloat(data.awayWin) || 0;
                 if (hw > aw) { finalHome = 2; finalAway = 1; }
                 else if (aw > hw) { finalHome = 1; finalAway = 2; }
             }
 
-            // 终极兜底防 NaN
             if (isNaN(finalHome)) finalHome = 1;
             if (isNaN(finalAway)) finalAway = 1;
             const finalScoreStr = `${finalHome} - ${finalAway}`;
@@ -742,7 +740,16 @@
             toast('天工推演完成', 'ok');
         } catch (e) {
             toast('预测失败: ' + e.message, 'err');
-            updateMatchState();
+            // ★ 核心修复：如果报错，直接在主面板上显示大红字，而不是偷偷重置回赛前面板
+            resCard.innerHTML = `
+                <div class="empty" style="color:var(--rose);">
+                    <div style="width:64px;height:64px;margin:0 auto 20px;border-radius:50%;background:var(--rose-soft);border:1px solid var(--rose);display:flex;align-items:center;justify-content:center;font-size:32px;">❌</div>
+                    <div style="font-weight:700; font-size:18px; margin-bottom:12px;">天工推演失败</div>
+                    <div style="font-size:14px; color:var(--text-2); max-width:400px; margin:0 auto; line-height:1.6; background:rgba(0,0,0,0.3); padding:12px; border-radius:8px; border:1px solid var(--border);">${escapeHtml(e.message)}</div>
+                    <div style="margin-top:20px; font-size:12px; color:var(--text-3);">请检查您的 Groq API Key 是否有效，或网络是否通畅。</div>
+                    <button class="btn ghost" style="margin-top:20px; width:auto; padding:8px 24px;" onclick="updateMatchState()">返回赛前面板</button>
+                </div>
+            `;
         } finally {
             btn.disabled = false; btn.textContent = '⚡ 天工级多维推演';
         }
