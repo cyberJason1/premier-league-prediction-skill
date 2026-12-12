@@ -36,13 +36,51 @@ function toChinese(name) {
     return null;
 }
 
-async function fetchJSON(url, headers) {
-    const res = await fetch(url, { headers });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    return await res.json();
+// ★ 新增：FPL 队名映射（解决伤病匹配不上的问题）
+const FPL_TO_FD_MAP = {
+    'Man City': 'Manchester City FC', 'Man Utd': 'Manchester United FC',
+    'Spurs': 'Tottenham Hotspur FC', 'Nott\'m Forest': 'Nottingham Forest FC',
+    'Brighton': 'Brighton & Hove Albion FC', 'Newcastle': 'Newcastle United FC',
+    'West Ham': 'West Ham United FC', 'Wolves': 'Wolverhampton Wanderers FC',
+    'Leicester': 'Leicester City FC', 'Ipswich': 'Ipswich Town FC',
+    'Bournemouth': 'AFC Bournemouth', 'Arsenal': 'Arsenal FC',
+    'Aston Villa': 'Aston Villa FC', 'Brentford': 'Brentford FC',
+    'Chelsea': 'Chelsea FC', 'Crystal Palace': 'Crystal Palace FC',
+    'Everton': 'Everton FC', 'Fulham': 'Fulham FC', 'Liverpool': 'Liverpool FC',
+    'Southampton': 'Southampton FC'
+};
+
+function getFplTeamName(fdName) {
+    for (const [fplName, mappedFdName] of Object.entries(FPL_TO_FD_MAP)) {
+        if (mappedFdName === fdName) return fplName;
+    }
+    return fdName.replace(' FC', ''); // 兜底
 }
 
-// ★ 核心新增：获取 FPL 实时伤病数据
+// ★ 新增：队徽异常兜底
+const CREST_OVERRIDES = {
+    'AFC Bournemouth': 'https://crests.football-data.org/1044.png'
+};
+
+// ★ 修改：加入 429 限流重试机制
+async function fetchJSON(url, headers, retries = 3) {
+    try {
+        const res = await fetch(url, { headers });
+        if (res.status === 429) {
+            if (retries > 0) {
+                console.log('⚠️ 触发限流(429)，等待 10 秒后重试...');
+                await new Promise(r => setTimeout(r, 10000));
+                return fetchJSON(url, headers, retries - 1);
+            }
+            throw new Error('HTTP 429 Too Many Requests');
+        }
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return await res.json();
+    } catch (e) {
+        throw e;
+    }
+}
+
 async function fetchFPLInjuries() {
     try {
         const data = await fetchJSON('https://fantasy.premierleague.com/api/bootstrap-static/');
@@ -59,7 +97,7 @@ async function fetchFPLInjuries() {
                 if (!injuriesByTeam[teamName]) injuriesByTeam[teamName] = [];
                 injuriesByTeam[teamName].push({
                     name: p.web_name,
-                    status: p.status, // d=存疑, i=受伤, s=停赛, u=不可用
+                    status: p.status,
                     news: p.news || '',
                     chance: p.chance_of_playing_next_round
                 });
@@ -67,20 +105,19 @@ async function fetchFPLInjuries() {
         });
         return injuriesByTeam;
     } catch (e) {
-        console.log('⚠️ FPL 伤病拉取失败');
+        console.log('⚠️ FPL 伤病拉取失败:', e.message);
         return {};
     }
 }
 
-// ★ 核心新增：获取历史交锋 (H2H)
 async function fetchH2H(matchId) {
     try {
-        const res = await fetchJSON(`https://api.football-data.org/v4/matches/${matchId}/head2head?limit=5`, { 'X-Auth-Token': FD_TOKEN });
-        return (res.matches || []).map(m => ({
+        const res = await fetchJSON(`https://api.football-data.org/v4/matches/${matchId}/head2head`, { 'X-Auth-Token': FD_TOKEN });
+        return (res.matches || []).slice(0, 5).map(m => ({
             date: m.utcDate,
             home: toChinese(m.homeTeam.name) || m.homeTeam.name,
             away: toChinese(m.awayTeam.name) || m.awayTeam.name,
-            score: `${m.score.fullTime.home}-${m.score.fullTime.away}`
+            score: `${m.score.fullTime.home ?? 0}-${m.score.fullTime.away ?? 0}`
         }));
     } catch (e) {
         return [];
@@ -100,7 +137,8 @@ async function main() {
             home: toChinese(m.homeTeam.name) || m.homeTeam.name,
             away: toChinese(m.awayTeam.name) || m.awayTeam.name,
             homeEn: m.homeTeam.name, awayEn: m.awayTeam.name,
-            homeCrest: m.homeTeam.crest || '', awayCrest: m.awayTeam.crest || '',
+            homeCrest: CREST_OVERRIDES[m.homeTeam.name] || m.homeTeam.crest || '',
+            awayCrest: CREST_OVERRIDES[m.awayTeam.name] || m.awayTeam.crest || '',
             kickoff: m.utcDate, finished,
             homeGoals: finished ? m.score.fullTime.home : null,
             awayGoals: finished ? m.score.fullTime.away : null,
@@ -116,7 +154,8 @@ async function main() {
         const total = (st.standings || []).find(s => s.type === 'TOTAL');
         standings = (total?.table || []).map(r => ({
             position: r.position, team: toChinese(r.team.name) || r.team.name, teamEn: r.team.name,
-            crest: r.team.crest || '', played: r.playedGames, won: r.won, drawn: r.drawn, lost: r.lost,
+            crest: CREST_OVERRIDES[r.team.name] || r.team.crest || '',
+            played: r.playedGames, won: r.won, drawn: r.drawn, lost: r.lost,
             gf: r.goalsFor, ga: r.goalsAgainst, gd: r.goalDifference, points: r.points
         }));
         console.log(`   ✅ 成功获取 ${standings.length} 支球队数据`);
@@ -127,18 +166,23 @@ async function main() {
     console.log('🏥 正在拉取 FPL 实时伤病数据...');
     const injuriesData = await fetchFPLInjuries();
 
-    console.log('🔄 正在拉取最近 5 场历史交锋 (H2H)...');
+    console.log('🔄 正在拉取未开赛比赛的历史交锋 (H2H)...');
     const now = new Date();
     let h2hCount = 0;
     for (const f of fixtures) {
-        // 只给最近 20 场未开赛的比赛拉取，防止接口请求过多
+        // 只为未来比赛拉取，限制 20 场
         if (!f.finished && new Date(f.kickoff) > now && h2hCount < 20) {
             f.h2h = await fetchH2H(f.id);
-            // 注入伤病数据
-            f.homeInjuries = injuriesData[f.homeEn] || [];
-            f.awayInjuries = injuriesData[f.awayEn] || [];
+
+            // ★ 修复注入逻辑
+            const homeFpl = getFplTeamName(f.homeEn);
+            const awayFpl = getFplTeamName(f.awayEn);
+            f.homeInjuries = injuriesData[homeFpl] || [];
+            f.awayInjuries = injuriesData[awayFpl] || [];
+
             h2hCount++;
-            await new Promise(r => setTimeout(r, 300)); // 延迟防封
+            console.log(`   ⏳ 已处理 ${h2hCount} 场 (等待 6.5 秒防止限流)...`);
+            await new Promise(r => setTimeout(r, 6500)); // ★ 改为 6.5 秒防封
         } else {
             f.h2h = [];
             f.homeInjuries = [];

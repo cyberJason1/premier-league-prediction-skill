@@ -12,9 +12,12 @@ node_modules/
 # 本地工具（仅本地用，不进仓库）
 index.html.bak
 
+# 临时数据缓存与大文件
+fpl.json
+cover.mp4
+cover.gif
 
 # 日志
 *.log
-
 
 .DS_Store

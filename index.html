@@ -210,6 +210,7 @@
         document.getElementById('toastWrap').appendChild(el);
         setTimeout(() => el.remove(), 3500);
     }
+    // ★ 修复时区统一使用马来西亚时间 (UTC+8)
     function formatMYT(iso, opts = {}) {
         if (!iso) return '—';
         return new Date(iso).toLocaleString('zh-MY', { timeZone: MYT, month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit', ...opts });
@@ -282,14 +283,16 @@
             const isPast = f.finished || new Date(f.kickoff) < new Date();
             const isActive = state.selectedFixture && state.selectedFixture.id === f.id;
             const timeStr = isPast ? (f.homeGoals != null ? `${f.homeGoals}-${f.awayGoals}` : '完赛') : formatMYT(f.kickoff, {month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'});
-
-            // 计算伤病总数
             const injCount = (f.homeInjuries?.length || 0) + (f.awayInjuries?.length || 0);
+
+            // ★ 修复队徽加载失败的兜底
+            const homeCrestHtml = f.homeCrest ? `<img class="mc-crest" src="${f.homeCrest}" onerror="this.style.display='none'">` : '';
+            const awayCrestHtml = f.awayCrest ? `<img class="mc-crest" src="${f.awayCrest}" onerror="this.style.display='none'">` : '';
 
             return `
             <div class="match-card ${isActive ? 'active' : ''}" data-id="${f.id}">
                 <div class="mc-team">
-                    ${f.homeCrest ? `<img class="mc-crest" src="${f.homeCrest}">` : ''}
+                    ${homeCrestHtml}
                     <span>${escapeHtml(f.home)}</span>
                 </div>
                 <div class="mc-center">
@@ -298,7 +301,7 @@
                 </div>
                 <div class="mc-team right">
                     <span>${escapeHtml(f.away)}</span>
-                    ${f.awayCrest ? `<img class="mc-crest" src="${f.awayCrest}">` : ''}
+                    ${awayCrestHtml}
                 </div>
             </div>
         `;
@@ -339,11 +342,19 @@
         } else {
             btn.disabled = false; btn.textContent = '⚡ 生成 AI 深度预测'; btn.style.background = 'linear-gradient(135deg,var(--amber) 0%,#ffb968 100%)';
 
-            // ★ 渲染赛前情报面板
-            let h2hHtml = (fx.h2h || []).map(m => `<div class="info-row"><span>${new Date(m.date).toLocaleDateString()}</span><span>${m.home} <b class="score">${m.score}</b> ${m.away}</span></div>`).join('') || '<div style="font-size:11px;color:var(--text-4)">暂无历史交锋数据</div>';
+            // ★ 修复 H2H 日期显示为 MYT
+            let h2hHtml = (fx.h2h || []).map(m => `<div class="info-row"><span>${formatMYT(m.date, {month:'numeric',day:'numeric'})}</span><span>${escapeHtml(m.home)} <b class="score">${m.score}</b> ${escapeHtml(m.away)}</span></div>`).join('') || '<div style="font-size:11px;color:var(--text-4)">暂无历史交锋数据</div>';
 
-            let homeInjHtml = (fx.homeInjuries || []).map(i => `<span class="injury-tag ${i.status === 'd' ? 'doubt' : ''}">${i.name} ${i.chance!=null?`(${i.chance}%)`:''}</span>`).join('') || '<span style="font-size:11px;color:var(--emerald)">阵容齐整</span>';
-            let awayInjHtml = (fx.awayInjuries || []).map(i => `<span class="injury-tag ${i.status === 'd' ? 'doubt' : ''}">${i.name} ${i.chance!=null?`(${i.chance}%)`:''}</span>`).join('') || '<span style="font-size:11px;color:var(--emerald)">阵容齐整</span>';
+            // ★ 修复伤病概率为 null 时的难看显示
+            let homeInjHtml = (fx.homeInjuries || []).map(i => {
+                const pct = (i.chance !== null && i.chance !== undefined) ? `(${i.chance}%)` : '';
+                return `<span class="injury-tag ${i.status === 'd' ? 'doubt' : ''}">${escapeHtml(i.name)} ${pct}</span>`;
+            }).join('') || '<span style="font-size:11px;color:var(--emerald)">阵容齐整</span>';
+
+            let awayInjHtml = (fx.awayInjuries || []).map(i => {
+                const pct = (i.chance !== null && i.chance !== undefined) ? `(${i.chance}%)` : '';
+                return `<span class="injury-tag ${i.status === 'd' ? 'doubt' : ''}">${escapeHtml(i.name)} ${pct}</span>`;
+            }).join('') || '<span style="font-size:11px;color:var(--emerald)">阵容齐整</span>';
 
             resCard.innerHTML = `
             <div class="empty" style="padding-bottom:20px;">
@@ -370,32 +381,44 @@
         document.getElementById('resultCard').innerHTML = `<div class="empty"><div class="empty-ball"></div><div>AI 正在结合伤病与历史交锋深度推演...</div></div>`;
 
         try {
-            // ★ 将伤病和 H2H 喂给 AI
             let h2hStr = (fx.h2h || []).map(m => `${m.home} ${m.score} ${m.away}`).join('; ');
             let injStr = '';
-            if (fx.homeInjuries?.length) injStr += `【${fx.home}伤停】: ${fx.homeInjuries.map(i => `${i.name}(概率${i.chance}%)`).join(', ')}。`;
-            if (fx.awayInjuries?.length) injStr += `【${fx.away}伤停】: ${fx.awayInjuries.map(i => `${i.name}(概率${i.chance}%)`).join(', ')}。`;
+            if (fx.homeInjuries?.length) injStr += `【${fx.home}伤停】: ${fx.homeInjuries.map(i => `${i.name}(${i.chance !== null ? i.chance+'%' : '未知'})`).join(', ')}。`;
+            if (fx.awayInjuries?.length) injStr += `【${fx.away}伤停】: ${fx.awayInjuries.map(i => `${i.name}(${i.chance !== null ? i.chance+'%' : '未知'})`).join(', ')}。`;
 
             const prompt = `你是英超预测专家。比赛：${fx.home} vs ${fx.away}（第${fx.round}轮）。
 历史交锋：${h2hStr || '无'}
 伤停情报：${injStr || '无'}
 请严格返回 JSON：{"score":"比分","homeWin":主胜%, "draw":平%, "awayWin":客胜%, "confidence":"高/中/低", "keyFactors":["因素1","因素2"], "analysis":"50字分析"}`;
 
+            // ★ 修复 Groq 模型名
             const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + key },
-                body: JSON.stringify({ model: 'openai/gpt-oss-120b', messages: [{ role: 'user', content: prompt }], temperature: 0.3, response_format: { type: 'json_object' } })
+                body: JSON.stringify({
+                    model: 'llama-3.3-70b-versatile',
+                    messages: [{ role: 'user', content: prompt }],
+                    temperature: 0.3,
+                    response_format: { type: 'json_object' }
+                })
             });
             const json = await res.json();
+            if (json.error) throw new Error(json.error.message);
+
             const data = JSON.parse(json.choices[0].message.content);
 
-            // 渲染预测结果
             document.getElementById('resultCard').innerHTML = `
             <div class="scoreboard">
                 <div class="teams">
-                    <div class="team"><div class="nm">${escapeHtml(fx.home)}</div></div>
+                    <div class="team">
+                        ${fx.homeCrest ? `<img class="badge" src="${fx.homeCrest}" onerror="this.style.display='none'">` : ''}
+                        <div class="nm">${escapeHtml(fx.home)}</div>
+                    </div>
                     <div class="score">${data.score || '1-0'}</div>
-                    <div class="team"><div class="nm">${escapeHtml(fx.away)}</div></div>
+                    <div class="team">
+                        ${fx.awayCrest ? `<img class="badge" src="${fx.awayCrest}" onerror="this.style.display='none'">` : ''}
+                        <div class="nm">${escapeHtml(fx.away)}</div>
+                    </div>
                 </div>
                 <div style="color:var(--amber);font-size:12px;margin-top:16px;">置信度: ${data.confidence}</div>
             </div>
@@ -425,7 +448,12 @@
         const rows = list.map((s, i) => `
         <tr>
             <td>${s.position}</td>
-            <td><span class="mini-badge-wrap">${s.crest ? `<img class="mini-badge" src="${s.crest}">` : ''}</span><span class="team-name">${escapeHtml(s.team)}</span></td>
+            <td>
+                <span class="mini-badge-wrap">
+                    ${s.crest ? `<img class="mini-badge" src="${s.crest}" onerror="this.style.display='none'">` : ''}
+                </span>
+                <span class="team-name">${escapeHtml(s.team)}</span>
+            </td>
             <td>${s.played}</td><td>${s.won}</td><td>${s.drawn}</td><td>${s.lost}</td>
             <td>${s.gf}:${s.ga}</td><td style="color:#fbbf24;font-weight:700">${s.points}</td>
         </tr>
