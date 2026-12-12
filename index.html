@@ -391,12 +391,12 @@
 伤停情报：${injStr || '无'}
 请严格返回 JSON：{"score":"比分","homeWin":主胜%, "draw":平%, "awayWin":客胜%, "confidence":"高/中/低", "keyFactors":["因素1","因素2"], "analysis":"50字分析"}`;
 
-            // ★ 修复 Groq 模型名
+            // ★ 已修复为 Groq 官方目前主推的免费模型
             const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + key },
                 body: JSON.stringify({
-                    model: 'llama-3.3-70b-versatile',
+                    model: 'openai/gpt-oss-120b',
                     messages: [{ role: 'user', content: prompt }],
                     temperature: 0.3,
                     response_format: { type: 'json_object' }
