@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T16:40:14.758Z",
+  "updatedAt": "2026-12-12T19:49:22.561Z",
   "season": "current",
   "fixtures": [
     {
@@ -2532,10 +2532,10 @@
       "homeCrest": "https://crests.football-data.org/349.png",
       "awayCrest": "https://crests.football-data.org/67.png",
       "kickoff": "2026-12-12T15:00:00Z",
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null,
-      "status": "IN_PLAY",
+      "finished": true,
+      "homeGoals": 0,
+      "awayGoals": 3,
+      "status": "FINISHED",
       "h2h": [],
       "homeInjuries": [],
       "awayInjuries": []
@@ -2550,10 +2550,10 @@
       "homeCrest": "https://crests.football-data.org/64.png",
       "awayCrest": "https://crests.football-data.org/341.png",
       "kickoff": "2026-12-12T15:00:00Z",
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null,
-      "status": "IN_PLAY",
+      "finished": true,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "status": "FINISHED",
       "h2h": [],
       "homeInjuries": [],
       "awayInjuries": []
@@ -2568,10 +2568,10 @@
       "homeCrest": "https://crests.football-data.org/63.png",
       "awayCrest": "https://crests.football-data.org/402.png",
       "kickoff": "2026-12-12T15:00:00Z",
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null,
-      "status": "IN_PLAY",
+      "finished": true,
+      "homeGoals": 0,
+      "awayGoals": 2,
+      "status": "FINISHED",
       "h2h": [],
       "homeInjuries": [],
       "awayInjuries": []
@@ -2586,160 +2586,13 @@
       "homeCrest": "https://crests.football-data.org/65.png",
       "awayCrest": "https://crests.football-data.org/61.png",
       "kickoff": "2026-12-12T17:30:00Z",
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null,
-      "status": "TIMED",
-      "h2h": [
-        {
-          "date": "2026-04-12T15:30:00Z",
-          "home": "切尔西",
-          "away": "曼城",
-          "score": "0-3"
-        },
-        {
-          "date": "2026-01-04T17:30:00Z",
-          "home": "曼城",
-          "away": "切尔西",
-          "score": "1-1"
-        },
-        {
-          "date": "2025-01-25T17:30:00Z",
-          "home": "曼城",
-          "away": "切尔西",
-          "score": "3-1"
-        },
-        {
-          "date": "2024-08-18T15:30:00Z",
-          "home": "切尔西",
-          "away": "曼城",
-          "score": "0-2"
-        },
-        {
-          "date": "2024-02-17T17:30:00Z",
-          "home": "曼城",
-          "away": "切尔西",
-          "score": "1-1"
-        }
-      ],
-      "homeInjuries": [
-        {
-          "name": "Alleyne",
-          "status": "u",
-          "news": "Has joined Burnley on loan for the rest of the season",
-          "chance": 0
-        },
-        {
-          "name": "Rodrigo",
-          "status": "u",
-          "news": "Has joined Barcelona permanently",
-          "chance": 0
-        },
-        {
-          "name": "Reijnders",
-          "status": "u",
-          "news": "Has joined Al Qadsiah permanently",
-          "chance": 0
-        },
-        {
-          "name": "Kovačić",
-          "status": "d",
-          "news": "Unspecified injury - 75% chance of playing",
-          "chance": 75
-        },
-        {
-          "name": "Echeverri",
-          "status": "u",
-          "news": "Has joined Benfica on loan for the rest of the season",
-          "chance": 0
-        },
-        {
-          "name": "Phillips",
-          "status": "u",
-          "news": "Has joined Sheffield United on loan for the rest of the season",
-          "chance": 0
-        },
-        {
-          "name": "Mukasa",
-          "status": "u",
-          "news": "has joined West Ham on loan for the rest of the seaon.",
-          "chance": 0
-        },
-        {
-          "name": "Monga",
-          "status": "u",
-          "news": "Has joined Swansea City on loan for the rest of the season",
-          "chance": 0
-        }
-      ],
-      "awayInjuries": [
-        {
-          "name": "Sánchez",
-          "status": "u",
-          "news": "Has joined Como on loan for the rest of the season",
-          "chance": 0
-        },
-        {
-          "name": "Jörgensen",
-          "status": "u",
-          "news": "Has joined RC Strasbourg on loan for the rest of the season",
-          "chance": 0
-        },
-        {
-          "name": "James",
-          "status": "i",
-          "news": "Knee injury - Unknown return date",
-          "chance": 0
-        },
-        {
-          "name": "Chalobah",
-          "status": "u",
-          "news": "Has joined Como permanently",
-          "chance": 0
-        },
-        {
-          "name": "B.Badiashile",
-          "status": "u",
-          "news": "Has joined Napoli on loan for the rest of the season",
-          "chance": 0
-        },
-        {
-          "name": "Hato",
-          "status": "i",
-          "news": "Back injury - Unknown return date",
-          "chance": 0
-        },
-        {
-          "name": "M.Sarr",
-          "status": "u",
-          "news": "Has joined Real Sociedad on loan for the rest of the season",
-          "chance": 0
-        },
-        {
-          "name": "D.Essugo",
-          "status": "u",
-          "news": "Has joined RC Strasbourg on loan for the rest of the season",
-          "chance": 0
-        },
-        {
-          "name": "João Pedro",
-          "status": "i",
-          "news": "Thigh injury - Unknown return date",
-          "chance": 0
-        },
-        {
-          "name": "Marc Guiu",
-          "status": "u",
-          "news": "Has joined RB Leipzig permanently",
-          "chance": 0
-        },
-        {
-          "name": "Anselmino",
-          "status": "i",
-          "news": "Thigh injury - Unknown return date",
-          "chance": 0
-        }
-      ]
+      "finished": true,
+      "homeGoals": 3,
+      "awayGoals": 3,
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560682,
@@ -3607,6 +3460,12 @@
           "chance": 0
         },
         {
+          "name": "Yarmoliuk",
+          "status": "d",
+          "news": "Concussion - 75% chance of playing",
+          "chance": 75
+        },
+        {
           "name": "Furo",
           "status": "d",
           "news": "Foot injury - 25% chance of playing",
@@ -3648,12 +3507,6 @@
           "name": "Neave",
           "status": "u",
           "news": "Has joined Wolves on loan for the rest of the season",
-          "chance": 0
-        },
-        {
-          "name": "Dedić",
-          "status": "s",
-          "news": "Suspended until 19 Dec",
           "chance": 0
         },
         {
@@ -3722,12 +3575,6 @@
           "name": "McNally",
           "status": "u",
           "news": "Has joined York City on loan for the rest of the season",
-          "chance": 0
-        },
-        {
-          "name": "Bassey",
-          "status": "s",
-          "news": "Suspended until 19 Dec",
           "chance": 0
         },
         {
@@ -4078,12 +3925,6 @@
           "chance": 0
         },
         {
-          "name": "Mac Allister",
-          "status": "s",
-          "news": "Suspended until 19 Dec",
-          "chance": 0
-        },
-        {
           "name": "C.Jones",
           "status": "u",
           "news": "Has joined Internazionale permanently",
@@ -4105,12 +3946,6 @@
           "name": "Elliott",
           "status": "u",
           "news": "Has joined Valencia on loan for the rest of the season",
-          "chance": 0
-        },
-        {
-          "name": "Barcola",
-          "status": "s",
-          "news": "Suspended until 19 Dec",
           "chance": 0
         }
       ],
@@ -4799,6 +4634,12 @@
           "chance": 0
         },
         {
+          "name": "Emegha",
+          "status": "d",
+          "news": "Thigh injury - 75% chance of playing",
+          "chance": 75
+        },
+        {
           "name": "Anselmino",
           "status": "i",
           "news": "Thigh injury - Unknown return date",
@@ -5070,12 +4911,6 @@
           "chance": 0
         },
         {
-          "name": "Bassey",
-          "status": "s",
-          "news": "Suspended until 19 Dec",
-          "chance": 0
-        },
-        {
           "name": "Smith Rowe",
           "status": "i",
           "news": "Hip injury - Unknown return date",
@@ -5207,9 +5042,150 @@
       "homeGoals": null,
       "awayGoals": null,
       "status": "TIMED",
-      "h2h": [],
-      "homeInjuries": [],
-      "awayInjuries": []
+      "h2h": [
+        {
+          "date": "2026-01-07T19:30:00Z",
+          "home": "伯恩茅斯",
+          "away": "热刺",
+          "score": "3-2"
+        },
+        {
+          "date": "2025-08-30T14:00:00Z",
+          "home": "热刺",
+          "away": "伯恩茅斯",
+          "score": "0-1"
+        },
+        {
+          "date": "2025-03-09T14:00:00Z",
+          "home": "热刺",
+          "away": "伯恩茅斯",
+          "score": "2-2"
+        },
+        {
+          "date": "2024-12-05T20:15:00Z",
+          "home": "伯恩茅斯",
+          "away": "热刺",
+          "score": "1-0"
+        },
+        {
+          "date": "2023-12-31T14:00:00Z",
+          "home": "热刺",
+          "away": "伯恩茅斯",
+          "score": "3-1"
+        }
+      ],
+      "homeInjuries": [
+        {
+          "name": "Sávio",
+          "status": "i",
+          "news": "Hamstring injury - Unknown return date",
+          "chance": 0
+        },
+        {
+          "name": "Vicario",
+          "status": "u",
+          "news": "Has joined Juventus on loan for the rest of the season",
+          "chance": 0
+        },
+        {
+          "name": "Romero",
+          "status": "u",
+          "news": "Has joined Atletico Madrid permanently",
+          "chance": 0
+        },
+        {
+          "name": "Spence",
+          "status": "u",
+          "news": "Has joined Internazionale permanently",
+          "chance": 0
+        },
+        {
+          "name": "Phillips",
+          "status": "u",
+          "news": "Has joined Middlesbrough permanently",
+          "chance": 0
+        },
+        {
+          "name": "Souza",
+          "status": "u",
+          "news": "Has joined FC Porto on loan for the rest of the season",
+          "chance": 0
+        },
+        {
+          "name": "Xavi",
+          "status": "i",
+          "news": "Knee injury - Unknown return date",
+          "chance": 0
+        },
+        {
+          "name": "Odobert",
+          "status": "i",
+          "news": "Knee injury - Unknown return date",
+          "chance": 0
+        },
+        {
+          "name": "P.M.Sarr",
+          "status": "u",
+          "news": "Has joined Juventus on loan for the rest of the season",
+          "chance": 0
+        },
+        {
+          "name": "Moore",
+          "status": "u",
+          "news": "Has joined FC Köln on loan for the rest of the season",
+          "chance": 0
+        },
+        {
+          "name": "Richarlison",
+          "status": "u",
+          "news": "not included in squad.",
+          "chance": 0
+        },
+        {
+          "name": "Scarlett",
+          "status": "u",
+          "news": "Has joined Leyton Orient permanently",
+          "chance": 0
+        },
+        {
+          "name": "Mudryk",
+          "status": "i",
+          "news": "Ankle injury - Unknown return date",
+          "chance": 0
+        }
+      ],
+      "awayInjuries": [
+        {
+          "name": "Dennis",
+          "status": "u",
+          "news": "Has joined MK Dons permanently",
+          "chance": 0
+        },
+        {
+          "name": "J.Araujo",
+          "status": "i",
+          "news": "Thigh injury - Unknown return date",
+          "chance": 0
+        },
+        {
+          "name": "Tóth.A",
+          "status": "i",
+          "news": "Hamstring injury - Unknown return date",
+          "chance": 0
+        },
+        {
+          "name": "Enes Ünal",
+          "status": "u",
+          "news": "Has joined Getafe permanently",
+          "chance": 0
+        },
+        {
+          "name": "Sanchez",
+          "status": "i",
+          "news": "Ankle injury - Unknown return date",
+          "chance": 0
+        }
+      ]
     },
     {
       "id": 560711,
@@ -9119,13 +9095,13 @@
       "team": "曼城",
       "teamEn": "Manchester City FC",
       "crest": "https://crests.football-data.org/65.png",
-      "played": 14,
+      "played": 15,
       "won": 8,
       "lost": 3,
-      "gf": 27,
-      "ga": 17,
+      "gf": 30,
+      "ga": 20,
       "gd": 10,
-      "points": 27
+      "points": 28
     },
     {
       "position": 3,
@@ -9184,13 +9160,13 @@
       "team": "切尔西",
       "teamEn": "Chelsea FC",
       "crest": "https://crests.football-data.org/61.png",
-      "played": 14,
+      "played": 15,
       "won": 7,
       "lost": 6,
-      "gf": 27,
-      "ga": 24,
+      "gf": 30,
+      "ga": 27,
       "gd": 3,
-      "points": 22
+      "points": 23
     },
     {
       "position": 8,
