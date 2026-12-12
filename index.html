@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
     <meta name="theme-color" content="#08090d">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23ff9f43'/><text y='.9em' x='50%25' text-anchor='middle' font-size='60' fill='%23000'>⚽</text></svg>">
-    <title>英超预测引擎 · 天工 v18.5</title>
+    <title>英超预测引擎 · 天工 v18.6</title>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,400&family=Inter:wght@400;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;600&display=swap" rel="stylesheet">
     <style>
         @property --breath-speed{syntax:'<time>';initial-value:14s;inherits:true}
@@ -14,14 +14,12 @@
         html{background:var(--bg);scroll-behavior:smooth}
         body{background:var(--bg);color:var(--text);font-family:var(--font-sans);font-size:15px;line-height:1.5;min-height:100vh;overflow-x:hidden;-webkit-font-smoothing:antialiased; perspective: 1500px;}
 
-        /* ★ 顶级背景：光晕 + 网格 + 噪声 */
         body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(1400px 800px at 50% -20%,rgba(255,159,67,.14),transparent 55%),radial-gradient(1000px 600px at 50% 120%,rgba(34,211,238,.08),transparent 55%);animation:breathe var(--breath-speed) ease-in-out infinite}
         body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);background-size:40px 40px;mask-image:radial-gradient(circle at 50% 50%, black, transparent 80%);-webkit-mask-image:radial-gradient(circle at 50% 50%, black, transparent 80%);opacity:0.6;}
         @keyframes breathe{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.15);opacity:.65}}
 
         .wrap{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:88px var(--sp-6) 140px}
 
-        /* 顶栏 */
         .topbar{position:fixed;top:0;left:0;right:0;z-index:50;height:64px;background:linear-gradient(180deg,rgba(8,9,13,.95),rgba(8,9,13,.75));backdrop-filter:blur(24px);border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:0 var(--sp-6)}
         .topbar-left{display:flex;align-items:center;gap:var(--sp-3);font-size:13px;font-weight:600;letter-spacing:.02em}
         .topbar-left .logo{width:32px;height:32px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0 12%,transparent 13%),conic-gradient(from 0deg,#fff 0 25%,#1a2233 25% 50%,#fff 50% 75%,#1a2233 75% 100%);animation:spinSlow 20s linear infinite;flex-shrink:0;box-shadow:0 0 15px rgba(255,159,67,0.4);}
@@ -55,7 +53,6 @@
 
         .focus-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:var(--sp-3)}
 
-        /* ★ 3D 焦点卡片 */
         .focus-card{background:linear-gradient(135deg, rgba(255,159,67,.06), rgba(0,0,0,0));border:1px solid rgba(255,159,67,.15);border-radius:var(--r-xl);padding:var(--sp-4);cursor:pointer;transition:all .1s; position:relative; overflow:hidden; transform-style: preserve-3d;}
         .focus-card:hover{border-color:var(--amber);box-shadow:0 15px 35px -10px var(--amber-glow);background:linear-gradient(135deg, rgba(255,159,67,.1), rgba(0,0,0,0.2))}
         .focus-tag{position:absolute;top:0;right:0;background:var(--amber);color:#000;font-size:9px;font-weight:800;padding:3px 8px;border-bottom-left-radius:8px; box-shadow:-2px 2px 10px rgba(0,0,0,0.5)}
@@ -89,7 +86,6 @@
         .match-card .mc-center{font-family:var(--font-mono);font-size:11px;color:var(--text-3);padding:0 10px;font-weight:600}
         .match-card.active .mc-center{color:var(--amber)}
 
-        /* ★ AI 预测按钮特效 */
         .btn{width:100%;padding:14px;border:0;border-radius:var(--r-md);background:linear-gradient(135deg,var(--amber) 0%,#ffb968 100%);color:#1a0d02;font-family:inherit;font-weight:700;font-size:14px;cursor:pointer;transition:all .3s var(--ease-spring);box-shadow:0 4px 12px -2px var(--amber-glow); position:relative; overflow:hidden;}
         .btn::after{content:"";position:absolute;top:0;left:-100%;width:50%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.4),transparent);transform:skewX(-20deg);transition:left .5s;}
         .btn:hover{transform:translateY(-3px) scale(1.02);filter:brightness(1.1);box-shadow:0 10px 25px -4px var(--amber-glow)}
@@ -102,17 +98,18 @@
         .empty{color:var(--text-3);text-align:center;padding:60px var(--sp-4);font-size:14px;line-height:1.7}
         .empty .empty-ball{width:64px;height:64px;margin:0 auto var(--sp-5);border-radius:50%;background:conic-gradient(from 0deg,#fff 0 25%,#1a2233 25% 50%,#fff 50% 75%,#1a2233 75% 100%);animation:spinSlow 10s linear infinite; box-shadow:0 0 30px rgba(255,255,255,0.1)}
 
-        /* 顶级计分板 */
         .scoreboard{text-align:center;padding:var(--sp-8) 0;border-bottom:1px solid var(--border);margin-bottom:var(--sp-6);background:radial-gradient(ellipse at top, rgba(255,159,67,.08), transparent 70%);border-radius:var(--r-lg) var(--r-lg) 0 0; transform: translateZ(30px);}
         .teams{display:flex;align-items:center;justify-content:center;gap:var(--sp-4)}
         .team{flex:1;display:flex;flex-direction:column;align-items:center;gap:var(--sp-4);min-width:0}
         .team .nm{font-size:18px;font-weight:600;text-align:center;letter-spacing:0.05em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;width:100%}
         .badge{width:100px;height:100px;object-fit:contain;filter:drop-shadow(0 10px 25px rgba(0,0,0,0.8)) drop-shadow(0 0 20px rgba(255,159,67,0.2));transition:transform .5s var(--ease-spring)}
         .badge:hover{transform:scale(1.15) rotate(5deg)}
-        .score{font-family:var(--font-serif);font-weight:600;font-size:clamp(64px,10vw,100px);line-height:1;color:var(--emerald);text-shadow:0 0 30px rgba(52,211,153,0.6); min-width:140px; flex-shrink:0; text-align:center; animation:zoomIn .6s var(--ease-spring)}
-        @keyframes zoomIn{0%{transform:scale(0.5);opacity:0}100%{transform:scale(1);opacity:1}}
 
-        /* ★ SVG 赛博环形图 */
+        /* ★ 强化比分显示 */
+        .score{font-family:var(--font-serif);font-weight:600;font-size:clamp(56px,8vw,90px);line-height:1;color:var(--emerald);text-shadow:0 0 30px rgba(52,211,153,0.6); min-width:130px; flex-shrink:0; text-align:center; animation:zoomIn .8s var(--ease-spring); display:flex; align-items:center; justify-content:center;}
+        .score span { margin: 0 4px; }
+        @keyframes zoomIn{0%{transform:scale(0.3);opacity:0}100%{transform:scale(1);opacity:1}}
+
         .rings{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-3);margin-bottom:var(--sp-4); transform: translateZ(20px);}
         .ring{background:var(--surface-2);border:1px solid var(--border);border-radius:var(--r-lg);padding:var(--sp-4) var(--sp-2);text-align:center; position:relative; overflow:hidden;}
         .ring .svg-wrap{position:relative;width:80px;height:80px;margin:0 auto;}
@@ -151,7 +148,6 @@
         .player-chip.hot{border-color:var(--rose);color:#ffb0b0;box-shadow:0 0 15px var(--rose-soft);background:linear-gradient(180deg, rgba(239,68,68,0.15), transparent);}
         .player-chip::before{content:"⚽";font-size:12px} .player-chip.hot::before{content:"🔥"}
 
-        /* ★ 天工玄学全息投影面板 */
         .mystic-box { background: linear-gradient(180deg, rgba(167,139,250,.15), rgba(167,139,250,.02)); border: 1px solid rgba(167,139,250,.4); border-radius: var(--r-lg); padding: 24px; margin-top: 24px; position: relative; box-shadow: 0 15px 35px -10px rgba(167,139,250,0.2); backdrop-filter: blur(10px);}
         .mystic-box::before { content: "🔮"; position: absolute; top: -14px; left: 20px; background: var(--bg-2); padding: 0 10px; font-size: 20px; text-shadow:0 0 10px var(--violet)}
         .mystic-box::after { content:""; position:absolute; inset:0; border-radius:inherit; border:1px dashed rgba(167,139,250,.3); margin:4px; pointer-events:none;}
@@ -287,7 +283,6 @@
         } catch (e) { toast('数据加载失败', 'err'); }
     }
 
-    // ★ 3D 悬停效果绑定
     function applyTilt(el) {
         el.addEventListener('mousemove', e => {
             const rect = el.getBoundingClientRect();
@@ -303,7 +298,6 @@
             el.style.transform = `perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)`;
         });
     }
-    // 给右侧主面板绑定 3D
     applyTilt(document.getElementById('resultCard'));
 
     function renderFocusMatches() {
@@ -338,8 +332,6 @@
             </div>
         `).join('');
         document.getElementById('focusSection').style.display = 'block';
-
-        // 给所有焦点卡片绑定 3D 效果
         document.querySelectorAll('.focus-card').forEach(applyTilt);
     }
 
@@ -544,23 +536,28 @@
             if (fx.homeInjuries?.length) injStr += `【${fx.home}伤停】: ${fx.homeInjuries.map(i => `${i.name}(${i.chance !== null ? i.chance+'%' : '未知'})`).join(', ')}。`;
             if (fx.awayInjuries?.length) injStr += `【${fx.away}伤停】: ${fx.awayInjuries.map(i => `${i.name}(${i.chance !== null ? i.chance+'%' : '未知'})`).join(', ')}。`;
 
+            // ★ 强化 Prompt：明确要求必须返回比分字符串
             const prompt = `你是世界顶级的英超战术大师，同时也精通足球玄学。请综合分析以下数据，给出预测。
 比赛：${fx.home} vs ${fx.away}
 【基础数据】${fx.home} 近5场 ${homeForm}，进${homeStanding.gf}失${homeStanding.ga}；${fx.away} 近5场 ${awayForm}，进${awayStanding.gf}失${awayStanding.ga}。交锋：${h2hStr}。伤停：${injStr}。
 【核心】${fx.home}: ${homeStars.join('; ')}。${fx.away}: ${awayStars.join('; ')}。
 【用户补充】${document.getElementById('intel').value || '无'}
-请严格返回 JSON：
+
+请严格返回以下 JSON 格式，绝对不要遗漏任何字段：
 {
-  "score": "比分如2-1",
-  "homeWin": 45, "draw": 30, "awayWin": 25,
-  "ouPrediction": "大2.5球，双方火力猛",
+  "score": "2-1",
+  "homeWin": 45,
+  "draw": 30,
+  "awayWin": 25,
+  "ouPrediction": "大2.5球",
   "hotPlayers": ["球员名1"],
   "homeRecPlayers": ["球员名1"],
   "awayRecPlayers": ["球员名1"],
   "analysis": "150字战术分析...",
-  "mysticStory": "100字玄学分析，带点宿命感...",
+  "mysticStory": "100字玄学分析...",
   "confidence": "高"
-}`;
+}
+注意：score 必须是格式为 "数字-数字" 的字符串！`;
 
             const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
                 method: 'POST',
@@ -576,32 +573,53 @@
             if (json.error) throw new Error(json.error.message);
             const data = JSON.parse(json.choices[0].message.content);
 
-            // 数据兜底
-            let finalScore = data.score;
-            if (!finalScore || !finalScore.includes('-')) {
-                const hw = parseFloat(data.homeWin) || 0, aw = parseFloat(data.awayWin) || 0;
-                finalScore = hw > aw ? "2-1" : (aw > hw ? "1-2" : "1-1");
+            // ★ 防弹级比分解析逻辑
+            let finalScore = '1-1'; // 默认兜底
+            let rawScore = data.score || data.predictedScore || data.predicted_score;
+
+            if (typeof rawScore === 'string') {
+                // 如果包含数字-数字，直接使用
+                if (/\d+-\d+/.test(rawScore)) finalScore = rawScore.match(/\d+-\d+/)[0];
+            } else if (typeof rawScore === 'object' && rawScore !== null) {
+                // 如果 AI 返回了 { home: 2, away: 1 }
+                const h = rawScore.home ?? rawScore.homeGoals ?? rawScore.home_goals;
+                const a = rawScore.away ?? rawScore.awayGoals ?? rawScore.away_goals;
+                if (h !== undefined && a !== undefined) finalScore = `${h}-${a}`;
+            } else {
+                // 如果连 score 都没有，根据胜平负概率强行计算一个
+                const hw = parseFloat(data.homeWin) || 0;
+                const aw = parseFloat(data.awayWin) || 0;
+                if (hw > aw + 15) finalScore = "2-0";
+                else if (hw > aw) finalScore = "2-1";
+                else if (aw > hw + 15) finalScore = "0-2";
+                else if (aw > hw) finalScore = "1-2";
+                else finalScore = "1-1";
             }
-            const finalOU = data.ouPrediction || "大2.5球";
-            const finalMystic = data.mysticStory || "历史底蕴深厚，宿命对决。";
-            const finalHot = (data.hotPlayers?.length) ? data.hotPlayers : ["无明确热门"];
-            const finalHomeRec = (data.homeRecPlayers?.length) ? data.homeRecPlayers : ["暂无推荐"];
-            const finalAwayRec = (data.awayRecPlayers?.length) ? data.awayRecPlayers : ["暂无推荐"];
+
+            // 渲染最终结果
+            const finalOU = data.ouPrediction || "大2.5球，基于双方近期进攻数据推测";
+            const finalMystic = data.mysticStory || "历史底蕴深厚，宿命对决，胜负难以预料。";
+            const finalHot = (data.hotPlayers && data.hotPlayers.length) ? data.hotPlayers : ["无明确热门"];
+            const finalHomeRec = (data.homeRecPlayers && data.homeRecPlayers.length) ? data.homeRecPlayers : ["暂无推荐"];
+            const finalAwayRec = (data.awayRecPlayers && data.awayRecPlayers.length) ? data.awayRecPlayers : ["暂无推荐"];
             const finalHW = data.homeWin || 33, finalD = data.draw || 33, finalAW = data.awayWin || 34;
             const finalConf = data.confidence || "中";
             const finalAnalysis = data.analysis || "AI 正在重新计算中。";
 
             const maxGoals = Math.max(homeStanding.gf, awayStanding.gf, 10);
             const maxGa = Math.max(homeStanding.ga, awayStanding.ga, 10);
-
-            // SVG 周长 2 * pi * r (r=32) = 201
             const circumference = 201;
 
+            // 拆分比分用于排版
+            const scoreParts = finalScore.split('-');
+            const homeScore = scoreParts[0];
+            const awayScore = scoreParts[1] || '0';
+
             resCard.innerHTML = `
-            <div class="scoreboard" style="animation:fadeIn .5s var(--ease)">
+            <div class="scoreboard">
                 <div class="teams">
                     <div class="team">${fx.homeCrest ? `<img class="badge" src="${fx.homeCrest}">` : ''}<div class="nm">${escapeHtml(fx.home)}</div></div>
-                    <div class="score">${finalScore}</div>
+                    <div class="score"><span>${homeScore}</span> - <span>${awayScore}</span></div>
                     <div class="team">${fx.awayCrest ? `<img class="badge" src="${fx.awayCrest}">` : ''}<div class="nm">${escapeHtml(fx.away)}</div></div>
                 </div>
                 <div style="color:var(--amber);font-size:12px;margin-top:16px;font-weight:700;">AI 置信度: ${finalConf}</div>
@@ -612,7 +630,6 @@
             </div>
 
             <div class="rings" style="margin-top:24px;">
-                <!-- SVG 主胜 -->
                 <div class="ring h">
                     <div class="svg-wrap">
                         <svg viewBox="0 0 80 80">
@@ -623,7 +640,6 @@
                     </div>
                     <div class="lbl2">主胜</div>
                 </div>
-                <!-- SVG 平局 -->
                 <div class="ring d">
                     <div class="svg-wrap">
                         <svg viewBox="0 0 80 80">
@@ -634,7 +650,6 @@
                     </div>
                     <div class="lbl2">平局</div>
                 </div>
-                <!-- SVG 客胜 -->
                 <div class="ring a">
                     <div class="svg-wrap">
                         <svg viewBox="0 0 80 80">
