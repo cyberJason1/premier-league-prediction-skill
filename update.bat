@@ -16,6 +16,11 @@ echo.
 echo 正在提交 data.json...
 git add data.json
 git commit -m "chore: auto-update %date% %time%"
+echo.
+echo 正在拉取线上最新代码...
+git pull origin main --rebase
+echo.
+echo 正在推送数据...
 git push origin main
 echo.
 echo ✅ 完成
