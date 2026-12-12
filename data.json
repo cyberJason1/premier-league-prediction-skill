@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:52:19.327Z",
+  "updatedAt": "2026-12-12T16:06:18.051Z",
   "season": "current",
   "fixtures": [
     {
@@ -15,7 +15,10 @@
       "finished": true,
       "homeGoals": 3,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560543,
@@ -30,7 +33,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560544,
@@ -45,7 +51,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560545,
@@ -60,7 +69,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560546,
@@ -75,7 +87,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560547,
@@ -90,7 +105,10 @@
       "finished": true,
       "homeGoals": 3,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560548,
@@ -105,7 +123,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560549,
@@ -120,7 +141,10 @@
       "finished": true,
       "homeGoals": 4,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560550,
@@ -135,7 +159,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 2,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560551,
@@ -150,7 +177,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 3,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560555,
@@ -165,7 +195,10 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 4,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560552,
@@ -180,7 +213,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 2,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560560,
@@ -195,7 +231,10 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560561,
@@ -210,7 +249,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560558,
@@ -225,7 +267,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 2,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560554,
@@ -240,7 +285,10 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560556,
@@ -255,7 +303,10 @@
       "finished": true,
       "homeGoals": 4,
       "awayGoals": 3,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560559,
@@ -270,7 +321,10 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560553,
@@ -285,7 +339,10 @@
       "finished": true,
       "homeGoals": 5,
       "awayGoals": 2,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560557,
@@ -300,7 +357,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560566,
@@ -315,7 +375,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 2,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560571,
@@ -330,7 +393,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 2,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560562,
@@ -345,7 +411,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560563,
@@ -360,7 +429,10 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560564,
@@ -375,7 +447,10 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560565,
@@ -390,7 +465,10 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560568,
@@ -405,7 +483,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 3,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560569,
@@ -420,7 +501,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560567,
@@ -435,7 +519,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 2,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560570,
@@ -450,7 +537,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560572,
@@ -465,7 +555,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 3,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560573,
@@ -480,7 +573,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560574,
@@ -495,7 +591,10 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 2,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560576,
@@ -510,7 +609,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 2,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560581,
@@ -525,7 +627,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 2,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560575,
@@ -540,7 +645,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560577,
@@ -555,7 +663,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 2,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560578,
@@ -570,7 +681,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 5,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560580,
@@ -585,7 +699,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560579,
@@ -600,7 +717,10 @@
       "finished": true,
       "homeGoals": 4,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560591,
@@ -615,7 +735,10 @@
       "finished": true,
       "homeGoals": 3,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560587,
@@ -630,7 +753,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 3,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560584,
@@ -645,7 +771,10 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560586,
@@ -660,7 +789,10 @@
       "finished": true,
       "homeGoals": 3,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560588,
@@ -675,7 +807,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560589,
@@ -690,7 +825,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560582,
@@ -705,7 +843,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560585,
@@ -720,7 +861,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560590,
@@ -735,7 +879,10 @@
       "finished": true,
       "homeGoals": 5,
       "awayGoals": 3,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560583,
@@ -750,7 +897,10 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560593,
@@ -765,7 +915,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560592,
@@ -780,7 +933,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 2,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560595,
@@ -795,7 +951,10 @@
       "finished": true,
       "homeGoals": 5,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560599,
@@ -810,7 +969,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560601,
@@ -825,7 +987,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 2,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560600,
@@ -840,7 +1005,10 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560594,
@@ -855,7 +1023,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 2,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560596,
@@ -870,7 +1041,10 @@
       "finished": true,
       "homeGoals": 3,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560598,
@@ -885,7 +1059,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 3,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560597,
@@ -900,7 +1077,10 @@
       "finished": true,
       "homeGoals": 4,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560603,
@@ -915,7 +1095,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 2,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560602,
@@ -930,7 +1113,10 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560610,
@@ -945,7 +1131,10 @@
       "finished": true,
       "homeGoals": 3,
       "awayGoals": 2,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560611,
@@ -960,7 +1149,10 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 2,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560607,
@@ -975,7 +1167,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560604,
@@ -990,7 +1185,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560605,
@@ -1005,7 +1203,10 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560609,
@@ -1020,7 +1221,10 @@
       "finished": true,
       "homeGoals": 5,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560608,
@@ -1035,7 +1239,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560606,
@@ -1050,7 +1257,10 @@
       "finished": true,
       "homeGoals": 3,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560620,
@@ -1065,7 +1275,10 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560614,
@@ -1080,7 +1293,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560616,
@@ -1095,7 +1311,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560618,
@@ -1110,7 +1329,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560617,
@@ -1125,7 +1347,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 2,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560612,
@@ -1140,7 +1365,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560613,
@@ -1155,7 +1383,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 2,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560615,
@@ -1170,7 +1401,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 3,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560619,
@@ -1185,7 +1419,10 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560621,
@@ -1200,7 +1437,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560626,
@@ -1215,7 +1455,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560623,
@@ -1230,7 +1473,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560624,
@@ -1245,7 +1491,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560625,
@@ -1260,7 +1509,10 @@
       "finished": true,
       "homeGoals": 3,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560629,
@@ -1275,7 +1527,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 2,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560630,
@@ -1290,7 +1545,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560627,
@@ -1305,7 +1563,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560628,
@@ -1320,7 +1581,10 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560631,
@@ -1335,7 +1599,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560622,
@@ -1350,7 +1617,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560634,
@@ -1365,7 +1635,10 @@
       "finished": true,
       "homeGoals": 3,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560632,
@@ -1380,7 +1653,10 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560640,
@@ -1395,7 +1671,10 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560633,
@@ -1410,7 +1689,10 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560641,
@@ -1425,7 +1707,10 @@
       "finished": true,
       "homeGoals": 3,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560635,
@@ -1440,7 +1725,10 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 3,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560636,
@@ -1455,7 +1743,10 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560637,
@@ -1470,7 +1761,10 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 2,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560638,
@@ -1485,7 +1779,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560639,
@@ -1500,7 +1797,10 @@
       "finished": true,
       "homeGoals": 4,
       "awayGoals": 4,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560643,
@@ -1515,7 +1815,10 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560642,
@@ -1530,7 +1833,10 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 4,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560644,
@@ -1545,7 +1851,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560647,
@@ -1560,7 +1869,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560648,
@@ -1575,7 +1887,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560650,
@@ -1590,7 +1905,10 @@
       "finished": true,
       "homeGoals": 3,
       "awayGoals": 2,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560651,
@@ -1605,7 +1923,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 2,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560646,
@@ -1620,7 +1941,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560645,
@@ -1635,7 +1959,10 @@
       "finished": true,
       "homeGoals": 4,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560649,
@@ -1650,7 +1977,10 @@
       "finished": true,
       "homeGoals": 4,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560658,
@@ -1665,7 +1995,10 @@
       "finished": true,
       "homeGoals": 3,
       "awayGoals": 2,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560652,
@@ -1680,7 +2013,10 @@
       "finished": true,
       "homeGoals": 3,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560655,
@@ -1695,7 +2031,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 4,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560653,
@@ -1710,7 +2049,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 2,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560656,
@@ -1725,7 +2067,10 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560657,
@@ -1740,7 +2085,10 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 2,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560659,
@@ -1755,7 +2103,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560660,
@@ -1770,7 +2121,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 2,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560661,
@@ -1785,7 +2139,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 3,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560654,
@@ -1800,7 +2157,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 2,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560668,
@@ -1815,7 +2175,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560663,
@@ -1830,7 +2193,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560664,
@@ -1845,7 +2211,10 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560665,
@@ -1860,7 +2229,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560669,
@@ -1875,7 +2247,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560666,
@@ -1890,7 +2265,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560667,
@@ -1905,7 +2283,10 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560670,
@@ -1920,7 +2301,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560671,
@@ -1935,7 +2319,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560662,
@@ -1950,7 +2337,10 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560676,
@@ -1965,7 +2355,10 @@
       "finished": true,
       "homeGoals": 3,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560674,
@@ -1980,7 +2373,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560678,
@@ -1995,7 +2391,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 2,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560679,
@@ -2010,7 +2409,10 @@
       "finished": true,
       "homeGoals": 3,
       "awayGoals": 3,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560673,
@@ -2025,7 +2427,10 @@
       "finished": true,
       "homeGoals": 3,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560680,
@@ -2040,7 +2445,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 0,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560677,
@@ -2055,7 +2463,10 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560675,
@@ -2070,7 +2481,10 @@
       "finished": true,
       "homeGoals": 0,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560681,
@@ -2085,7 +2499,10 @@
       "finished": true,
       "homeGoals": 2,
       "awayGoals": 2,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560672,
@@ -2100,7 +2517,10 @@
       "finished": true,
       "homeGoals": 1,
       "awayGoals": 1,
-      "status": "FINISHED"
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560686,
@@ -2115,7 +2535,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560690,
@@ -2130,7 +2553,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560691,
@@ -2145,7 +2571,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560689,
@@ -2160,7 +2589,35 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [
+        {
+          "date": "2026-04-12T15:30:00Z",
+          "home": "切尔西",
+          "away": "曼城",
+          "score": "0-3"
+        },
+        {
+          "date": "2026-01-04T17:30:00Z",
+          "home": "曼城",
+          "away": "切尔西",
+          "score": "1-1"
+        },
+        {
+          "date": "2025-01-25T17:30:00Z",
+          "home": "曼城",
+          "away": "切尔西",
+          "score": "3-1"
+        },
+        {
+          "date": "2024-08-18T15:30:00Z",
+          "home": "切尔西",
+          "away": "曼城",
+          "score": "0-2"
+        }
+      ],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560682,
@@ -2175,7 +2632,23 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [
+        {
+          "date": "2026-04-24T19:00:00Z",
+          "home": "桑德兰",
+          "away": "诺丁汉森林",
+          "score": "0-5"
+        },
+        {
+          "date": "2025-09-27T16:30:00Z",
+          "home": "诺丁汉森林",
+          "away": "桑德兰",
+          "score": "0-1"
+        }
+      ],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560685,
@@ -2190,7 +2663,41 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [
+        {
+          "date": "2026-01-31T15:00:00Z",
+          "home": "布莱顿",
+          "away": "埃弗顿",
+          "score": "1-1"
+        },
+        {
+          "date": "2025-08-24T13:00:00Z",
+          "home": "埃弗顿",
+          "away": "布莱顿",
+          "score": "2-0"
+        },
+        {
+          "date": "2025-01-25T15:00:00Z",
+          "home": "布莱顿",
+          "away": "埃弗顿",
+          "score": "0-1"
+        },
+        {
+          "date": "2024-08-17T14:00:00Z",
+          "home": "埃弗顿",
+          "away": "布莱顿",
+          "score": "0-3"
+        },
+        {
+          "date": "2024-02-24T15:00:00Z",
+          "home": "布莱顿",
+          "away": "埃弗顿",
+          "score": "1-1"
+        }
+      ],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560688,
@@ -2205,7 +2712,35 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [
+        {
+          "date": "2026-04-11T11:30:00Z",
+          "home": "阿森纳",
+          "away": "伯恩茅斯",
+          "score": "1-2"
+        },
+        {
+          "date": "2026-01-03T17:30:00Z",
+          "home": "伯恩茅斯",
+          "away": "阿森纳",
+          "score": "2-3"
+        },
+        {
+          "date": "2025-05-03T16:30:00Z",
+          "home": "阿森纳",
+          "away": "伯恩茅斯",
+          "score": "1-2"
+        },
+        {
+          "date": "2024-10-19T16:30:00Z",
+          "home": "伯恩茅斯",
+          "away": "阿森纳",
+          "score": "2-0"
+        }
+      ],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560687,
@@ -2220,7 +2755,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560683,
@@ -2235,7 +2773,41 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [
+        {
+          "date": "2026-03-01T14:00:00Z",
+          "home": "曼联",
+          "away": "水晶宫",
+          "score": "2-1"
+        },
+        {
+          "date": "2025-11-30T12:00:00Z",
+          "home": "水晶宫",
+          "away": "曼联",
+          "score": "1-2"
+        },
+        {
+          "date": "2025-02-02T14:00:00Z",
+          "home": "曼联",
+          "away": "水晶宫",
+          "score": "0-2"
+        },
+        {
+          "date": "2024-09-21T16:30:00Z",
+          "home": "水晶宫",
+          "away": "曼联",
+          "score": "0-0"
+        },
+        {
+          "date": "2024-05-06T19:00:00Z",
+          "home": "水晶宫",
+          "away": "曼联",
+          "score": "4-0"
+        }
+      ],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560684,
@@ -2250,7 +2822,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560695,
@@ -2265,7 +2840,35 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [
+        {
+          "date": "2026-02-07T17:30:00Z",
+          "home": "纽卡斯尔联",
+          "away": "布伦特福德",
+          "score": "2-3"
+        },
+        {
+          "date": "2025-11-09T14:00:00Z",
+          "home": "布伦特福德",
+          "away": "纽卡斯尔联",
+          "score": "3-1"
+        },
+        {
+          "date": "2025-04-02T18:45:00Z",
+          "home": "纽卡斯尔联",
+          "away": "布伦特福德",
+          "score": "2-1"
+        },
+        {
+          "date": "2024-12-07T15:00:00Z",
+          "home": "布伦特福德",
+          "away": "纽卡斯尔联",
+          "score": "4-2"
+        }
+      ],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560692,
@@ -2280,7 +2883,35 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [
+        {
+          "date": "2026-01-17T15:00:00Z",
+          "home": "利兹联",
+          "away": "富勒姆",
+          "score": "1-0"
+        },
+        {
+          "date": "2025-09-13T14:00:00Z",
+          "home": "富勒姆",
+          "away": "利兹联",
+          "score": "1-0"
+        },
+        {
+          "date": "2023-04-22T11:30:00Z",
+          "home": "富勒姆",
+          "away": "利兹联",
+          "score": "2-1"
+        },
+        {
+          "date": "2022-10-23T13:00:00Z",
+          "home": "利兹联",
+          "away": "富勒姆",
+          "score": "2-3"
+        }
+      ],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560696,
@@ -2295,7 +2926,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560698,
@@ -2310,7 +2944,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560700,
@@ -2325,7 +2962,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560693,
@@ -2340,7 +2980,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560694,
@@ -2355,7 +2998,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560697,
@@ -2370,7 +3016,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560699,
@@ -2385,7 +3034,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560701,
@@ -2400,7 +3052,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560702,
@@ -2415,7 +3070,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560705,
@@ -2430,7 +3088,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560708,
@@ -2445,7 +3106,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560709,
@@ -2460,7 +3124,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560711,
@@ -2475,7 +3142,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560710,
@@ -2490,7 +3160,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560707,
@@ -2505,7 +3178,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560706,
@@ -2520,7 +3196,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560703,
@@ -2535,7 +3214,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560704,
@@ -2550,7 +3232,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560716,
@@ -2565,7 +3250,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560719,
@@ -2580,7 +3268,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560720,
@@ -2595,7 +3286,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560712,
@@ -2610,7 +3304,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560713,
@@ -2625,7 +3322,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560715,
@@ -2640,7 +3340,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560717,
@@ -2655,7 +3358,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560721,
@@ -2670,7 +3376,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560714,
@@ -2685,7 +3394,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560718,
@@ -2700,7 +3412,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560724,
@@ -2715,7 +3430,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560730,
@@ -2730,7 +3448,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560723,
@@ -2745,7 +3466,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560725,
@@ -2760,7 +3484,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560726,
@@ -2775,7 +3502,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560727,
@@ -2790,7 +3520,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560729,
@@ -2805,7 +3538,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560722,
@@ -2820,7 +3556,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560728,
@@ -2835,7 +3574,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560731,
@@ -2850,7 +3592,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560732,
@@ -2865,7 +3610,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560735,
@@ -2880,7 +3628,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560736,
@@ -2895,7 +3646,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560738,
@@ -2910,7 +3664,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560739,
@@ -2925,7 +3682,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560737,
@@ -2940,7 +3700,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560740,
@@ -2955,7 +3718,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560741,
@@ -2970,7 +3736,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560733,
@@ -2985,7 +3754,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560734,
@@ -3000,7 +3772,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560748,
@@ -3015,7 +3790,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560743,
@@ -3030,7 +3808,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560744,
@@ -3045,7 +3826,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560749,
@@ -3060,7 +3844,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560750,
@@ -3075,7 +3862,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560751,
@@ -3090,7 +3880,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560746,
@@ -3105,7 +3898,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560742,
@@ -3120,7 +3916,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560747,
@@ -3135,7 +3934,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560745,
@@ -3150,7 +3952,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560752,
@@ -3165,7 +3970,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560758,
@@ -3180,7 +3988,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560756,
@@ -3195,7 +4006,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560760,
@@ -3210,7 +4024,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560753,
@@ -3225,7 +4042,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560754,
@@ -3240,7 +4060,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560755,
@@ -3255,7 +4078,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560761,
@@ -3270,7 +4096,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560759,
@@ -3285,7 +4114,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560757,
@@ -3300,7 +4132,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560769,
@@ -3315,7 +4150,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560764,
@@ -3330,7 +4168,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560771,
@@ -3345,7 +4186,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560768,
@@ -3360,7 +4204,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560762,
@@ -3375,7 +4222,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560765,
@@ -3390,7 +4240,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560766,
@@ -3405,7 +4258,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560767,
@@ -3420,7 +4276,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560770,
@@ -3435,7 +4294,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560763,
@@ -3450,7 +4312,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560772,
@@ -3465,7 +4330,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560773,
@@ -3480,7 +4348,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560774,
@@ -3495,7 +4366,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560775,
@@ -3510,7 +4384,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560776,
@@ -3525,7 +4402,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560777,
@@ -3540,7 +4420,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560778,
@@ -3555,7 +4438,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560779,
@@ -3570,7 +4456,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560780,
@@ -3585,7 +4474,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560781,
@@ -3600,7 +4492,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560782,
@@ -3615,7 +4510,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560783,
@@ -3630,7 +4528,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560784,
@@ -3645,7 +4546,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560785,
@@ -3660,7 +4564,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560786,
@@ -3675,7 +4582,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560787,
@@ -3690,7 +4600,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560788,
@@ -3705,7 +4618,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560789,
@@ -3720,7 +4636,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560790,
@@ -3735,7 +4654,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560791,
@@ -3750,7 +4672,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560792,
@@ -3765,7 +4690,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560793,
@@ -3780,7 +4708,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560794,
@@ -3795,7 +4726,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560795,
@@ -3810,7 +4744,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560796,
@@ -3825,7 +4762,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560797,
@@ -3840,7 +4780,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560798,
@@ -3855,7 +4798,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560799,
@@ -3870,7 +4816,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560800,
@@ -3885,7 +4834,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560801,
@@ -3900,7 +4852,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560802,
@@ -3915,7 +4870,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560803,
@@ -3930,7 +4888,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560804,
@@ -3945,7 +4906,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560805,
@@ -3960,7 +4924,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560806,
@@ -3975,7 +4942,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560807,
@@ -3990,7 +4960,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560808,
@@ -4005,7 +4978,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560809,
@@ -4020,7 +4996,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560810,
@@ -4035,7 +5014,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560811,
@@ -4050,7 +5032,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560812,
@@ -4065,7 +5050,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560813,
@@ -4080,7 +5068,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560814,
@@ -4095,7 +5086,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560815,
@@ -4110,7 +5104,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560816,
@@ -4125,7 +5122,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560817,
@@ -4140,7 +5140,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560818,
@@ -4155,7 +5158,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560819,
@@ -4170,7 +5176,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560820,
@@ -4185,7 +5194,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560821,
@@ -4200,7 +5212,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560822,
@@ -4215,7 +5230,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560823,
@@ -4230,7 +5248,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560824,
@@ -4245,7 +5266,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560825,
@@ -4260,7 +5284,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560826,
@@ -4275,7 +5302,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560827,
@@ -4290,7 +5320,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560828,
@@ -4305,7 +5338,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560829,
@@ -4320,7 +5356,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560830,
@@ -4335,7 +5374,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560831,
@@ -4350,7 +5392,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560832,
@@ -4365,7 +5410,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560833,
@@ -4380,7 +5428,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560834,
@@ -4395,7 +5446,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560835,
@@ -4410,7 +5464,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560836,
@@ -4425,7 +5482,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560837,
@@ -4440,7 +5500,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560838,
@@ -4455,7 +5518,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560839,
@@ -4470,7 +5536,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560840,
@@ -4485,7 +5554,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560841,
@@ -4500,7 +5572,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560842,
@@ -4515,7 +5590,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560843,
@@ -4530,7 +5608,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560844,
@@ -4545,7 +5626,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560845,
@@ -4560,7 +5644,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560846,
@@ -4575,7 +5662,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560847,
@@ -4590,7 +5680,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560848,
@@ -4605,7 +5698,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560849,
@@ -4620,7 +5716,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560850,
@@ -4635,7 +5734,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560851,
@@ -4650,7 +5752,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560852,
@@ -4665,7 +5770,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560853,
@@ -4680,7 +5788,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560854,
@@ -4695,7 +5806,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560855,
@@ -4710,7 +5824,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560856,
@@ -4725,7 +5842,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560857,
@@ -4740,7 +5860,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560858,
@@ -4755,7 +5878,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560859,
@@ -4770,7 +5896,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560860,
@@ -4785,7 +5914,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560861,
@@ -4800,7 +5932,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560862,
@@ -4815,7 +5950,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560863,
@@ -4830,7 +5968,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560864,
@@ -4845,7 +5986,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560865,
@@ -4860,7 +6004,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560866,
@@ -4875,7 +6022,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560867,
@@ -4890,7 +6040,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560868,
@@ -4905,7 +6058,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560869,
@@ -4920,7 +6076,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560870,
@@ -4935,7 +6094,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560871,
@@ -4950,7 +6112,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560872,
@@ -4965,7 +6130,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560873,
@@ -4980,7 +6148,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560874,
@@ -4995,7 +6166,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560875,
@@ -5010,7 +6184,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560876,
@@ -5025,7 +6202,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560877,
@@ -5040,7 +6220,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560878,
@@ -5055,7 +6238,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560879,
@@ -5070,7 +6256,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560880,
@@ -5085,7 +6274,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560881,
@@ -5100,7 +6292,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560882,
@@ -5115,7 +6310,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560883,
@@ -5130,7 +6328,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560884,
@@ -5145,7 +6346,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560885,
@@ -5160,7 +6364,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560886,
@@ -5175,7 +6382,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560887,
@@ -5190,7 +6400,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560888,
@@ -5205,7 +6418,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560889,
@@ -5220,7 +6436,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560890,
@@ -5235,7 +6454,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560891,
@@ -5250,7 +6472,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560896,
@@ -5265,7 +6490,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560897,
@@ -5280,7 +6508,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560898,
@@ -5295,7 +6526,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560899,
@@ -5310,7 +6544,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560900,
@@ -5325,7 +6562,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560901,
@@ -5340,7 +6580,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560892,
@@ -5355,7 +6598,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560893,
@@ -5370,7 +6616,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560894,
@@ -5385,7 +6634,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560895,
@@ -5400,7 +6652,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560902,
@@ -5415,7 +6670,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560903,
@@ -5430,7 +6688,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560904,
@@ -5445,7 +6706,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560905,
@@ -5460,7 +6724,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560906,
@@ -5475,7 +6742,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560907,
@@ -5490,7 +6760,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560908,
@@ -5505,7 +6778,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560909,
@@ -5520,7 +6796,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560910,
@@ -5535,7 +6814,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560911,
@@ -5550,7 +6832,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560912,
@@ -5565,7 +6850,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560913,
@@ -5580,7 +6868,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560914,
@@ -5595,7 +6886,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560915,
@@ -5610,7 +6904,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560916,
@@ -5625,7 +6922,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560917,
@@ -5640,7 +6940,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560918,
@@ -5655,7 +6958,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560919,
@@ -5670,7 +6976,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560920,
@@ -5685,7 +6994,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560921,
@@ -5700,7 +7012,10 @@
       "finished": false,
       "homeGoals": null,
       "awayGoals": null,
-      "status": "TIMED"
+      "status": "TIMED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     }
   ],
   "standings": [
@@ -5735,16 +7050,29 @@
       "team": "利物浦",
       "teamEn": "Liverpool FC",
       "crest": "https://crests.football-data.org/64.png",
-      "played": 14,
+      "played": 15,
       "won": 7,
       "lost": 3,
       "gf": 21,
       "ga": 15,
       "gd": 6,
-      "points": 25
+      "points": 26
     },
     {
       "position": 4,
+      "team": "布伦特福德",
+      "teamEn": "Brentford FC",
+      "crest": "https://crests.football-data.org/402.png",
+      "played": 15,
+      "won": 6,
+      "lost": 2,
+      "gf": 28,
+      "ga": 13,
+      "gd": 15,
+      "points": 25
+    },
+    {
+      "position": 5,
       "team": "布莱顿",
       "teamEn": "Brighton & Hove Albion FC",
       "crest": "https://crests.football-data.org/397.png",
@@ -5757,30 +7085,17 @@
       "points": 24
     },
     {
-      "position": 5,
+      "position": 6,
       "team": "利兹联",
       "teamEn": "Leeds United FC",
       "crest": "https://crests.football-data.org/341.png",
-      "played": 14,
+      "played": 15,
       "won": 6,
       "lost": 3,
       "gf": 19,
       "ga": 12,
       "gd": 7,
-      "points": 23
-    },
-    {
-      "position": 6,
-      "team": "布伦特福德",
-      "teamEn": "Brentford FC",
-      "crest": "https://crests.football-data.org/402.png",
-      "played": 14,
-      "won": 5,
-      "lost": 2,
-      "gf": 26,
-      "ga": 13,
-      "gd": 13,
-      "points": 22
+      "points": 24
     },
     {
       "position": 7,
@@ -5810,6 +7125,19 @@
     },
     {
       "position": 9,
+      "team": "纽卡斯尔联",
+      "teamEn": "Newcastle United FC",
+      "crest": "https://crests.football-data.org/67.png",
+      "played": 15,
+      "won": 6,
+      "lost": 5,
+      "gf": 21,
+      "ga": 20,
+      "gd": 1,
+      "points": 22
+    },
+    {
+      "position": 10,
       "team": "赫尔城",
       "teamEn": "Hull City AFC",
       "crest": "https://crests.football-data.org/322.png",
@@ -5822,7 +7150,7 @@
       "points": 21
     },
     {
-      "position": 10,
+      "position": 11,
       "team": "热刺",
       "teamEn": "Tottenham Hotspur FC",
       "crest": "https://crests.football-data.org/73.png",
@@ -5835,7 +7163,7 @@
       "points": 20
     },
     {
-      "position": 11,
+      "position": 12,
       "team": "阿斯顿维拉",
       "teamEn": "Aston Villa FC",
       "crest": "https://crests.football-data.org/58.png",
@@ -5844,19 +7172,6 @@
       "lost": 3,
       "gf": 21,
       "ga": 23,
-      "gd": -2,
-      "points": 19
-    },
-    {
-      "position": 12,
-      "team": "纽卡斯尔联",
-      "teamEn": "Newcastle United FC",
-      "crest": "https://crests.football-data.org/67.png",
-      "played": 14,
-      "won": 5,
-      "lost": 5,
-      "gf": 18,
-      "ga": 20,
       "gd": -2,
       "points": 19
     },
@@ -5904,29 +7219,16 @@
       "team": "富勒姆",
       "teamEn": "Fulham FC",
       "crest": "https://crests.football-data.org/63.png",
-      "played": 14,
+      "played": 15,
       "won": 2,
-      "lost": 5,
+      "lost": 6,
       "gf": 15,
-      "ga": 18,
-      "gd": -3,
+      "ga": 20,
+      "gd": -5,
       "points": 13
     },
     {
       "position": 17,
-      "team": "伊普斯维奇",
-      "teamEn": "Ipswich Town FC",
-      "crest": "https://crests.football-data.org/349.png",
-      "played": 14,
-      "won": 3,
-      "lost": 8,
-      "gf": 18,
-      "ga": 28,
-      "gd": -10,
-      "points": 12
-    },
-    {
-      "position": 18,
       "team": "桑德兰",
       "teamEn": "Sunderland AFC",
       "crest": "https://crests.football-data.org/71.png",
@@ -5936,6 +7238,19 @@
       "gf": 10,
       "ga": 21,
       "gd": -11,
+      "points": 12
+    },
+    {
+      "position": 18,
+      "team": "伊普斯维奇",
+      "teamEn": "Ipswich Town FC",
+      "crest": "https://crests.football-data.org/349.png",
+      "played": 15,
+      "won": 3,
+      "lost": 9,
+      "gf": 18,
+      "ga": 31,
+      "gd": -13,
       "points": 12
     },
     {
