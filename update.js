@@ -13,51 +13,18 @@ const FD_TOKEN = process.env.FD_TOKEN;
 const SEASON   = process.env.SEASON || '';
 const DATA_FILE = path.join(__dirname, 'data.json');
 
-// ★ 补全了几乎所有英超和英冠常见球队
 const TEAM_MAP = [
-    ['wolverhampton', '狼队'], ['wolves', '狼队'],
-    ['brighton', '布莱顿'],
-    ['manchester city', '曼城'], ['man city', '曼城'],
-    ['manchester united', '曼联'], ['man united', '曼联'], ['man utd', '曼联'],
-    ['newcastle', '纽卡斯尔联'],
-    ['nottingham forest', '诺丁汉森林'], ['forest', '诺丁汉森林'],
-    ['tottenham', '热刺'], ['spurs', '热刺'],
-    ['aston villa', '阿斯顿维拉'], ['villa', '阿斯顿维拉'],
-    ['crystal palace', '水晶宫'],
-    ['west ham', '西汉姆联'],
-    ['leeds united', '利兹联'], ['leeds', '利兹联'],
-    ['sunderland', '桑德兰'],
-    ['bournemouth', '伯恩茅斯'],
-    ['brentford', '布伦特福德'],
-    ['everton', '埃弗顿'],
-    ['fulham', '富勒姆'],
-    ['burnley', '伯恩利'],
-    ['liverpool', '利物浦'],
-    ['chelsea', '切尔西'],
-    ['arsenal', '阿森纳'],
-    // 补充的英冠/升降机球队
-    ['hull city', '赫尔城'], ['hull', '赫尔城'],
-    ['coventry', '考文垂'],
-    ['ipswich', '伊普斯维奇'],
-    ['leicester', '莱斯特城'],
-    ['southampton', '南安普顿'],
-    ['sheffield united', '谢菲尔德联'], ['sheffield utd', '谢菲尔德联'],
-    ['luton', '卢顿'],
-    ['norwich', '诺维奇'],
-    ['watford', '沃特福德'],
-    ['middlesbrough', '米德尔斯堡'],
-    ['west brom', '西布朗'], ['west bromwich', '西布朗'],
-    ['stoke', '斯托克城'],
-    ['swansea', '斯旺西'],
-    ['cardiff', '卡迪夫城'],
-    ['birmingham', '伯明翰'],
-    ['derby', '德比郡'],
-    ['qpr', '女王公园巡游者'], ['queens park rangers', '女王公园巡游者'],
-    ['millwall', '米尔沃尔'],
-    ['preston', '普雷斯顿'],
-    ['bristol city', '布里斯托尔城'],
-    ['blackburn', '布莱克本'],
-    ['plymouth', '普利茅斯']
+    ['wolverhampton', '狼队'], ['wolves', '狼队'], ['brighton', '布莱顿'], ['manchester city', '曼城'],
+    ['manchester united', '曼联'], ['newcastle', '纽卡斯尔联'], ['nottingham forest', '诺丁汉森林'],
+    ['tottenham', '热刺'], ['aston villa', '阿斯顿维拉'], ['crystal palace', '水晶宫'],
+    ['west ham', '西汉姆联'], ['leeds united', '利兹联'], ['leeds', '利兹联'],
+    ['sunderland', '桑德兰'], ['bournemouth', '伯恩茅斯'], ['brentford', '布伦特福德'],
+    ['everton', '埃弗顿'], ['fulham', '富勒姆'], ['burnley', '伯恩利'],
+    ['liverpool', '利物浦'], ['chelsea', '切尔西'], ['arsenal', '阿森纳'],
+    ['hull city', '赫尔城'], ['coventry', '考文垂'], ['ipswich', '伊普斯维奇'],
+    ['leicester', '莱斯特城'], ['southampton', '南安普顿'], ['sheffield united', '谢菲尔德联'],
+    ['luton', '卢顿'], ['norwich', '诺维奇'], ['watford', '沃特福德'], ['middlesbrough', '米德尔斯堡'],
+    ['west brom', '西布朗'], ['stoke', '斯托克城'], ['swansea', '斯旺西'], ['cardiff', '卡迪夫城']
 ];
 
 function toChinese(name) {
@@ -73,6 +40,51 @@ async function fetchJSON(url, headers) {
     const res = await fetch(url, { headers });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     return await res.json();
+}
+
+// ★ 核心新增：获取 FPL 实时伤病数据
+async function fetchFPLInjuries() {
+    try {
+        const data = await fetchJSON('https://fantasy.premierleague.com/api/bootstrap-static/');
+        const teams = data.teams;
+        const elements = data.elements;
+
+        const teamMap = {};
+        teams.forEach(t => { teamMap[t.id] = t.name; });
+
+        const injuriesByTeam = {};
+        elements.forEach(p => {
+            if (p.status !== 'a') {
+                const teamName = teamMap[p.team];
+                if (!injuriesByTeam[teamName]) injuriesByTeam[teamName] = [];
+                injuriesByTeam[teamName].push({
+                    name: p.web_name,
+                    status: p.status, // d=存疑, i=受伤, s=停赛, u=不可用
+                    news: p.news || '',
+                    chance: p.chance_of_playing_next_round
+                });
+            }
+        });
+        return injuriesByTeam;
+    } catch (e) {
+        console.log('⚠️ FPL 伤病拉取失败');
+        return {};
+    }
+}
+
+// ★ 核心新增：获取历史交锋 (H2H)
+async function fetchH2H(matchId) {
+    try {
+        const res = await fetchJSON(`https://api.football-data.org/v4/matches/${matchId}/head2head?limit=5`, { 'X-Auth-Token': FD_TOKEN });
+        return (res.matches || []).map(m => ({
+            date: m.utcDate,
+            home: toChinese(m.homeTeam.name) || m.homeTeam.name,
+            away: toChinese(m.awayTeam.name) || m.awayTeam.name,
+            score: `${m.score.fullTime.home}-${m.score.fullTime.away}`
+        }));
+    } catch (e) {
+        return [];
+    }
 }
 
 async function main() {
@@ -112,9 +124,32 @@ async function main() {
         console.warn(`   ⚠️ 积分榜失败: ${e.message}`);
     }
 
+    console.log('🏥 正在拉取 FPL 实时伤病数据...');
+    const injuriesData = await fetchFPLInjuries();
+
+    console.log('🔄 正在拉取最近 5 场历史交锋 (H2H)...');
+    const now = new Date();
+    let h2hCount = 0;
+    for (const f of fixtures) {
+        // 只给最近 20 场未开赛的比赛拉取，防止接口请求过多
+        if (!f.finished && new Date(f.kickoff) > now && h2hCount < 20) {
+            f.h2h = await fetchH2H(f.id);
+            // 注入伤病数据
+            f.homeInjuries = injuriesData[f.homeEn] || [];
+            f.awayInjuries = injuriesData[f.awayEn] || [];
+            h2hCount++;
+            await new Promise(r => setTimeout(r, 300)); // 延迟防封
+        } else {
+            f.h2h = [];
+            f.homeInjuries = [];
+            f.awayInjuries = [];
+        }
+    }
+    console.log(`   ✅ 已为 ${h2hCount} 场比赛注入伤病与交锋数据`);
+
     const finalData = { updatedAt: new Date().toISOString(), season: SEASON || 'current', fixtures, standings };
     fs.writeFileSync(DATA_FILE, JSON.stringify(finalData, null, 2), 'utf8');
-    console.log(`\n🎉 大功告成！数据已保存，所有球队已汉化。`);
+    console.log(`\n🎉 大功告成！数据已全部保存。`);
 }
 
 main().catch(e => console.error('❌ 报错了:', e));
