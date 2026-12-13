@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T19:49:22.561Z",
+  "updatedAt": "2026-12-13T03:26:38.930Z",
   "season": "current",
   "fixtures": [
     {
@@ -3498,6 +3498,18 @@
           "chance": 0
         },
         {
+          "name": "Elanga",
+          "status": "d",
+          "news": "Illness - 75% chance of playing",
+          "chance": 75
+        },
+        {
+          "name": "Willock",
+          "status": "d",
+          "news": "Illness - 75% chance of playing",
+          "chance": 75
+        },
+        {
           "name": "Woltemade",
           "status": "u",
           "news": "Has joined Juventus on loan for the rest of the season",
@@ -4636,8 +4648,8 @@
         {
           "name": "Emegha",
           "status": "d",
-          "news": "Thigh injury - 75% chance of playing",
-          "chance": 75
+          "news": "Hamstring injury - 50% chance of playing",
+          "chance": 50
         },
         {
           "name": "Anselmino",
