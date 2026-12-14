@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T20:31:06.611Z",
+  "updatedAt": "2026-12-14T09:15:24.820Z",
   "season": "current",
   "fixtures": [
     {
@@ -2604,10 +2604,10 @@
       "homeCrest": "https://crests.football-data.org/71.png",
       "awayCrest": "https://crests.football-data.org/351.png",
       "kickoff": "2026-12-13T14:00:00Z",
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null,
-      "status": "TIMED",
+      "finished": true,
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "status": "FINISHED",
       "h2h": [],
       "homeInjuries": [],
       "awayInjuries": []
@@ -2622,10 +2622,10 @@
       "homeCrest": "https://crests.football-data.org/397.png",
       "awayCrest": "https://crests.football-data.org/62.png",
       "kickoff": "2026-12-13T14:00:00Z",
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null,
-      "status": "TIMED",
+      "finished": true,
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "status": "FINISHED",
       "h2h": [],
       "homeInjuries": [],
       "awayInjuries": []
@@ -2640,10 +2640,10 @@
       "homeCrest": "https://crests.football-data.org/57.png",
       "awayCrest": "https://crests.football-data.org/1044.png",
       "kickoff": "2026-12-13T14:00:00Z",
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null,
-      "status": "TIMED",
+      "finished": true,
+      "homeGoals": 4,
+      "awayGoals": 1,
+      "status": "FINISHED",
       "h2h": [],
       "homeInjuries": [],
       "awayInjuries": []
@@ -2658,10 +2658,10 @@
       "homeCrest": "https://crests.football-data.org/1076.png",
       "awayCrest": "https://crests.football-data.org/58.png",
       "kickoff": "2026-12-13T16:30:00Z",
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null,
-      "status": "TIMED",
+      "finished": true,
+      "homeGoals": 0,
+      "awayGoals": 6,
+      "status": "FINISHED",
       "h2h": [],
       "homeInjuries": [],
       "awayInjuries": []
@@ -2676,10 +2676,10 @@
       "homeCrest": "https://crests.football-data.org/354.png",
       "awayCrest": "https://crests.football-data.org/66.png",
       "kickoff": "2026-12-13T19:00:00Z",
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null,
-      "status": "TIMED",
+      "finished": true,
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "status": "FINISHED",
       "h2h": [],
       "homeInjuries": [],
       "awayInjuries": []
@@ -3709,6 +3709,12 @@
           "status": "i",
           "news": "Knee injury - Unknown return date",
           "chance": 0
+        },
+        {
+          "name": "Mingueza",
+          "status": "d",
+          "news": "Unspecified injury - 75% chance of playing",
+          "chance": 75
         },
         {
           "name": "Sarr",
@@ -9299,9 +9305,9 @@
       "played": 15,
       "won": 2,
       "lost": 8,
-      "gf": 18,
+      "gf": 19,
       "ga": 32,
-      "gd": -14,
+      "gd": -13,
       "points": 11
     },
     {
@@ -9313,8 +9319,8 @@
       "won": 3,
       "lost": 10,
       "gf": 20,
-      "ga": 35,
-      "gd": -15,
+      "ga": 36,
+      "gd": -16,
       "points": 11
     }
   ]
