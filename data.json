@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T16:25:23.880Z",
+  "updatedAt": "2026-12-16T23:39:17.598Z",
   "season": "current",
   "fixtures": [
     {
@@ -3656,12 +3656,6 @@
           "chance": 0
         },
         {
-          "name": "Mingueza",
-          "status": "d",
-          "news": "Unspecified injury - 75% chance of playing",
-          "chance": 75
-        },
-        {
           "name": "Sarr",
           "status": "i",
           "news": "Groin injury - Expected back 13 Dec",
@@ -5296,12 +5290,6 @@
           "status": "i",
           "news": "Knee injury - Unknown return date",
           "chance": 0
-        },
-        {
-          "name": "Mingueza",
-          "status": "d",
-          "news": "Unspecified injury - 75% chance of playing",
-          "chance": 75
         },
         {
           "name": "Sarr",
