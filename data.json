@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T09:02:08.041Z",
+  "updatedAt": "2026-12-16T04:10:14.255Z",
   "season": "current",
   "fixtures": [
     {
@@ -2694,10 +2694,10 @@
       "homeCrest": "https://crests.football-data.org/322.png",
       "awayCrest": "https://crests.football-data.org/73.png",
       "kickoff": "2026-12-14T20:00:00Z",
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null,
-      "status": "TIMED",
+      "finished": true,
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "status": "FINISHED",
       "h2h": [],
       "homeInjuries": [],
       "awayInjuries": []
@@ -3229,7 +3229,7 @@
         {
           "name": "Leoni",
           "status": "i",
-          "news": "Knee injury - Unknown return date",
+          "news": "Knee injury - Expected back 30 Dec",
           "chance": 0
         },
         {
@@ -3248,6 +3248,12 @@
           "name": "C.Jones",
           "status": "u",
           "news": "Has joined Internazionale permanently",
+          "chance": 0
+        },
+        {
+          "name": "Endo",
+          "status": "i",
+          "news": "Muscular injury - Expected back 30 Jan",
           "chance": 0
         },
         {
@@ -3279,7 +3285,7 @@
         {
           "name": "Tosin",
           "status": "d",
-          "news": "Unspecified injury - 75% chance of playing",
+          "news": "Calf injury - 75% chance of playing",
           "chance": 75
         },
         {
@@ -4446,7 +4452,7 @@
         {
           "name": "Tosin",
           "status": "d",
-          "news": "Unspecified injury - 75% chance of playing",
+          "news": "Calf injury - 75% chance of playing",
           "chance": 75
         },
         {
@@ -4691,7 +4697,7 @@
         {
           "name": "Leoni",
           "status": "i",
-          "news": "Knee injury - Unknown return date",
+          "news": "Knee injury - Expected back 30 Dec",
           "chance": 0
         },
         {
@@ -4710,6 +4716,12 @@
           "name": "C.Jones",
           "status": "u",
           "news": "Has joined Internazionale permanently",
+          "chance": 0
+        },
+        {
+          "name": "Endo",
+          "status": "i",
+          "news": "Muscular injury - Expected back 30 Jan",
           "chance": 0
         },
         {
