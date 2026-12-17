@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:01:01.986Z",
+  "updatedAt": "2026-12-17T17:39:22.549Z",
   "season": "current",
   "fixtures": [
     {
@@ -2911,9 +2911,9 @@
         },
         {
           "name": "Smith Rowe",
-          "status": "i",
-          "news": "Hip injury - Expected back 26 Dec",
-          "chance": 0
+          "status": "d",
+          "news": "Hip injury - 75% chance of playing",
+          "chance": 75
         },
         {
           "name": "Bobb",
@@ -2941,9 +2941,9 @@
         },
         {
           "name": "Larsson",
-          "status": "i",
-          "news": "Muscular injury - Expected back 26 Dec",
-          "chance": 0
+          "status": "d",
+          "news": "Muscular injury - 75% chance of playing",
+          "chance": 75
         }
       ]
     },
@@ -3948,12 +3948,6 @@
           "chance": 0
         },
         {
-          "name": "Caicedo",
-          "status": "d",
-          "news": "Back injury - 75% chance of playing",
-          "chance": 75
-        },
-        {
           "name": "D.Essugo",
           "status": "u",
           "news": "Has joined RC Strasbourg on loan for the rest of the season",
@@ -3961,9 +3955,9 @@
         },
         {
           "name": "João Pedro",
-          "status": "i",
-          "news": "Thigh injury - Unknown return date",
-          "chance": 0
+          "status": "d",
+          "news": "Thigh injury - 75% chance of playing",
+          "chance": 75
         },
         {
           "name": "Marc Guiu",
@@ -3973,9 +3967,9 @@
         },
         {
           "name": "Emegha",
-          "status": "d",
-          "news": "Hamstring injury - 50% chance of playing",
-          "chance": 50
+          "status": "i",
+          "news": "Hamstring injury - Unknown return date",
+          "chance": 0
         },
         {
           "name": "Anselmino",
@@ -4286,9 +4280,9 @@
         },
         {
           "name": "Smith Rowe",
-          "status": "i",
-          "news": "Hip injury - Expected back 26 Dec",
-          "chance": 0
+          "status": "d",
+          "news": "Hip injury - 75% chance of playing",
+          "chance": 75
         },
         {
           "name": "Bobb",
@@ -4316,9 +4310,9 @@
         },
         {
           "name": "Larsson",
-          "status": "i",
-          "news": "Muscular injury - Expected back 26 Dec",
-          "chance": 0
+          "status": "d",
+          "news": "Muscular injury - 75% chance of playing",
+          "chance": 75
         }
       ],
       "awayInjuries": [
@@ -5012,12 +5006,6 @@
           "chance": 0
         },
         {
-          "name": "Caicedo",
-          "status": "d",
-          "news": "Back injury - 75% chance of playing",
-          "chance": 75
-        },
-        {
           "name": "D.Essugo",
           "status": "u",
           "news": "Has joined RC Strasbourg on loan for the rest of the season",
@@ -5025,9 +5013,9 @@
         },
         {
           "name": "João Pedro",
-          "status": "i",
-          "news": "Thigh injury - Unknown return date",
-          "chance": 0
+          "status": "d",
+          "news": "Thigh injury - 75% chance of playing",
+          "chance": 75
         },
         {
           "name": "Marc Guiu",
@@ -5037,9 +5025,9 @@
         },
         {
           "name": "Emegha",
-          "status": "d",
-          "news": "Hamstring injury - 50% chance of playing",
-          "chance": 50
+          "status": "i",
+          "news": "Hamstring injury - Unknown return date",
+          "chance": 0
         },
         {
           "name": "Anselmino",
