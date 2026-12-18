@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T08:59:01.584Z",
+  "updatedAt": "2026-12-18T15:32:17.814Z",
   "season": "current",
   "fixtures": [
     {
@@ -2752,7 +2752,7 @@
         {
           "name": "Collins",
           "status": "i",
-          "news": "Knee injury - Expected back 19 Dec",
+          "news": "Knee injury - Expected back 26 Dec",
           "chance": 0
         },
         {
@@ -2780,16 +2780,10 @@
           "chance": 0
         },
         {
-          "name": "Yarmoliuk",
-          "status": "d",
-          "news": "Concussion - 75% chance of playing",
-          "chance": 75
-        },
-        {
           "name": "Furo",
-          "status": "d",
-          "news": "Foot injury - 25% chance of playing",
-          "chance": 25
+          "status": "i",
+          "news": "Foot injury - Expected back 26 Dec",
+          "chance": 0
         },
         {
           "name": "Wilson",
@@ -2983,9 +2977,9 @@
         },
         {
           "name": "Kovačić",
-          "status": "d",
-          "news": "Unspecified injury - 75% chance of playing",
-          "chance": 75
+          "status": "i",
+          "news": "Unspecified injury - Unknown return date",
+          "chance": 0
         },
         {
           "name": "Echeverri",
@@ -3217,8 +3211,8 @@
         {
           "name": "Virgil",
           "status": "d",
-          "news": "Knee injury - 50% chance of playing",
-          "chance": 50
+          "news": "Knee injury - 25% chance of playing",
+          "chance": 25
         },
         {
           "name": "Bradley",
@@ -3277,28 +3271,16 @@
       ],
       "awayInjuries": [
         {
-          "name": "Van Hecke",
-          "status": "d",
-          "news": "Illness - 75% chance of playing",
-          "chance": 75
-        },
-        {
           "name": "Tosin",
-          "status": "d",
-          "news": "Calf injury - 75% chance of playing",
-          "chance": 75
+          "status": "i",
+          "news": "Calf injury - Unknown return date",
+          "chance": 0
         },
         {
           "name": "Sávio",
           "status": "i",
           "news": "Hamstring injury - Unknown return date",
           "chance": 0
-        },
-        {
-          "name": "Tonali",
-          "status": "d",
-          "news": "Unspecified injury - 75% chance of playing",
-          "chance": 75
         },
         {
           "name": "Vicario",
@@ -3370,6 +3352,12 @@
           "name": "Mudryk",
           "status": "i",
           "news": "Ankle injury - Unknown return date",
+          "chance": 0
+        },
+        {
+          "name": "Williams-Barnett",
+          "status": "i",
+          "news": "Fatigue - Expected back 26 Dec",
           "chance": 0
         }
       ]
@@ -3574,10 +3562,10 @@
           "chance": 0
         },
         {
-          "name": "Igor Jesus",
-          "status": "d",
-          "news": "Illness - 75% chance of playing",
-          "chance": 75
+          "name": "Wood",
+          "status": "i",
+          "news": "Hamstring injury - Expected back 5 Jan",
+          "chance": 0
         }
       ],
       "awayInjuries": [
@@ -3598,6 +3586,12 @@
           "status": "u",
           "news": "Has joined Malaga on loan for the rest of the season",
           "chance": 0
+        },
+        {
+          "name": "Hackney",
+          "status": "d",
+          "news": "Knock - 75% chance of playing",
+          "chance": 75
         },
         {
           "name": "Beto",
@@ -3640,8 +3634,8 @@
         {
           "name": "Mitchell",
           "status": "d",
-          "news": "Knee injury - 75% chance of playing",
-          "chance": 75
+          "news": "Knee injury - 25% chance of playing",
+          "chance": 25
         },
         {
           "name": "Sosa",
@@ -3658,7 +3652,7 @@
         {
           "name": "Sarr",
           "status": "i",
-          "news": "Groin injury - Expected back 13 Dec",
+          "news": "Groin injury - Unknown return date",
           "chance": 0
         },
         {
@@ -3695,6 +3689,18 @@
           "name": "Uche",
           "status": "u",
           "news": "has returned to Getafe CF",
+          "chance": 0
+        },
+        {
+          "name": "Ahanor",
+          "status": "i",
+          "news": "Hamstring injury - Expected back 6 Jan",
+          "chance": 0
+        },
+        {
+          "name": "Timber",
+          "status": "i",
+          "news": "Ankle injury - Expected back 2 Jan",
           "chance": 0
         }
       ]
@@ -3811,8 +3817,8 @@
         {
           "name": "Martinez",
           "status": "d",
-          "news": "Unspecified injury - 25% chance of playing",
-          "chance": 25
+          "news": "Unspecified injury - 50% chance of playing",
+          "chance": 50
         },
         {
           "name": "Yoro",
@@ -4211,6 +4217,12 @@
           "chance": 0
         },
         {
+          "name": "Hackney",
+          "status": "d",
+          "news": "Knock - 75% chance of playing",
+          "chance": 75
+        },
+        {
           "name": "Beto",
           "status": "u",
           "news": "Has joined Fiorentina permanently",
@@ -4432,28 +4444,16 @@
       ],
       "homeInjuries": [
         {
-          "name": "Van Hecke",
-          "status": "d",
-          "news": "Illness - 75% chance of playing",
-          "chance": 75
-        },
-        {
           "name": "Tosin",
-          "status": "d",
-          "news": "Calf injury - 75% chance of playing",
-          "chance": 75
+          "status": "i",
+          "news": "Calf injury - Unknown return date",
+          "chance": 0
         },
         {
           "name": "Sávio",
           "status": "i",
           "news": "Hamstring injury - Unknown return date",
           "chance": 0
-        },
-        {
-          "name": "Tonali",
-          "status": "d",
-          "news": "Unspecified injury - 75% chance of playing",
-          "chance": 75
         },
         {
           "name": "Vicario",
@@ -4526,6 +4526,12 @@
           "status": "i",
           "news": "Ankle injury - Unknown return date",
           "chance": 0
+        },
+        {
+          "name": "Williams-Barnett",
+          "status": "i",
+          "news": "Fatigue - Expected back 26 Dec",
+          "chance": 0
         }
       ],
       "awayInjuries": [
@@ -4594,7 +4600,7 @@
         {
           "name": "Collins",
           "status": "i",
-          "news": "Knee injury - Expected back 19 Dec",
+          "news": "Knee injury - Expected back 26 Dec",
           "chance": 0
         },
         {
@@ -4622,16 +4628,10 @@
           "chance": 0
         },
         {
-          "name": "Yarmoliuk",
-          "status": "d",
-          "news": "Concussion - 75% chance of playing",
-          "chance": 75
-        },
-        {
           "name": "Furo",
-          "status": "d",
-          "news": "Foot injury - 25% chance of playing",
-          "chance": 25
+          "status": "i",
+          "news": "Foot injury - Expected back 26 Dec",
+          "chance": 0
         },
         {
           "name": "Wilson",
@@ -4673,8 +4673,8 @@
         {
           "name": "Virgil",
           "status": "d",
-          "news": "Knee injury - 50% chance of playing",
-          "chance": 50
+          "news": "Knee injury - 25% chance of playing",
+          "chance": 25
         },
         {
           "name": "Bradley",
@@ -4849,9 +4849,9 @@
         },
         {
           "name": "Kovačić",
-          "status": "d",
-          "news": "Unspecified injury - 75% chance of playing",
-          "chance": 75
+          "status": "i",
+          "news": "Unspecified injury - Unknown return date",
+          "chance": 0
         },
         {
           "name": "Echeverri",
@@ -5105,8 +5105,8 @@
         {
           "name": "Martinez",
           "status": "d",
-          "news": "Unspecified injury - 25% chance of playing",
-          "chance": 25
+          "news": "Unspecified injury - 50% chance of playing",
+          "chance": 50
         },
         {
           "name": "Yoro",
@@ -5207,10 +5207,10 @@
           "chance": 0
         },
         {
-          "name": "Igor Jesus",
-          "status": "d",
-          "news": "Illness - 75% chance of playing",
-          "chance": 75
+          "name": "Wood",
+          "status": "i",
+          "news": "Hamstring injury - Expected back 5 Jan",
+          "chance": 0
         }
       ]
     },
@@ -5264,8 +5264,8 @@
         {
           "name": "Mitchell",
           "status": "d",
-          "news": "Knee injury - 75% chance of playing",
-          "chance": 75
+          "news": "Knee injury - 25% chance of playing",
+          "chance": 25
         },
         {
           "name": "Sosa",
@@ -5282,7 +5282,7 @@
         {
           "name": "Sarr",
           "status": "i",
-          "news": "Groin injury - Expected back 13 Dec",
+          "news": "Groin injury - Unknown return date",
           "chance": 0
         },
         {
@@ -5319,6 +5319,18 @@
           "name": "Uche",
           "status": "u",
           "news": "has returned to Getafe CF",
+          "chance": 0
+        },
+        {
+          "name": "Ahanor",
+          "status": "i",
+          "news": "Hamstring injury - Expected back 6 Jan",
+          "chance": 0
+        },
+        {
+          "name": "Timber",
+          "status": "i",
+          "news": "Ankle injury - Expected back 2 Jan",
           "chance": 0
         }
       ],
