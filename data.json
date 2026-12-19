@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T08:46:18.566Z",
+  "updatedAt": "2026-12-19T14:48:15.067Z",
   "season": "current",
   "fixtures": [
     {
@@ -2712,130 +2712,13 @@
       "homeCrest": "https://crests.football-data.org/402.png",
       "awayCrest": "https://crests.football-data.org/67.png",
       "kickoff": "2026-12-19T12:30:00Z",
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null,
-      "status": "TIMED",
-      "h2h": [
-        {
-          "date": "2026-02-07T17:30:00Z",
-          "home": "纽卡斯尔联",
-          "away": "布伦特福德",
-          "score": "2-3"
-        },
-        {
-          "date": "2025-11-09T14:00:00Z",
-          "home": "布伦特福德",
-          "away": "纽卡斯尔联",
-          "score": "3-1"
-        },
-        {
-          "date": "2025-04-02T18:45:00Z",
-          "home": "纽卡斯尔联",
-          "away": "布伦特福德",
-          "score": "2-1"
-        },
-        {
-          "date": "2024-12-07T15:00:00Z",
-          "home": "布伦特福德",
-          "away": "纽卡斯尔联",
-          "score": "4-2"
-        },
-        {
-          "date": "2024-05-19T15:00:00Z",
-          "home": "布伦特福德",
-          "away": "纽卡斯尔联",
-          "score": "2-4"
-        }
-      ],
-      "homeInjuries": [
-        {
-          "name": "Collins",
-          "status": "i",
-          "news": "Knee injury - Expected back 26 Dec",
-          "chance": 0
-        },
-        {
-          "name": "Henry",
-          "status": "i",
-          "news": "Hip injury - Unknown return date",
-          "chance": 0
-        },
-        {
-          "name": "Hickey",
-          "status": "i",
-          "news": "Hamstring injury - Expected back 19 Dec",
-          "chance": 0
-        },
-        {
-          "name": "Schuster",
-          "status": "i",
-          "news": "Knock - Unknown return date",
-          "chance": 0
-        },
-        {
-          "name": "Furo",
-          "status": "i",
-          "news": "Foot injury - Expected back 26 Dec",
-          "chance": 0
-        },
-        {
-          "name": "Wilson",
-          "status": "i",
-          "news": "Ankle injury - Expected back 19 Dec",
-          "chance": 0
-        }
-      ],
-      "awayInjuries": [
-        {
-          "name": "Jaouen",
-          "status": "i",
-          "news": "Hamstring injury - Unknown return date",
-          "chance": 0
-        },
-        {
-          "name": "Livramento",
-          "status": "i",
-          "news": "Hamstring injury - Unknown return date",
-          "chance": 0
-        },
-        {
-          "name": "A.Murphy",
-          "status": "u",
-          "news": "Has joined FC Kaiserslautern on loan for the rest of the season",
-          "chance": 0
-        },
-        {
-          "name": "Elanga",
-          "status": "d",
-          "news": "Illness - 75% chance of playing",
-          "chance": 75
-        },
-        {
-          "name": "Willock",
-          "status": "d",
-          "news": "Illness - 75% chance of playing",
-          "chance": 75
-        },
-        {
-          "name": "Woltemade",
-          "status": "u",
-          "news": "Has joined Juventus on loan for the rest of the season",
-          "chance": 0
-        },
-        {
-          "name": "Neave",
-          "status": "u",
-          "news": "Has joined Wolves on loan for the rest of the season",
-          "chance": 0
-        },
-        {
-          "name": "Shahar",
-          "status": "u",
-          "news": "has joined Arouca on loan for the rest of the seaon.",
-          "chance": 0
-        }
-      ]
+      "finished": true,
+      "homeGoals": 1,
+      "awayGoals": 4,
+      "status": "FINISHED",
+      "h2h": [],
+      "homeInjuries": [],
+      "awayInjuries": []
     },
     {
       "id": 560692,
@@ -4610,6 +4493,12 @@
       "homeInjuries": [],
       "awayInjuries": [
         {
+          "name": "Kelleher",
+          "status": "s",
+          "news": "Suspended until 30 Dec",
+          "chance": 0
+        },
+        {
           "name": "Collins",
           "status": "i",
           "news": "Knee injury - Expected back 26 Dec",
@@ -4624,13 +4513,13 @@
         {
           "name": "Hickey",
           "status": "i",
-          "news": "Hamstring injury - Expected back 19 Dec",
+          "news": "Hamstring injury - Unknown return date",
           "chance": 0
         },
         {
           "name": "Schuster",
           "status": "i",
-          "news": "Knock - Unknown return date",
+          "news": "Ankle injury - Unknown return date",
           "chance": 0
         },
         {
@@ -4642,7 +4531,7 @@
         {
           "name": "Wilson",
           "status": "i",
-          "news": "Ankle injury - Expected back 19 Dec",
+          "news": "Hamstring injury - Unknown return date",
           "chance": 0
         }
       ]
@@ -4792,6 +4681,12 @@
           "chance": 0
         },
         {
+          "name": "Burn",
+          "status": "d",
+          "news": "Ankle injury - 75% chance of playing",
+          "chance": 75
+        },
+        {
           "name": "Livramento",
           "status": "i",
           "news": "Hamstring injury - Unknown return date",
@@ -4802,18 +4697,6 @@
           "status": "u",
           "news": "Has joined FC Kaiserslautern on loan for the rest of the season",
           "chance": 0
-        },
-        {
-          "name": "Elanga",
-          "status": "d",
-          "news": "Illness - 75% chance of playing",
-          "chance": 75
-        },
-        {
-          "name": "Willock",
-          "status": "d",
-          "news": "Illness - 75% chance of playing",
-          "chance": 75
         },
         {
           "name": "Woltemade",
@@ -5405,7 +5288,38 @@
       "homeGoals": null,
       "awayGoals": null,
       "status": "TIMED",
-      "h2h": [],
+      "h2h": [
+        {
+          "date": "2025-01-04T15:00:00Z",
+          "home": "赫尔城",
+          "away": "利兹联",
+          "score": "3-3"
+        },
+        {
+          "date": "2024-08-31T14:00:00Z",
+          "home": "利兹联",
+          "away": "赫尔城",
+          "score": "2-0"
+        },
+        {
+          "date": "2024-04-01T19:00:00Z",
+          "home": "利兹联",
+          "away": "赫尔城",
+          "score": "3-1"
+        },
+        {
+          "date": "2023-09-20T18:45:00Z",
+          "home": "赫尔城",
+          "away": "利兹联",
+          "score": "0-0"
+        },
+        {
+          "date": "2020-02-29T12:30:00Z",
+          "home": "赫尔城",
+          "away": "利兹联",
+          "score": "0-4"
+        }
+      ],
       "homeInjuries": [],
       "awayInjuries": []
     },
@@ -9230,16 +9144,29 @@
       "team": "布伦特福德",
       "teamEn": "Brentford FC",
       "crest": "https://crests.football-data.org/402.png",
-      "played": 15,
+      "played": 16,
       "won": 6,
-      "lost": 2,
-      "gf": 28,
-      "ga": 13,
-      "gd": 15,
+      "lost": 3,
+      "gf": 29,
+      "ga": 17,
+      "gd": 12,
       "points": 25
     },
     {
       "position": 6,
+      "team": "纽卡斯尔联",
+      "teamEn": "Newcastle United FC",
+      "crest": "https://crests.football-data.org/67.png",
+      "played": 16,
+      "won": 7,
+      "lost": 5,
+      "gf": 25,
+      "ga": 21,
+      "gd": 4,
+      "points": 25
+    },
+    {
+      "position": 7,
       "team": "赫尔城",
       "teamEn": "Hull City AFC",
       "crest": "https://crests.football-data.org/322.png",
@@ -9252,7 +9179,7 @@
       "points": 24
     },
     {
-      "position": 7,
+      "position": 8,
       "team": "利兹联",
       "teamEn": "Leeds United FC",
       "crest": "https://crests.football-data.org/341.png",
@@ -9265,7 +9192,7 @@
       "points": 24
     },
     {
-      "position": 8,
+      "position": 9,
       "team": "切尔西",
       "teamEn": "Chelsea FC",
       "crest": "https://crests.football-data.org/61.png",
@@ -9278,7 +9205,7 @@
       "points": 23
     },
     {
-      "position": 9,
+      "position": 10,
       "team": "阿斯顿维拉",
       "teamEn": "Aston Villa FC",
       "crest": "https://crests.football-data.org/58.png",
@@ -9288,19 +9215,6 @@
       "gf": 27,
       "ga": 23,
       "gd": 4,
-      "points": 22
-    },
-    {
-      "position": 10,
-      "team": "纽卡斯尔联",
-      "teamEn": "Newcastle United FC",
-      "crest": "https://crests.football-data.org/67.png",
-      "played": 15,
-      "won": 6,
-      "lost": 5,
-      "gf": 21,
-      "ga": 20,
-      "gd": 1,
       "points": 22
     },
     {
