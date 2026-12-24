@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T09:36:10.965Z",
+  "updatedAt": "2026-12-24T18:00:55.026Z",
   "season": "current",
   "fixtures": [
     {
@@ -3126,12 +3126,6 @@
           "chance": 0
         },
         {
-          "name": "Smith Rowe",
-          "status": "d",
-          "news": "Hip injury - 75% chance of playing",
-          "chance": 75
-        },
-        {
           "name": "Bobb",
           "status": "i",
           "news": "Groin injury - Expected back 16 Jan",
@@ -3160,12 +3154,6 @@
           "status": "u",
           "news": "has joined  Real Salt Lake on loan for the rest of the seaon.",
           "chance": 0
-        },
-        {
-          "name": "Larsson",
-          "status": "d",
-          "news": "Muscular injury - 75% chance of playing",
-          "chance": 75
         }
       ],
       "awayInjuries": [
@@ -4683,12 +4671,6 @@
           "chance": 0
         },
         {
-          "name": "Smith Rowe",
-          "status": "d",
-          "news": "Hip injury - 75% chance of playing",
-          "chance": 75
-        },
-        {
           "name": "Bobb",
           "status": "i",
           "news": "Groin injury - Expected back 16 Jan",
@@ -4717,12 +4699,6 @@
           "status": "u",
           "news": "has joined  Real Salt Lake on loan for the rest of the seaon.",
           "chance": 0
-        },
-        {
-          "name": "Larsson",
-          "status": "d",
-          "news": "Muscular injury - 75% chance of playing",
-          "chance": 75
         }
       ],
       "awayInjuries": [
