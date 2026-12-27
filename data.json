@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:10:56.685Z",
+  "updatedAt": "2026-12-27T03:02:42.405Z",
   "season": "current",
   "fixtures": [
     {
@@ -3000,10 +3000,10 @@
       "homeCrest": "https://crests.football-data.org/67.png",
       "awayCrest": "https://crests.football-data.org/65.png",
       "kickoff": "2026-12-26T20:00:00Z",
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null,
-      "status": "IN_PLAY",
+      "finished": true,
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "status": "FINISHED",
       "h2h": [],
       "homeInjuries": [],
       "awayInjuries": []
@@ -3842,6 +3842,12 @@
           "chance": 0
         },
         {
+          "name": "Grealish",
+          "status": "n",
+          "news": "Ineligible to face parent club - Expected back 1 Jan",
+          "chance": 0
+        },
+        {
           "name": "Beto",
           "status": "u",
           "news": "Has joined Fiorentina permanently",
@@ -4232,12 +4238,6 @@
           "name": "Woltemade",
           "status": "u",
           "news": "Has joined Juventus on loan for the rest of the season",
-          "chance": 0
-        },
-        {
-          "name": "Wissa",
-          "status": "s",
-          "news": "Suspended until 30 Dec",
           "chance": 0
         },
         {
@@ -4960,6 +4960,12 @@
           "name": "Aznou",
           "status": "u",
           "news": "Has joined Malaga on loan for the rest of the season",
+          "chance": 0
+        },
+        {
+          "name": "Grealish",
+          "status": "n",
+          "news": "Ineligible to face parent club - Expected back 1 Jan",
           "chance": 0
         },
         {
