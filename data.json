@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T03:02:42.405Z",
+  "updatedAt": "2026-12-27T12:15:43.197Z",
   "season": "current",
   "fixtures": [
     {
@@ -3240,8 +3240,8 @@
         {
           "name": "De Ligt",
           "status": "d",
-          "news": "Unspecified injury - 75% chance of playing",
-          "chance": 75
+          "news": "Unspecified injury - 25% chance of playing",
+          "chance": 25
         },
         {
           "name": "Martinez",
@@ -4223,6 +4223,12 @@
           "chance": 0
         },
         {
+          "name": "Thiaw",
+          "status": "d",
+          "news": "Head injury - 75% chance of playing",
+          "chance": 75
+        },
+        {
           "name": "Livramento",
           "status": "i",
           "news": "Hamstring injury - Unknown return date",
@@ -4354,8 +4360,8 @@
         {
           "name": "De Ligt",
           "status": "d",
-          "news": "Unspecified injury - 75% chance of playing",
-          "chance": 75
+          "news": "Unspecified injury - 25% chance of playing",
+          "chance": 25
         },
         {
           "name": "Martinez",
@@ -5106,8 +5112,8 @@
         {
           "name": "De Ligt",
           "status": "d",
-          "news": "Unspecified injury - 75% chance of playing",
-          "chance": 75
+          "news": "Unspecified injury - 25% chance of playing",
+          "chance": 25
         },
         {
           "name": "Martinez",
