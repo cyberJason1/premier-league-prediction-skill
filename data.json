@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:17:52.971Z",
+  "updatedAt": "2026-12-28T00:23:55.935Z",
   "season": "current",
   "fixtures": [
     {
@@ -3054,10 +3054,10 @@
       "homeCrest": "https://crests.football-data.org/354.png",
       "awayCrest": "https://crests.football-data.org/57.png",
       "kickoff": "2026-12-27T19:00:00Z",
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null,
-      "status": "IN_PLAY",
+      "finished": true,
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "status": "FINISHED",
       "h2h": [],
       "homeInjuries": [],
       "awayInjuries": []
@@ -3888,6 +3888,12 @@
           "chance": 0
         },
         {
+          "name": "Dorgu",
+          "status": "d",
+          "news": "Knock - 75% chance of playing",
+          "chance": 75
+        },
+        {
           "name": "De Ligt",
           "status": "d",
           "news": "Unspecified injury - 25% chance of playing",
@@ -4626,6 +4632,12 @@
           "status": "u",
           "news": "Has joined Celta Vigo on loan for the rest of the season",
           "chance": 0
+        },
+        {
+          "name": "Dorgu",
+          "status": "d",
+          "news": "Knock - 75% chance of playing",
+          "chance": 75
         },
         {
           "name": "De Ligt",
@@ -9213,8 +9225,8 @@
       "played": 17,
       "won": 11,
       "lost": 1,
-      "gf": 28,
-      "ga": 14,
+      "gf": 29,
+      "ga": 15,
       "gd": 14,
       "points": 38
     },
@@ -9447,8 +9459,8 @@
       "played": 17,
       "won": 3,
       "lost": 10,
-      "gf": 22,
-      "ga": 38,
+      "gf": 23,
+      "ga": 39,
       "gd": -16,
       "points": 13
     },
