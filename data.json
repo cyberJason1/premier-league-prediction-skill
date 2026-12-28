@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T00:23:55.935Z",
+  "updatedAt": "2026-12-28T21:46:52.902Z",
   "season": "current",
   "fixtures": [
     {
@@ -3177,6 +3177,12 @@
           "chance": 0
         },
         {
+          "name": "Dubravka",
+          "status": "i",
+          "news": "Unspecified injury - Expected back 3 Jan",
+          "chance": 0
+        },
+        {
           "name": "Romero",
           "status": "u",
           "news": "Has joined Atletico Madrid permanently",
@@ -3529,7 +3535,7 @@
         {
           "name": "Saka",
           "status": "i",
-          "news": "Thigh injury - Expected back 30 Dec",
+          "news": "Thigh injury - Expected back 2 Jan",
           "chance": 0
         },
         {
@@ -3797,10 +3803,22 @@
       ],
       "awayInjuries": [
         {
+          "name": "Muñoz",
+          "status": "d",
+          "news": "Knee injury - 75% chance of playing",
+          "chance": 75
+        },
+        {
           "name": "Morato",
           "status": "u",
           "news": "Has joined West Ham on loan for the rest of the season",
           "chance": 0
+        },
+        {
+          "name": "Jair Cunha",
+          "status": "d",
+          "news": "Knee injury - 75% chance of playing",
+          "chance": 75
         },
         {
           "name": "Savona",
@@ -3833,16 +3851,16 @@
           "chance": 0
         },
         {
-          "name": "Dominguez",
-          "status": "d",
-          "news": "Muscular injury - 75% chance of playing",
-          "chance": 75
-        },
-        {
           "name": "Wood",
           "status": "i",
           "news": "Hamstring injury - Expected back 5 Jan",
           "chance": 0
+        },
+        {
+          "name": "Schlager",
+          "status": "d",
+          "news": "Knee injury - 75% chance of playing",
+          "chance": 75
         }
       ]
     },
@@ -4898,7 +4916,7 @@
         {
           "name": "Saka",
           "status": "i",
-          "news": "Thigh injury - Expected back 30 Dec",
+          "news": "Thigh injury - Expected back 2 Jan",
           "chance": 0
         },
         {
@@ -5207,10 +5225,22 @@
       ],
       "homeInjuries": [
         {
+          "name": "Muñoz",
+          "status": "d",
+          "news": "Knee injury - 75% chance of playing",
+          "chance": 75
+        },
+        {
           "name": "Morato",
           "status": "u",
           "news": "Has joined West Ham on loan for the rest of the season",
           "chance": 0
+        },
+        {
+          "name": "Jair Cunha",
+          "status": "d",
+          "news": "Knee injury - 75% chance of playing",
+          "chance": 75
         },
         {
           "name": "Savona",
@@ -5243,16 +5273,16 @@
           "chance": 0
         },
         {
-          "name": "Dominguez",
-          "status": "d",
-          "news": "Muscular injury - 75% chance of playing",
-          "chance": 75
-        },
-        {
           "name": "Wood",
           "status": "i",
           "news": "Hamstring injury - Expected back 5 Jan",
           "chance": 0
+        },
+        {
+          "name": "Schlager",
+          "status": "d",
+          "news": "Knee injury - 75% chance of playing",
+          "chance": 75
         }
       ],
       "awayInjuries": [
@@ -5725,6 +5755,12 @@
           "name": "Vicario",
           "status": "u",
           "news": "Has joined Juventus on loan for the rest of the season",
+          "chance": 0
+        },
+        {
+          "name": "Dubravka",
+          "status": "i",
+          "news": "Unspecified injury - Expected back 3 Jan",
           "chance": 0
         },
         {
