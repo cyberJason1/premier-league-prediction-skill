@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T05:06:12.727Z",
+  "updatedAt": "2026-12-29T14:06:54.390Z",
   "season": "current",
   "fixtures": [
     {
@@ -3179,7 +3179,7 @@
         {
           "name": "Dubravka",
           "status": "i",
-          "news": "Unspecified injury - Expected back 3 Jan",
+          "news": "Knee injury - Expected back 3 Jan",
           "chance": 0
         },
         {
@@ -4269,8 +4269,8 @@
         {
           "name": "Virgil",
           "status": "d",
-          "news": "Knee injury - 25% chance of playing",
-          "chance": 25
+          "news": "Knee injury - 50% chance of playing",
+          "chance": 50
         },
         {
           "name": "Kerkez",
@@ -4410,6 +4410,12 @@
           "name": "M.Sarr",
           "status": "u",
           "news": "Has joined Real Sociedad on loan for the rest of the season",
+          "chance": 0
+        },
+        {
+          "name": "Palestra",
+          "status": "i",
+          "news": "Unspecified injury - Unknown return date",
           "chance": 0
         },
         {
@@ -5032,8 +5038,8 @@
         {
           "name": "Virgil",
           "status": "d",
-          "news": "Knee injury - 25% chance of playing",
-          "chance": 25
+          "news": "Knee injury - 50% chance of playing",
+          "chance": 50
         },
         {
           "name": "Kerkez",
@@ -5567,6 +5573,12 @@
           "chance": 0
         },
         {
+          "name": "Palestra",
+          "status": "i",
+          "news": "Unspecified injury - Unknown return date",
+          "chance": 0
+        },
+        {
           "name": "D.Essugo",
           "status": "u",
           "news": "Has joined RC Strasbourg on loan for the rest of the season",
@@ -5760,7 +5772,7 @@
         {
           "name": "Dubravka",
           "status": "i",
-          "news": "Unspecified injury - Expected back 3 Jan",
+          "news": "Knee injury - Expected back 3 Jan",
           "chance": 0
         },
         {
