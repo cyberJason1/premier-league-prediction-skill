@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T21:40:59.320Z",
+  "updatedAt": "2026-12-30T03:55:52.680Z",
   "season": "current",
   "fixtures": [
     {
@@ -3108,10 +3108,10 @@
       "homeCrest": "https://crests.football-data.org/62.png",
       "awayCrest": "https://crests.football-data.org/65.png",
       "kickoff": "2026-12-29T20:15:00Z",
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null,
-      "status": "IN_PLAY",
+      "finished": true,
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "status": "FINISHED",
       "h2h": [],
       "homeInjuries": [],
       "awayInjuries": []
@@ -4204,12 +4204,6 @@
           "chance": 0
         },
         {
-          "name": "Grealish",
-          "status": "n",
-          "news": "Ineligible to face parent club - Expected back 1 Jan",
-          "chance": 0
-        },
-        {
           "name": "Beto",
           "status": "u",
           "news": "Has joined Fiorentina permanently",
@@ -4264,6 +4258,12 @@
         }
       ],
       "homeInjuries": [
+        {
+          "name": "Boscagli",
+          "status": "d",
+          "news": "Unspecified injury - 75% chance of playing",
+          "chance": 75
+        },
         {
           "name": "Dunk",
           "status": "i",
@@ -5463,6 +5463,12 @@
           "chance": 0
         },
         {
+          "name": "Marmoush",
+          "status": "n",
+          "news": "Ineligible to face parent club - Expected back 6 Jan",
+          "chance": 0
+        },
+        {
           "name": "Sávio",
           "status": "i",
           "news": "Hamstring injury - Unknown return date",
@@ -5742,6 +5748,12 @@
         }
       ],
       "homeInjuries": [
+        {
+          "name": "Boscagli",
+          "status": "d",
+          "news": "Unspecified injury - 75% chance of playing",
+          "chance": 75
+        },
         {
           "name": "Dunk",
           "status": "i",
