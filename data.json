@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T20:59:17.025Z",
+  "updatedAt": "2026-12-31T01:29:10.830Z",
   "season": "current",
   "fixtures": [
     {
@@ -3126,10 +3126,10 @@
       "homeCrest": "https://crests.football-data.org/63.png",
       "awayCrest": "https://crests.football-data.org/57.png",
       "kickoff": "2026-12-30T19:30:00Z",
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null,
-      "status": "IN_PLAY",
+      "finished": true,
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "status": "FINISHED",
       "h2h": [],
       "homeInjuries": [],
       "awayInjuries": []
@@ -3144,10 +3144,10 @@
       "homeCrest": "https://crests.football-data.org/1076.png",
       "awayCrest": "https://crests.football-data.org/402.png",
       "kickoff": "2026-12-30T19:30:00Z",
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null,
-      "status": "IN_PLAY",
+      "finished": true,
+      "homeGoals": 1,
+      "awayGoals": 3,
+      "status": "FINISHED",
       "h2h": [],
       "homeInjuries": [],
       "awayInjuries": []
@@ -3162,10 +3162,10 @@
       "homeCrest": "https://crests.football-data.org/67.png",
       "awayCrest": "https://crests.football-data.org/351.png",
       "kickoff": "2026-12-30T19:30:00Z",
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null,
-      "status": "IN_PLAY",
+      "finished": true,
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "status": "FINISHED",
       "h2h": [],
       "homeInjuries": [],
       "awayInjuries": []
@@ -3180,10 +3180,10 @@
       "homeCrest": "https://crests.football-data.org/66.png",
       "awayCrest": "https://crests.football-data.org/71.png",
       "kickoff": "2026-12-30T19:30:00Z",
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null,
-      "status": "IN_PLAY",
+      "finished": true,
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "status": "FINISHED",
       "h2h": [],
       "homeInjuries": [],
       "awayInjuries": []
@@ -3198,10 +3198,10 @@
       "homeCrest": "https://crests.football-data.org/354.png",
       "awayCrest": "https://crests.football-data.org/1044.png",
       "kickoff": "2026-12-30T19:30:00Z",
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null,
-      "status": "IN_PLAY",
+      "finished": true,
+      "homeGoals": 0,
+      "awayGoals": 2,
+      "status": "FINISHED",
       "h2h": [],
       "homeInjuries": [],
       "awayInjuries": []
@@ -3216,10 +3216,10 @@
       "homeCrest": "https://crests.football-data.org/58.png",
       "awayCrest": "https://crests.football-data.org/64.png",
       "kickoff": "2026-12-30T20:15:00Z",
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null,
-      "status": "IN_PLAY",
+      "finished": true,
+      "homeGoals": 2,
+      "awayGoals": 5,
+      "status": "FINISHED",
       "h2h": [],
       "homeInjuries": [],
       "awayInjuries": []
@@ -3234,10 +3234,10 @@
       "homeCrest": "https://crests.football-data.org/349.png",
       "awayCrest": "https://crests.football-data.org/61.png",
       "kickoff": "2026-12-30T20:15:00Z",
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null,
-      "status": "IN_PLAY",
+      "finished": true,
+      "homeGoals": 0,
+      "awayGoals": 4,
+      "status": "FINISHED",
       "h2h": [],
       "homeInjuries": [],
       "awayInjuries": []
@@ -3435,6 +3435,12 @@
           "name": "Baleba",
           "status": "i",
           "news": "Hamstring injury - Expected back 1 Feb",
+          "chance": 0
+        },
+        {
+          "name": "Andrey Santos",
+          "status": "s",
+          "news": "Suspended until 7 Jan",
           "chance": 0
         },
         {
@@ -3834,12 +3840,6 @@
           "chance": 50
         },
         {
-          "name": "Kerkez",
-          "status": "s",
-          "news": "Suspended until 2 Jan",
-          "chance": 0
-        },
-        {
           "name": "Bradley",
           "status": "i",
           "news": "Knee injury - Unknown return date",
@@ -3898,9 +3898,21 @@
           "status": "u",
           "news": "Has joined Valencia on loan for the rest of the season",
           "chance": 0
+        },
+        {
+          "name": "Barcola",
+          "status": "d",
+          "news": "Leg injury - 75% chance of playing",
+          "chance": 75
         }
       ],
       "awayInjuries": [
+        {
+          "name": "Onyeka",
+          "status": "s",
+          "news": "Suspended until 6 Jan",
+          "chance": 0
+        },
         {
           "name": "Dovin",
           "status": "u",
@@ -3965,12 +3977,6 @@
           "name": "Awoniyi",
           "status": "i",
           "news": "Ankle injury - Unknown return date",
-          "chance": 0
-        },
-        {
-          "name": "Yirenkyi",
-          "status": "s",
-          "news": "Suspended until 2 Jan",
           "chance": 0
         }
       ]
@@ -4069,6 +4075,12 @@
           "status": "u",
           "news": "Has joined Lille on loan for the rest of the season",
           "chance": 0
+        },
+        {
+          "name": "Diomande",
+          "status": "d",
+          "news": "Illness - 75% chance of playing",
+          "chance": 75
         }
       ],
       "awayInjuries": [
@@ -4170,12 +4182,6 @@
           "chance": 75
         },
         {
-          "name": "Truffert",
-          "status": "s",
-          "news": "Suspended until 2 Jan",
-          "chance": 0
-        },
-        {
           "name": "Christie",
           "status": "s",
           "news": "Suspended until 5 Jan",
@@ -4205,6 +4211,12 @@
           "name": "Digne",
           "status": "u",
           "news": "Has joined Paris Saint-Germain permanently",
+          "chance": 0
+        },
+        {
+          "name": "Mings",
+          "status": "s",
+          "news": "Suspended until 16 Jan",
           "chance": 0
         },
         {
@@ -4241,12 +4253,6 @@
           "name": "Iling Jr",
           "status": "u",
           "news": "Has joined Bolton Wanderers on loan for the rest of the season",
-          "chance": 0
-        },
-        {
-          "name": "Gomes",
-          "status": "s",
-          "news": "Suspended until 2 Jan",
           "chance": 0
         },
         {
@@ -4316,6 +4322,12 @@
         }
       ],
       "homeInjuries": [
+        {
+          "name": "Welbeck",
+          "status": "d",
+          "news": "Unspecified injury - 75% chance of playing",
+          "chance": 75
+        },
         {
           "name": "Sánchez",
           "status": "u",
@@ -4394,6 +4406,12 @@
           "name": "Jaouen",
           "status": "i",
           "news": "Hamstring injury - Unknown return date",
+          "chance": 0
+        },
+        {
+          "name": "Burn",
+          "status": "s",
+          "news": "Suspended until 16 Jan",
           "chance": 0
         },
         {
@@ -4892,12 +4910,6 @@
           "chance": 75
         },
         {
-          "name": "Truffert",
-          "status": "s",
-          "news": "Suspended until 2 Jan",
-          "chance": 0
-        },
-        {
           "name": "Christie",
           "status": "s",
           "news": "Suspended until 5 Jan",
@@ -5005,6 +5017,12 @@
           "status": "u",
           "news": "Has joined Lille on loan for the rest of the season",
           "chance": 0
+        },
+        {
+          "name": "Diomande",
+          "status": "d",
+          "news": "Illness - 75% chance of playing",
+          "chance": 75
         }
       ],
       "awayInjuries": []
@@ -5089,6 +5107,12 @@
           "chance": 0
         },
         {
+          "name": "Mings",
+          "status": "s",
+          "news": "Suspended until 16 Jan",
+          "chance": 0
+        },
+        {
           "name": "Lindelöf",
           "status": "d",
           "news": "Hamstring injury - 50% chance of playing",
@@ -5122,12 +5146,6 @@
           "name": "Iling Jr",
           "status": "u",
           "news": "Has joined Bolton Wanderers on loan for the rest of the season",
-          "chance": 0
-        },
-        {
-          "name": "Gomes",
-          "status": "s",
-          "news": "Suspended until 2 Jan",
           "chance": 0
         },
         {
@@ -5205,12 +5223,6 @@
           "chance": 50
         },
         {
-          "name": "Kerkez",
-          "status": "s",
-          "news": "Suspended until 2 Jan",
-          "chance": 0
-        },
-        {
           "name": "Bradley",
           "status": "i",
           "news": "Knee injury - Unknown return date",
@@ -5269,6 +5281,12 @@
           "status": "u",
           "news": "Has joined Valencia on loan for the rest of the season",
           "chance": 0
+        },
+        {
+          "name": "Barcola",
+          "status": "d",
+          "news": "Leg injury - 75% chance of playing",
+          "chance": 75
         }
       ]
     },
@@ -5613,6 +5631,12 @@
       ],
       "awayInjuries": [
         {
+          "name": "Welbeck",
+          "status": "d",
+          "news": "Unspecified injury - 75% chance of playing",
+          "chance": 75
+        },
+        {
           "name": "Sánchez",
           "status": "u",
           "news": "Has joined Como on loan for the rest of the season",
@@ -5735,6 +5759,12 @@
       "homeInjuries": [],
       "awayInjuries": [
         {
+          "name": "Onyeka",
+          "status": "s",
+          "news": "Suspended until 6 Jan",
+          "chance": 0
+        },
+        {
           "name": "Dovin",
           "status": "u",
           "news": "not included in squad.",
@@ -5798,12 +5828,6 @@
           "name": "Awoniyi",
           "status": "i",
           "news": "Ankle injury - Unknown return date",
-          "chance": 0
-        },
-        {
-          "name": "Yirenkyi",
-          "status": "s",
-          "news": "Suspended until 2 Jan",
           "chance": 0
         }
       ]
@@ -5960,6 +5984,12 @@
           "chance": 0
         },
         {
+          "name": "Andrey Santos",
+          "status": "s",
+          "news": "Suspended until 7 Jan",
+          "chance": 0
+        },
+        {
           "name": "Bayindir",
           "status": "u",
           "news": "Has joined Celta Vigo on loan for the rest of the season",
@@ -6031,6 +6061,12 @@
           "name": "Jaouen",
           "status": "i",
           "news": "Hamstring injury - Unknown return date",
+          "chance": 0
+        },
+        {
+          "name": "Burn",
+          "status": "s",
+          "news": "Suspended until 16 Jan",
           "chance": 0
         },
         {
@@ -9348,16 +9384,16 @@
     },
     {
       "position": 4,
-      "team": "阿斯顿维拉",
-      "teamEn": "Aston Villa FC",
-      "crest": "https://crests.football-data.org/58.png",
+      "team": "利物浦",
+      "teamEn": "Liverpool FC",
+      "crest": "https://crests.football-data.org/64.png",
       "played": 18,
-      "won": 8,
+      "won": 9,
       "lost": 3,
-      "gf": 33,
-      "ga": 23,
+      "gf": 29,
+      "ga": 19,
       "gd": 10,
-      "points": 31
+      "points": 33
     },
     {
       "position": 5,
@@ -9374,58 +9410,71 @@
     },
     {
       "position": 6,
-      "team": "利物浦",
-      "teamEn": "Liverpool FC",
-      "crest": "https://crests.football-data.org/64.png",
-      "played": 18,
-      "won": 8,
-      "lost": 4,
-      "gf": 24,
-      "ga": 19,
-      "gd": 5,
-      "points": 30
-    },
-    {
-      "position": 7,
       "team": "布伦特福德",
       "teamEn": "Brentford FC",
       "crest": "https://crests.football-data.org/402.png",
       "played": 18,
       "won": 7,
       "lost": 3,
-      "gf": 31,
+      "gf": 32,
       "ga": 18,
-      "gd": 13,
+      "gd": 14,
       "points": 29
     },
     {
-      "position": 8,
-      "team": "纽卡斯尔联",
-      "teamEn": "Newcastle United FC",
-      "crest": "https://crests.football-data.org/67.png",
-      "played": 18,
-      "won": 8,
-      "lost": 6,
-      "gf": 28,
-      "ga": 24,
-      "gd": 4,
-      "points": 28
-    },
-    {
-      "position": 9,
+      "position": 7,
       "team": "切尔西",
       "teamEn": "Chelsea FC",
       "crest": "https://crests.football-data.org/61.png",
       "played": 18,
-      "won": 8,
+      "won": 9,
       "lost": 7,
-      "gf": 33,
+      "gf": 37,
       "ga": 30,
+      "gd": 7,
+      "points": 29
+    },
+    {
+      "position": 8,
+      "team": "阿斯顿维拉",
+      "teamEn": "Aston Villa FC",
+      "crest": "https://crests.football-data.org/58.png",
+      "played": 18,
+      "won": 7,
+      "lost": 4,
+      "gf": 33,
+      "ga": 28,
+      "gd": 5,
+      "points": 28
+    },
+    {
+      "position": 9,
+      "team": "纽卡斯尔联",
+      "teamEn": "Newcastle United FC",
+      "crest": "https://crests.football-data.org/67.png",
+      "played": 18,
+      "won": 7,
+      "lost": 6,
+      "gf": 28,
+      "ga": 25,
       "gd": 3,
-      "points": 27
+      "points": 26
     },
     {
       "position": 10,
+      "team": "伯恩茅斯",
+      "teamEn": "AFC Bournemouth",
+      "crest": "https://crests.football-data.org/1044.png",
+      "played": 18,
+      "won": 7,
+      "lost": 6,
+      "gf": 24,
+      "ga": 23,
+      "gd": 1,
+      "points": 26
+    },
+    {
+      "position": 11,
       "team": "赫尔城",
       "teamEn": "Hull City AFC",
       "crest": "https://crests.football-data.org/322.png",
@@ -9438,7 +9487,7 @@
       "points": 25
     },
     {
-      "position": 11,
+      "position": 12,
       "team": "热刺",
       "teamEn": "Tottenham Hotspur FC",
       "crest": "https://crests.football-data.org/73.png",
@@ -9451,20 +9500,20 @@
       "points": 24
     },
     {
-      "position": 12,
-      "team": "伯恩茅斯",
-      "teamEn": "AFC Bournemouth",
-      "crest": "https://crests.football-data.org/1044.png",
+      "position": 13,
+      "team": "诺丁汉森林",
+      "teamEn": "Nottingham Forest FC",
+      "crest": "https://crests.football-data.org/351.png",
       "played": 18,
-      "won": 6,
-      "lost": 6,
-      "gf": 22,
-      "ga": 23,
-      "gd": -1,
-      "points": 24
+      "won": 4,
+      "lost": 7,
+      "gf": 19,
+      "ga": 25,
+      "gd": -6,
+      "points": 19
     },
     {
-      "position": 13,
+      "position": 14,
       "team": "埃弗顿",
       "teamEn": "Everton FC",
       "crest": "https://crests.football-data.org/62.png",
@@ -9477,20 +9526,20 @@
       "points": 19
     },
     {
-      "position": 14,
-      "team": "诺丁汉森林",
-      "teamEn": "Nottingham Forest FC",
-      "crest": "https://crests.football-data.org/351.png",
+      "position": 15,
+      "team": "曼联",
+      "teamEn": "Manchester United FC",
+      "crest": "https://crests.football-data.org/66.png",
       "played": 18,
       "won": 4,
-      "lost": 8,
-      "gf": 18,
-      "ga": 25,
-      "gd": -7,
-      "points": 18
+      "lost": 9,
+      "gf": 25,
+      "ga": 35,
+      "gd": -10,
+      "points": 17
     },
     {
-      "position": 15,
+      "position": 16,
       "team": "桑德兰",
       "teamEn": "Sunderland AFC",
       "crest": "https://crests.football-data.org/71.png",
@@ -9498,20 +9547,7 @@
       "won": 4,
       "lost": 9,
       "gf": 16,
-      "ga": 26,
-      "gd": -10,
-      "points": 17
-    },
-    {
-      "position": 16,
-      "team": "曼联",
-      "teamEn": "Manchester United FC",
-      "crest": "https://crests.football-data.org/66.png",
-      "played": 18,
-      "won": 4,
-      "lost": 9,
-      "gf": 24,
-      "ga": 35,
+      "ga": 27,
       "gd": -11,
       "points": 17
     },
@@ -9524,38 +9560,12 @@
       "won": 5,
       "lost": 12,
       "gf": 19,
-      "ga": 39,
-      "gd": -20,
+      "ga": 40,
+      "gd": -21,
       "points": 16
     },
     {
       "position": 18,
-      "team": "水晶宫",
-      "teamEn": "Crystal Palace FC",
-      "crest": "https://crests.football-data.org/354.png",
-      "played": 18,
-      "won": 3,
-      "lost": 10,
-      "gf": 23,
-      "ga": 39,
-      "gd": -16,
-      "points": 14
-    },
-    {
-      "position": 19,
-      "team": "伊普斯维奇",
-      "teamEn": "Ipswich Town FC",
-      "crest": "https://crests.football-data.org/349.png",
-      "played": 18,
-      "won": 3,
-      "lost": 10,
-      "gf": 18,
-      "ga": 35,
-      "gd": -17,
-      "points": 14
-    },
-    {
-      "position": 20,
       "team": "富勒姆",
       "teamEn": "Fulham FC",
       "crest": "https://crests.football-data.org/63.png",
@@ -9565,6 +9575,32 @@
       "gf": 16,
       "ga": 29,
       "gd": -13,
+      "points": 13
+    },
+    {
+      "position": 19,
+      "team": "水晶宫",
+      "teamEn": "Crystal Palace FC",
+      "crest": "https://crests.football-data.org/354.png",
+      "played": 18,
+      "won": 3,
+      "lost": 11,
+      "gf": 23,
+      "ga": 41,
+      "gd": -18,
+      "points": 13
+    },
+    {
+      "position": 20,
+      "team": "伊普斯维奇",
+      "teamEn": "Ipswich Town FC",
+      "crest": "https://crests.football-data.org/349.png",
+      "played": 18,
+      "won": 3,
+      "lost": 11,
+      "gf": 18,
+      "ga": 39,
+      "gd": -21,
       "points": 13
     }
   ]
