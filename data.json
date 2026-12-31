@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T01:29:10.830Z",
+  "updatedAt": "2026-12-31T09:57:32.745Z",
   "season": "current",
   "fixtures": [
     {
@@ -4061,8 +4061,8 @@
         {
           "name": "Ndoye",
           "status": "d",
-          "news": "Thigh injury - 75% chance of playing",
-          "chance": 75
+          "news": "Thigh injury - 25% chance of playing",
+          "chance": 25
         },
         {
           "name": "Hutchinson",
@@ -5003,8 +5003,8 @@
         {
           "name": "Ndoye",
           "status": "d",
-          "news": "Thigh injury - 75% chance of playing",
-          "chance": 75
+          "news": "Thigh injury - 25% chance of playing",
+          "chance": 25
         },
         {
           "name": "Hutchinson",
