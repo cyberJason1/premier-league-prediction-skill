@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T09:57:32.745Z",
+  "updatedAt": "2026-12-31T19:11:15.510Z",
   "season": "current",
   "fixtures": [
     {
@@ -3676,15 +3676,15 @@
         },
         {
           "name": "Chilwell",
-          "status": "d",
-          "news": "Calf injury - 50% chance of playing",
-          "chance": 50
+          "status": "i",
+          "news": "Calf injury - Expected back 24 Jan",
+          "chance": 0
         },
         {
           "name": "Timber",
-          "status": "i",
-          "news": "Ankle injury - Expected back 2 Jan",
-          "chance": 0
+          "status": "d",
+          "news": "Ankle injury - 50% chance of playing",
+          "chance": 50
         }
       ]
     },
@@ -4041,6 +4041,12 @@
           "chance": 0
         },
         {
+          "name": "Milenković",
+          "status": "d",
+          "news": "Ankle injury - 75% chance of playing",
+          "chance": 75
+        },
+        {
           "name": "Savona",
           "status": "i",
           "news": "Knee injury - Unknown return date",
@@ -4180,6 +4186,12 @@
           "status": "d",
           "news": "Head injury - 75% chance of playing",
           "chance": 75
+        },
+        {
+          "name": "Gannon-Doak",
+          "status": "i",
+          "news": "Concussion - Expected back 5 Jan",
+          "chance": 0
         },
         {
           "name": "Christie",
@@ -4910,6 +4922,12 @@
           "chance": 75
         },
         {
+          "name": "Gannon-Doak",
+          "status": "i",
+          "news": "Concussion - Expected back 5 Jan",
+          "chance": 0
+        },
+        {
           "name": "Christie",
           "status": "s",
           "news": "Suspended until 5 Jan",
@@ -4981,6 +4999,12 @@
           "status": "u",
           "news": "Has joined West Ham on loan for the rest of the season",
           "chance": 0
+        },
+        {
+          "name": "Milenković",
+          "status": "d",
+          "news": "Ankle injury - 75% chance of playing",
+          "chance": 75
         },
         {
           "name": "Savona",
@@ -5618,15 +5642,15 @@
         },
         {
           "name": "Chilwell",
-          "status": "d",
-          "news": "Calf injury - 50% chance of playing",
-          "chance": 50
+          "status": "i",
+          "news": "Calf injury - Expected back 24 Jan",
+          "chance": 0
         },
         {
           "name": "Timber",
-          "status": "i",
-          "news": "Ankle injury - Expected back 2 Jan",
-          "chance": 0
+          "status": "d",
+          "news": "Ankle injury - 50% chance of playing",
+          "chance": 50
         }
       ],
       "awayInjuries": [
