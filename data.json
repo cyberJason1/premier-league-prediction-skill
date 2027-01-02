@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T19:11:11.186Z",
+  "updatedAt": "2027-01-02T01:46:45.638Z",
   "season": "current",
   "fixtures": [
     {
@@ -3252,69 +3252,13 @@
       "homeCrest": "https://crests.football-data.org/341.png",
       "awayCrest": "https://crests.football-data.org/62.png",
       "kickoff": "2027-01-01T20:00:00Z",
-      "finished": false,
-      "homeGoals": null,
-      "awayGoals": null,
-      "status": "TIMED",
-      "h2h": [
-        {
-          "date": "2026-01-26T20:00:00Z",
-          "home": "埃弗顿",
-          "away": "利兹联",
-          "score": "1-1"
-        },
-        {
-          "date": "2025-08-18T19:00:00Z",
-          "home": "利兹联",
-          "away": "埃弗顿",
-          "score": "1-0"
-        },
-        {
-          "date": "2023-02-18T15:00:00Z",
-          "home": "埃弗顿",
-          "away": "利兹联",
-          "score": "1-0"
-        },
-        {
-          "date": "2022-08-30T19:00:00Z",
-          "home": "利兹联",
-          "away": "埃弗顿",
-          "score": "1-1"
-        },
-        {
-          "date": "2022-02-12T15:00:00Z",
-          "home": "埃弗顿",
-          "away": "利兹联",
-          "score": "3-0"
-        }
-      ],
+      "finished": true,
+      "homeGoals": 3,
+      "awayGoals": 1,
+      "status": "FINISHED",
+      "h2h": [],
       "homeInjuries": [],
-      "awayInjuries": [
-        {
-          "name": "Nørgaard",
-          "status": "i",
-          "news": "Achilles injury - Unknown return date",
-          "chance": 0
-        },
-        {
-          "name": "Patterson",
-          "status": "u",
-          "news": "Has joined Torino permanently",
-          "chance": 0
-        },
-        {
-          "name": "Aznou",
-          "status": "u",
-          "news": "Has joined Malaga on loan for the rest of the season",
-          "chance": 0
-        },
-        {
-          "name": "Beto",
-          "status": "u",
-          "news": "Has joined Fiorentina permanently",
-          "chance": 0
-        }
-      ]
+      "awayInjuries": []
     },
     {
       "id": 560730,
@@ -3407,9 +3351,9 @@
         },
         {
           "name": "Tzimas",
-          "status": "d",
-          "news": "Lack of match fitness - 50% chance of playing",
-          "chance": 50
+          "status": "i",
+          "news": "Lack of match fitness - Expected back 5 Jan",
+          "chance": 0
         },
         {
           "name": "Ferguson",
@@ -3719,9 +3663,9 @@
       "homeInjuries": [
         {
           "name": "Saka",
-          "status": "i",
-          "news": "Thigh injury - Expected back 2 Jan",
-          "chance": 0
+          "status": "d",
+          "news": "Thigh injury - 50% chance of playing",
+          "chance": 50
         },
         {
           "name": "Martinelli",
@@ -4732,9 +4676,9 @@
       "homeInjuries": [
         {
           "name": "Saka",
-          "status": "i",
-          "news": "Thigh injury - Expected back 2 Jan",
-          "chance": 0
+          "status": "d",
+          "news": "Thigh injury - 50% chance of playing",
+          "chance": 50
         },
         {
           "name": "Martinelli",
@@ -4897,9 +4841,9 @@
         },
         {
           "name": "Tzimas",
-          "status": "d",
-          "news": "Lack of match fitness - 50% chance of playing",
-          "chance": 50
+          "status": "i",
+          "news": "Lack of match fitness - Expected back 5 Jan",
+          "chance": 0
         },
         {
           "name": "Ferguson",
@@ -5123,6 +5067,18 @@
           "chance": 0
         },
         {
+          "name": "Branthwaite",
+          "status": "d",
+          "news": "Knee injury - 75% chance of playing",
+          "chance": 75
+        },
+        {
+          "name": "Mykolenko",
+          "status": "s",
+          "news": "Suspended until 16 Jan",
+          "chance": 0
+        },
+        {
           "name": "Patterson",
           "status": "u",
           "news": "Has joined Torino permanently",
@@ -5133,6 +5089,18 @@
           "status": "u",
           "news": "Has joined Malaga on loan for the rest of the season",
           "chance": 0
+        },
+        {
+          "name": "Armstrong",
+          "status": "s",
+          "news": "Suspended until 16 Jan",
+          "chance": 0
+        },
+        {
+          "name": "Hackney",
+          "status": "d",
+          "news": "Achilles injury - 75% chance of playing",
+          "chance": 75
         },
         {
           "name": "Beto",
@@ -6163,9 +6131,138 @@
       "homeGoals": null,
       "awayGoals": null,
       "status": "TIMED",
-      "h2h": [],
-      "homeInjuries": [],
-      "awayInjuries": []
+      "h2h": [
+        {
+          "date": "2026-11-06T20:00:00Z",
+          "home": "埃弗顿",
+          "away": "考文垂",
+          "score": "3-1"
+        }
+      ],
+      "homeInjuries": [
+        {
+          "name": "Onyeka",
+          "status": "s",
+          "news": "Suspended until 6 Jan",
+          "chance": 0
+        },
+        {
+          "name": "Dovin",
+          "status": "u",
+          "news": "not included in squad.",
+          "chance": 0
+        },
+        {
+          "name": "Kitching",
+          "status": "u",
+          "news": "Has joined Sheffield United on loan for the rest of the season",
+          "chance": 0
+        },
+        {
+          "name": "Woolfenden",
+          "status": "i",
+          "news": "Knee injury - Unknown return date",
+          "chance": 0
+        },
+        {
+          "name": "Brau",
+          "status": "u",
+          "news": "Has joined Academico de Viseu on loan for the rest of the season",
+          "chance": 0
+        },
+        {
+          "name": "Eccles",
+          "status": "i",
+          "news": "Ankle injury - Unknown return date",
+          "chance": 0
+        },
+        {
+          "name": "Borges Rodrigues",
+          "status": "u",
+          "news": "Has joined Burton Albion on loan for the rest of the season",
+          "chance": 0
+        },
+        {
+          "name": "Andrews",
+          "status": "u",
+          "news": "Has joined Oxford United on loan for the rest of the season",
+          "chance": 0
+        },
+        {
+          "name": "Wright",
+          "status": "i",
+          "news": "Lack of match fitness - Unknown return date",
+          "chance": 0
+        },
+        {
+          "name": "Markelo",
+          "status": "u",
+          "news": "Has joined Shabab Al-Ahli Dubai permanently",
+          "chance": 0
+        },
+        {
+          "name": "Bassette",
+          "status": "u",
+          "news": "Has joined KVC Westerlo on loan for the rest of the season",
+          "chance": 0
+        },
+        {
+          "name": "Awoniyi",
+          "status": "i",
+          "news": "Ankle injury - Unknown return date",
+          "chance": 0
+        }
+      ],
+      "awayInjuries": [
+        {
+          "name": "Nørgaard",
+          "status": "i",
+          "news": "Achilles injury - Unknown return date",
+          "chance": 0
+        },
+        {
+          "name": "Branthwaite",
+          "status": "d",
+          "news": "Knee injury - 75% chance of playing",
+          "chance": 75
+        },
+        {
+          "name": "Mykolenko",
+          "status": "s",
+          "news": "Suspended until 16 Jan",
+          "chance": 0
+        },
+        {
+          "name": "Patterson",
+          "status": "u",
+          "news": "Has joined Torino permanently",
+          "chance": 0
+        },
+        {
+          "name": "Aznou",
+          "status": "u",
+          "news": "Has joined Malaga on loan for the rest of the season",
+          "chance": 0
+        },
+        {
+          "name": "Armstrong",
+          "status": "s",
+          "news": "Suspended until 16 Jan",
+          "chance": 0
+        },
+        {
+          "name": "Hackney",
+          "status": "d",
+          "news": "Achilles injury - 75% chance of playing",
+          "chance": 75
+        },
+        {
+          "name": "Beto",
+          "status": "u",
+          "news": "Has joined Fiorentina permanently",
+          "chance": 0
+        }
+      ]
     },
     {
       "id": 560743,
@@ -9432,6 +9529,19 @@
     },
     {
       "position": 4,
+      "team": "利兹联",
+      "teamEn": "Leeds United FC",
+      "crest": "https://crests.football-data.org/341.png",
+      "played": 19,
+      "won": 9,
+      "lost": 4,
+      "gf": 30,
+      "ga": 15,
+      "gd": 15,
+      "points": 33
+    },
+    {
+      "position": 5,
       "team": "利物浦",
       "teamEn": "Liverpool FC",
       "crest": "https://crests.football-data.org/64.png",
@@ -9442,19 +9552,6 @@
       "ga": 19,
       "gd": 10,
       "points": 33
-    },
-    {
-      "position": 5,
-      "team": "利兹联",
-      "teamEn": "Leeds United FC",
-      "crest": "https://crests.football-data.org/341.png",
-      "played": 18,
-      "won": 8,
-      "lost": 4,
-      "gf": 27,
-      "ga": 14,
-      "gd": 13,
-      "points": 30
     },
     {
       "position": 6,
@@ -9565,12 +9662,12 @@
       "team": "埃弗顿",
       "teamEn": "Everton FC",
       "crest": "https://crests.football-data.org/62.png",
-      "played": 18,
+      "played": 19,
       "won": 4,
-      "lost": 7,
-      "gf": 18,
-      "ga": 25,
-      "gd": -7,
+      "lost": 8,
+      "gf": 19,
+      "ga": 28,
+      "gd": -9,
       "points": 19
     },
     {
